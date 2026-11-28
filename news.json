@@ -1,6 +1,286 @@
 {
- "updated": "2026-11-28T12:52:02.342523+00:00",
+ "updated": "2026-11-28T13:59:33.732256+00:00",
  "items": [
+  {
+   "id": "4baaa4dd4e30",
+   "source": "Deutsche Welle",
+   "title": "El Kuomintang retiene las alcaldías de Taipéi y Nuevo Taipéi en las elecciones municipales de Taiwán",
+   "description": "Aunque las últimas encuestas mostraban un avance del partido en el poder a nivel nacional, el candidato progresista admitió su derrota frente al actual alcande, Chiang Wan-an.",
+   "url": "https://www.dw.com/es/el-kuomintang-retiene-las-alcaldías-de-taipéi-y-nuevo-taipéi-en-las-elecciones-municipales-de-taiwán/a-80085629?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-11-28T13:48:00+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "c2f0f1e40dd0",
+   "source": "France 24",
+   "title": "Israel mata a otros dos trabajadores de Médicos Sin Fronteras en Gaza; suman 17 en total",
+   "description": "El viernes 27 de noviembre el ejército de Israel lanzó un ataque en las inmediaciones de una de las clínicas de la organización internacional Médicos Sin Fronteras (MSF) en Gaza. El objetivo, según las Fuerzas de Defensa de Israel (IDF), eran dos vigilantes a los que acusó de sup",
+   "url": "https://www.france24.com/es/medio-oriente/20261128-israel-mata-a-otros-dos-trabajadores-de-m%C3%A9dicos-sin-fronteras-en-gaza-suman-17-en-total",
+   "date": "2026-11-28T13:46:35+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "f097618f82b2",
+   "source": "Radio Cooperativa",
+   "title": "Festival de Viña 2027: venta de entradas y precios",
+   "description": "La organización del Festival de Viña del Mar 2027 oficializó las fechas y valores para adquirir las entradas del certamen , que se desarrollará entre el lunes 22 y el sábado 27 de febrero en la Quinta Vergara . La comercialización de los boletos se realizará a través del sistema ",
+   "url": "https://www.cooperativa.cl/noticias/magazine/festival-de-vina/festival-de-vina-2027-venta-de-entradas-y-precios/2026-11-28/104340.html",
+   "date": "2026-11-28T13:43:40+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "eda729ec5718",
+   "source": "BBC Mundo",
+   "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
+   "description": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas.",
+   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T13:38:45+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "ef4124b3ff9a",
+   "source": "Al Jazeera",
+   "title": "Putin unveils new nuclear submarine",
+   "description": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+   "date": "2026-11-28T13:32:51+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "663b2eaa2f2e",
+   "source": "The Guardian",
+   "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+   "description": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how Victorian Labor unravelled af",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+   "date": "2026-11-28T13:31:11+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "60f4be4b701e",
+   "source": "France 24",
+   "title": "Pedro Sánchez: ¿qué balance deja la izquierda en España?",
+   "description": "En esta edición de Una Semana en el Mundo, nos preguntamos cuál es el balance del gobierno de Pedro Sánchez en España, uno de los últimos ejecutivos de izquierda vigentes en Europa. También se cumplen 10 años de los Acuerdos de Paz entre la extinta guerrilla de las FARC y el Esta",
+   "url": "https://www.france24.com/es/programas/una-semana-en-el-mundo/20261128-pedro-s%C3%A1nchez-qu%C3%A9-balance-deja-la-izquierda-en-espa%C3%B1a",
+   "date": "2026-11-28T13:30:54+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "d2ca85a053c8",
+   "source": "Río en Línea",
+   "title": "Alcaldesa Amtmann volverá a competir en el Ironman y formará equipo con alcaldes de otras ciudades",
+   "description": "La capital regional se prepara para recibir una nueva edición del Ironman 70.3 y, por primera vez, también la distancia Full, un evento deportivo que ya genera un importante movimiento turístico y mantiene prácticamente copada la capacidad hotelera de la ciudad. Una particular pa",
+   "url": "https://www.rioenlinea.cl/alcaldesa-amtmann-volvera-a-competir-en-el-ironman-y-formara-equipo-con-alcaldes-de-otras-ciudades/",
+   "date": "2026-11-28T13:25:37+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "f045a2a1b1d0",
+   "source": "Radio Cooperativa",
+   "title": "[VIDEO] Hincha invadió la cancha sobre un scooter eléctrico en partido del ascenso polaco",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Una insólita situación se vivió en el fútbol de Polonia, con la invasión de un hincha a la cancha montado sobre un scooter eléctrico , y que se volvió viral en redes sociales. El sujeto ingresó al terreno de juego cuando co",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/internacional/video-hincha-invadio-la-cancha-sobre-un-scooter-electrico-en-partido/2026-11-28/102446.html",
+   "date": "2026-11-28T13:24:46+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
+   "id": "5c0892ac5214",
+   "source": "Al Jazeera",
+   "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+   "description": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region.",
+   "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+   "date": "2026-11-28T13:24:24+00:00",
+   "category": "Jurisprudencia",
+   "type": "Prensa"
+  },
+  {
+   "id": "5c028e03b92c",
+   "source": "The Guardian",
+   "title": "Argentina fails to block oil drilling off Falkland Islands",
+   "description": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vi",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+   "date": "2026-11-28T13:22:10+00:00",
+   "category": "Jurisprudencia",
+   "type": "Prensa"
+  },
+  {
+   "id": "6c3bfbaed734",
+   "source": "BBC Mundo",
+   "title": "Veruschka, la aristócrata que se convirtió en una de las primeras supermodelos del mundo",
+   "description": "La alemana, que también destacó como artista y participó en grandes producciones cinematográficas, es uno de los grandes iconos de la moda desde la década de 1960.",
+   "url": "https://www.bbc.com/mundo/articles/cqp83j2n4554o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T13:16:00+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "c5c6b714f8ab",
+   "source": "CIPER Chile",
+   "title": "Contrataciones investigadas por la Superintendencia de Educación en la USS incluyen a siete autoridades del gobierno de Piñera y a la esposa del fiscal nacional",
+   "description": "La entrada Contrataciones investigadas por la Superintendencia de Educación en la USS incluyen a siete autoridades del gobierno de Piñera y a la esposa del fiscal nacional se publicó primero en CIPER Chile .",
+   "url": "https://www.ciperchile.cl/2026/11/28/contrataciones-investigadas-por-la-superintendencia-de-educacion-en-la-uss-incluyen-a-siete-autoridades-del-gobierno-de-pinera-y-a-la-esposa-del-fiscal-nacional/?utm_source=rss&utm_medium=rss&utm_campaign=contrataciones-investigadas-por-la-superintendencia-de-educacion-en-la-uss-incluyen-a-siete-autoridades-del-gobierno-de-pinera-y-a-la-esposa-del-fiscal-nacional",
+   "date": "2026-11-28T13:14:46+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "1d89418a3a50",
+   "source": "Radio Cooperativa",
+   "title": "Vehículo detonó una mina antitanque en sector fronterizo con Perú",
+   "description": "La Fiscalía de Frontera de Arica investiga una nueva detonación de una mina que fue activada por un vehículo en el sector del Hito 16, una zona de campos minados en la frontera con Perú. Según informó la Jefatura de Área Fronteriza de la Región de Arica y Parinacota, el hecho ocu",
+   "url": "https://www.cooperativa.cl/noticias/pais/region-de-arica/vehiculo-detono-una-mina-antitanque-en-sector-fronterizo-con-peru/2026-11-28/101310.html",
+   "date": "2026-11-28T13:13:10+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "ca6f68ac681e",
+   "source": "Al Jazeera",
+   "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+   "description": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+   "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+   "date": "2026-11-28T13:12:56+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "68bb160488d2",
+   "source": "Ex-Ante",
+   "title": "Caso Firmas: Por qué la mesa del Senado quedó en la mira tras el veloz retiro de los permisos de Espinoza y Órdenes",
+   "description": "Mientras la investigación de la Fiscalía de Valparaíso mantiene como imputados a los senadores Castro y Vodanovic y al asesor Javier Sánchez, las actuaciones de…",
+   "url": "https://www.ex-ante.cl/politica/firmas-mesa-senado-permisos/",
+   "date": "2026-11-28T13:08:36+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "9a31dd8e6396",
+   "source": "Radio Cooperativa",
+   "title": "Tribunal del Mar rechazó medidas cautelares de Argentina contra explotación petrolera en Malvinas",
+   "description": "El Tribunal Internacional del Derecho del Mar (TIDM) rechazó este sábado las medidas cautelares solicitadas por Argentina para tratar de impedir el inicio de proyectos de explotación de hidrocarburos en las Malvinas por parte de empresas que recibieron licencias del Reino Unido, ",
+   "url": "https://www.cooperativa.cl/noticias/mundo/reino-unido/malvinas/tribunal-del-mar-rechazo-medidas-cautelares-de-argentina-contra/2026-11-28/100820.html",
+   "date": "2026-11-28T13:08:20+00:00",
+   "category": "Empresas y mercados",
+   "type": "Prensa"
+  },
+  {
+   "id": "66da49a140c4",
+   "source": "The Guardian",
+   "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+   "description": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled aft",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+   "date": "2026-11-28T13:06:42+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "e0dad64e335c",
+   "source": "France 24",
+   "title": "Montevideo se viste de gala para recibir la final de la Copa Libertadores 2026",
+   "description": "El estadio Centenario, aquel que en 1930 sirvió de escenario para la primera Copa del Mundo, tendrá los ojos del continente cuando Palmeiras de Brasil se enfrente a Estudiantes de la Plata de Argentina para definir el título del máximo torneo de clubes dentro de la Conmebol.",
+   "url": "https://www.france24.com/es/deportes/20261128-deportes-libertadores-palmeiras-estudiantes-futbol",
+   "date": "2026-11-28T13:06:34+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "43b77fe8e749",
+   "source": "France 24",
+   "title": "Con la extrema derecha española a las puertas del poder, ¿podrán las mujeres volver a sacar de apuros a Sánchez?",
+   "description": "La negativa de las mujeres españolas a renunciar a los derechos que tanto les había costado conquistar ayudó al presidente socialista Pedro Sánchez a evitar la derrota en unas elecciones anticipadas celebradas hace tres años. A las puertas de otra votación anticipada este 29 de n",
+   "url": "https://www.france24.com/es/europa/20261128-con-la-extrema-derecha-espa%C3%B1ola-a-las-puertas-del-poder-podr%C3%A1n-las-mujeres-volver-a-sacar-de-apuros-a-s%C3%A1nchez",
+   "date": "2026-11-28T13:03:32+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "21b97749e8b1",
+   "source": "The Guardian",
+   "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
+   "description": "Exclusive: Hard-right MP claimed photo featuring Joseph Ashong was sign of discrimination against white Britons A newly qualified black barrister who took part in a group photo that went viral after Rupert Lowe cited the image as evidence of discrimination against white Britons h",
+   "url": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
+   "date": "2026-11-28T13:00:40+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "3b90b7e1826c",
+   "source": "Al Jazeera",
+   "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+   "description": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+   "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+   "date": "2026-11-28T12:56:53+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "8788fd07c9e3",
+   "source": "France 24",
+   "title": "Costa Rica niega la entrada a la relatora de la ONU Francesca Albanese",
+   "description": "Las autoridades migratorias de Costa Rica impidieron el ingreso a la relatora especial de la ONU sobre los derechos humanos en los territorios palestinos, Francesca Albanese, alegando una \"alerta internacional\" por supuestos \"vínculos con actos terroristas\". Albanese, que viajaba",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-costa-rica-niega-la-entrada-a-la-relatora-de-la-onu-francesca-albanese",
+   "date": "2026-11-28T12:54:36+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "c6e48dc4e3a9",
+   "source": "The Guardian",
+   "title": "Channel 4 defends controversial Huw Edwards documentary",
+   "description": "Film following disgraced former BBC presenter for almost a year faces fierce backlash ahead of airing on 1 December Channel 4 has defended its controversial Huw Edwards documentary, with the broadcaster saying the film does not diminish the “seriousness” of his actions nor “entit",
+   "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
+   "date": "2026-11-28T12:50:55+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "30be8fa77b9f",
+   "source": "BBC Mundo",
+   "title": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
+   "description": "Analizamos por qué la vivienda se ha vuelto inaccesible para muchos a través de historias de España, Nigeria e India, entrevistas con expertos y datos interactivos.",
+   "url": "https://www.bbc.com/mundo/articles/cjwy5vr4359xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T12:49:14+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "e73b5be6c6e1",
+   "source": "Radio Cooperativa",
+   "title": "Fallece a los 88 años Gustavo Meza, figura clave del teatro chileno",
+   "description": "El mundo de las artes escénicas en Chile lamentó la muerte del destacado director teatral, dramaturgo y pedagogo Gustavo Meza , quien falleció a los 88 años. La noticia fue dada a conocer por la compañía Teatro ICTUS, espacio donde desarrolló parte fundamental de su carrera. Su p",
+   "url": "https://www.cooperativa.cl/noticias/cultura/teatro/fallece-a-los-88-anos-gustavo-meza-figura-clave-del-teatro-chileno/2026-11-28/094850.html",
+   "date": "2026-11-28T12:48:50+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "2ed268aded03",
+   "source": "The Guardian",
+   "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
+   "description": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wils",
+   "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+   "date": "2026-11-28T12:38:46+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "6aa641ffa688",
+   "source": "Radio Cooperativa",
+   "title": "Columbus Crew de Gonzalo Tapia eliminó al Inter Miami de Messi en play-offs de la MLS",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Columbus Crew, con el chileno Gonzalo Tapia como titular, ratificó su ventaja en el global y eliminó a Inter Miami, comandado por Lionel Messi, en la primera fase de los play-offs de la MLS . Tras su victoria como forastero",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/mls/columbus-crew-de-gonzalo-tapia-elimino-al-inter-miami-de-messi-en/2026-11-28/093820.html",
+   "date": "2026-11-28T12:38:20+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
   {
    "id": "232269094b35",
    "source": "Al Jazeera",
@@ -9,6 +289,26 @@
    "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
    "date": "2026-11-28T12:36:19+00:00",
    "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "c7bc47e01e27",
+   "source": "Radio Cooperativa",
+   "title": "Cinco personas fueron detenidas luego que mujer denunciara ser amenazada de muerte en la calle",
+   "description": "Cinco personas fueron detenidas luego que una mujer de 28 años denunciara haber sido amenazada de muerte mientras transitaba en la vía pública en la comuna de Peñalolén. La víctima acusó que, cuando caminaba por la calle Los Cholos, recibió las amenazas por parte de tres sujetos ",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/cinco-personas-fueron-detenidas-luego-que-mujer-denunciara-ser-amenazada/2026-11-28/093546.html",
+   "date": "2026-11-28T12:35:46+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "412918ec187b",
+   "source": "Radio Cooperativa",
+   "title": "Cáncer en Chile: Gocchi advierte que el 90% se atiende en Fonasa y pide impulsar investigación colaborativa",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/sociedad/salud/cancer/cancer-en-chile-gocchi-advierte-que-el-90-se-atiende-en-fonasa-y-pide/2026-11-28/093203.html",
+   "date": "2026-11-28T12:32:03+00:00",
+   "category": "",
    "type": "Prensa"
   },
   {
@@ -22,16 +322,6 @@
    "type": "Prensa"
   },
   {
-   "id": "eda729ec5718",
-   "source": "BBC Mundo",
-   "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falkland",
-   "description": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas.",
-   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T12:28:05+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
    "id": "ec5a0062b1ea",
    "source": "Al Jazeera",
    "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
@@ -42,16 +332,6 @@
    "type": "Prensa"
   },
   {
-   "id": "2ed268aded03",
-   "source": "The Guardian",
-   "title": "Victorian election 2026 live results: Jess Wilson vows to ‘bring back hope’ to Victoria after historic victory over Labor",
-   "description": "Follow live updates and results tonight as Jess Wilson becomes state’s 51st premier, with Labor leader Ben Carroll projected to lose seat Full report: Ben Carroll concedes Victorian election to Jess Wilson, ending 12 years of Labor government Victoria election live results: votes",
-   "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-   "date": "2026-11-28T12:20:49+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "d6c6c6a9c7da",
    "source": "The Guardian",
    "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
@@ -59,26 +339,6 @@
    "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
    "date": "2026-11-28T12:14:49+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "66da49a140c4",
-   "source": "The Guardian",
-   "title": "Victorian election 2026: Labor suffers historic defeat as Coalition wins majority government",
-   "description": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker, map and seat counts Live blog: Victorian election 2026 – latest news and results V",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-   "date": "2026-11-28T12:12:21+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "5c028e03b92c",
-   "source": "The Guardian",
-   "title": "Argentina fails to block UK-led oil drilling off Falkland Islands",
-   "description": "International tribunal rules there does not appear to be basis for believing Buenos Aires has jurisdiction on islands Argentina’s attempt to block oil drilling off the Falkland Islands has been rejected by an international tribunal. Buenos Aires had called for the international t",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-   "date": "2026-11-28T12:11:02+00:00",
-   "category": "Jurisprudencia",
    "type": "Prensa"
   },
   {
@@ -242,16 +502,6 @@
    "type": "Prensa"
   },
   {
-   "id": "b1c4bf9ea814",
-   "source": "The Guardian",
-   "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-   "description": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief technology officer has sai",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-   "date": "2026-11-28T10:52:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "89cba7b204a6",
    "source": "Deutsche Welle",
    "title": "Taiwán vota en unas disputadas elecciones locales que podrían adelantar indicios del futuro político del país",
@@ -289,16 +539,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
    "date": "2026-11-28T10:05:26+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "99a68596efc4",
-   "source": "The Guardian",
-   "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
-   "description": "Monia Indge, 58, who has terminal cancer, escorted from supermarket after staff using FaceWatch technology misidentified her A woman with terminal cancer has been left “traumatised and violated” after being falsely accused of shoplifting and banned from Sainsbury’s by staff using",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
-   "date": "2026-11-28T10:00:36+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -415,7 +655,7 @@
    "id": "bc8e248820b2",
    "source": "Al Jazeera",
    "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
-   "description": "The explosion occurred in an adjacent house storing dynamite for mining due to negligence, the Interior Ministry says.",
+   "description": "The explosion occurred in an adjacent house storing dynamite for mining, due to negligence, the Interior Ministry says.",
    "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
    "date": "2026-11-28T07:42:09+00:00",
    "category": "Gobierno y administración pública",
@@ -452,16 +692,6 @@
    "type": "Prensa"
   },
   {
-   "id": "8e85e6838c40",
-   "source": "Al Jazeera",
-   "title": "Elon Musk can afford a little MAGA amnesia",
-   "description": "His failed bet on the Republicans has done nothing to diminish the bipartisan appeal of his fortune.",
-   "url": "https://www.aljazeera.com/opinions/2026/11/28/elon-musk-can-afford-a-little-maga-amnesia?traffic_source=rss",
-   "date": "2026-11-28T06:25:24+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "9dc2e4fb8c18",
    "source": "The Guardian",
    "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
@@ -482,16 +712,6 @@
    "type": "Prensa"
   },
   {
-   "id": "166d2227a688",
-   "source": "The Guardian",
-   "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-   "description": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise. My colleagues and I had been working our way through more",
-   "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
-   "date": "2026-11-28T05:00:30+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "3ec1db3de125",
    "source": "The Guardian",
    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
@@ -502,33 +722,13 @@
    "type": "Prensa"
   },
   {
-   "id": "01ccc818b830",
-   "source": "Al Jazeera",
-   "title": "Behind India’s IIT dream: Student suicides and gaps in support",
-   "description": "Rishikesh Kumar made it to IIT, but died months later in a suspected suicide, reviving questions about student support.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/behind-indias-iit-dream-student-suicides-and-gaps-in-support?traffic_source=rss",
-   "date": "2026-11-28T04:59:50+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "dc0dffa7a798",
-   "source": "Al Jazeera",
-   "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-   "description": "Heavy rains affect 2,000 families in Peru's Piura and 47,000 people in Ecuador, where 34 deaths have been reported.",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-   "date": "2026-11-28T04:57:32+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "58fdd2b8e29c",
-   "source": "Al Jazeera",
-   "title": "UN chief frontrunner urged to speak out over Albanese detention",
-   "description": "Albanese's detention poses a test for Costa Rica's candidate, Rebeca Grynspan, who has led the UN's recent straw poll.",
-   "url": "https://www.aljazeera.com/news/2026/11/28/un-chief-frontrunner-urged-to-speak-out-over-albanese-detention-2?traffic_source=rss",
-   "date": "2026-11-28T04:46:16+00:00",
-   "category": "Elecciones",
+   "id": "166d2227a688",
+   "source": "The Guardian",
+   "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+   "description": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise. My colleagues and I had been working our way through more",
+   "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
+   "date": "2026-11-28T05:00:30+00:00",
+   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -582,16 +782,6 @@
    "type": "Prensa"
   },
   {
-   "id": "b69442a34b83",
-   "source": "Radio Cooperativa",
-   "title": "Agujero de la capa de ozono alcanzó uno de sus mayores tamaños en casi medio siglo",
-   "description": "El agujero estacional de la capa de ozono de este año está entre los más grandes de los últimos 48 años , un fenómeno que varía de forma natural de un año a otro, si bien la recuperación a largo de plazo de esa capa sigue su curso. El cálculo se basa en observaciones atmosféricas",
-   "url": "https://www.cooperativa.cl/noticias/sociedad/medioambiente/contaminacion/agujero-de-la-capa-de-ozono-alcanzo-uno-de-sus-mayores-tamanos-en-casi/2026-11-27/235509.html",
-   "date": "2026-11-28T02:55:09+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "9bda06706574",
    "source": "France 24",
    "title": "¿El veto de Costa Rica a Francesca Albanese responde a un alineamiento político con EE. UU.?",
@@ -622,46 +812,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c9e124b150b0",
-   "source": "Radio Cooperativa",
-   "title": "En cumbre con el fiscal nacional, Chomali advirtió sobre \"falsa religión\" en el mundo del crimen",
-   "description": "El cardenal Fernando Chomali y el fiscal nacional, Ángel Valencia , encabezaron este viernes la conferencia \"La religiosidad en el mundo del crimen\" , instancia que reunió al Ministerio Público, al Arzobispado de Santiago y a la Pontificia Universidad Católica (UPC) para analizar",
-   "url": "https://www.cooperativa.cl/noticias/pais/policial/crimen-organizado/en-cumbre-con-el-fiscal-nacional-chomali-advirtio-sobre-falsa/2026-11-27/232202.html",
-   "date": "2026-11-28T02:22:02+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "ced3d7431981",
-   "source": "Radio Cooperativa",
-   "title": "Colusión del pollo: Cencosud y Walmart deberán pagar casi $70 mil millones a los consumidores",
-   "description": "El Tribunal de Defensa de la Libre Competencia (TDLC) condenó este viernes a Cencosud y Walmart Chile a indemnizar a los consumidores por la colusión en la venta de pollo fresco . Según la estimación del Servicio Nacional del Consumidor (Sernac), ambas cadenas deberán pagar en co",
-   "url": "https://www.cooperativa.cl/noticias/pais/consumidores/denuncias/colusion-del-pollo-cencosud-y-walmart-deberan-pagar-casi-70-mil/2026-11-27/232150.html",
-   "date": "2026-11-28T02:21:50+00:00",
-   "category": "Jurisprudencia",
-   "type": "Prensa"
-  },
-  {
-   "id": "f1b947998292",
-   "source": "Radio Cooperativa",
-   "title": "Gobierno y gremios acordaron reajuste de 4,6% para el sector público",
-   "description": "Los ministerios de Hacienda y del Trabajo y Previsión Social firmaron este viernes con la Mesa del Sector Público , coordinada por la Central Unitaria de Trabajadores (CUT), un acuerdo que contempla un reajuste nominal de 4,6% en las remuneraciones de los trabajadores del Estado ",
-   "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/gobierno-y-gremios-acordaron-reajuste-de-4-6-para-el-sector-publico/2026-11-27/230810.html",
-   "date": "2026-11-28T02:08:10+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "cc304f6e7213",
-   "source": "Radio Cooperativa",
-   "title": "Kast afirmó que el 11 de marzo de 2027 saldrá a \"rendir cuentas a la ciudadanía\"",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-afirmo-que-el-11-de-marzo-de-2027-saldra-a-rendir-cuentas-a-la/2026-11-27/225718.html",
-   "date": "2026-11-28T01:57:18+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "a2d9142ce0ce",
    "source": "France 24",
    "title": "La escritora Ximena Santaolalla acusa a su padrastro de abusar de ella durante nueve años",
@@ -672,26 +822,6 @@
    "type": "Prensa"
   },
   {
-   "id": "10e0dacc3732",
-   "source": "Radio Cooperativa",
-   "title": "Crusaders, el equipo más ganador del Super Rugby, visitará Chile por primera vez",
-   "description": "Crusaders , el equipo más ganador en la historia del Super Rugby, visitará por primera vez Sudamérica para impartir jornadas de formación juvenil en Santiago a través de su academia global entre el 12 y el 15 de diciembre. Las sesiones de entrenamiento se llevarán a cabo en las c",
-   "url": "https://www.cooperativa.cl/noticias/deportes/rugby/internacional/crusaders-el-equipo-mas-ganador-del-super-rugby-visitara-chile-por/2026-11-27/223541.html",
-   "date": "2026-11-28T01:35:41+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "97a0a48ef09f",
-   "source": "Radio Cooperativa",
-   "title": "Kast reivindicó los viajes de Frei a Asia que antes criticaba: \"Ya le pedí disculpas\"",
-   "description": "El Presidente José Antonio Kast reconoció este viernes en Osorno que, cuando criticaba los viajes al extranjero del expresidente Eduardo Frei Ruiz-Tagle , no entendía la importancia que tendrían para las exportaciones chilenas. Lo dijo ante el propio Frei durante la inauguración ",
-   "url": "https://www.cooperativa.cl/noticias/pais/politica/eduardo-frei/kast-reivindico-los-viajes-de-frei-a-asia-que-antes-criticaba-ya-le/2026-11-27/222841.html",
-   "date": "2026-11-28T01:28:41+00:00",
-   "category": "Comercio internacional",
-   "type": "Prensa"
-  },
-  {
    "id": "16c2acecd9ec",
    "source": "Radio Cooperativa",
    "title": "Liguilla: San Marcos buscará ratificar su ventaja ante Magallanes en el cierre de los cuartos de final",
@@ -699,16 +829,6 @@
    "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-ascenso/liguilla-san-marcos-buscara-ratificar-su-ventaja-ante-magallanes-en-el/2026-11-27/222750.html",
    "date": "2026-11-28T01:27:50+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "bc0ed4830543",
-   "source": "Radio Cooperativa",
-   "title": "Fallo dividido: Corte revocó prisión de hijo imputado por el crimen de Julia Chuñil",
-   "description": "La Corte de Apelaciones de Valdivia dejó sin efecto este viernes la resolución que había mantenido la prisión preventiva contra Javier Omar Troncoso Chuñil , imputado por la muerte de su madre, Julia Chuñil , y otros delitos. La decisión fue adoptada en fallo dividido por la Segu",
-   "url": "https://www.cooperativa.cl/noticias/pais/policial/casos-emblematicos/fallo-dividido-corte-revoco-prision-de-hijo-imputado-por-el-crimen-de/2026-11-27/220356.html",
-   "date": "2026-11-28T01:03:56+00:00",
-   "category": "Jurisprudencia",
    "type": "Prensa"
   },
   {
@@ -742,16 +862,6 @@
    "type": "Prensa"
   },
   {
-   "id": "cac866431a92",
-   "source": "Radio Cooperativa",
-   "title": "Cuatro trabajadores quedaron atrapados tras derrumbe en una mina de oro en Colombia",
-   "description": "Al menos cuatro personas quedaron atrapadas este viernes en una mina de oro del municipio de Remedios, en el departamento de Antioquia (noroeste de Colombia), tras un derrumbe, informaron fuentes oficiales. \"Atendemos una emergencia minera en Remedios, Antioquia, donde cuatro per",
-   "url": "https://www.cooperativa.cl/noticias/mundo/colombia/cuatro-trabajadores-quedaron-atrapados-tras-derrumbe-en-una-mina-de-oro/2026-11-27/214318.html",
-   "date": "2026-11-28T00:43:18+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "9fa4cfc681b8",
    "source": "BBC Mundo",
    "title": "Los enormes beneficios que solemos pasar por alto de comer en compañía",
@@ -759,16 +869,6 @@
    "url": "https://www.bbc.com/mundo/articles/ckdd13lv0e4no?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-28T00:33:27+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "a020176cd306",
-   "source": "Radio Cooperativa",
-   "title": "Núñez y los 100 días de Kast: \"A la ciudadanía no le podemos pedir más plazo\"",
-   "description": "La presidenta del Senado, Paulina Núñez (RN), dijo este viernes a Cooperativa que, a su juicio, el plazo de 100 días que se fijó el Presidente José Antonio Kast para mostrar resultados en materia de empleo es una exigencia para su equipo ministerial. \"A la ciudadanía no le podemo",
-   "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/nunez-y-los-100-dias-de-kast-a-la-ciudadania-no-le-podemos-pedir-mas/2026-11-27/212810.html",
-   "date": "2026-11-28T00:28:10+00:00",
-   "category": "Congreso Nacional",
    "type": "Prensa"
   },
   {
@@ -922,6 +1022,16 @@
    "type": "Prensa"
   },
   {
+   "id": "366e4fdc275a",
+   "source": "Radio Cooperativa",
+   "title": "Deportes Limache visita a Coquimbo en un duelo crucial en la zona de copas",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Este sábado 28 de noviembre Coquimbo Unido y Deportes Limache abrirán la penúltima fecha de la Liga de Primera , en un partido que además es importante en la pelea por clasificar a torneos internacionales. Los \"piratas\" , y",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/deportes-limache-visita-a-coquimbo-en-un-duelo-crucial-en-la-zona-de-copas/2026-11-27/183701.html",
+   "date": "2026-11-27T21:37:01+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
    "id": "f0747c1925b3",
    "source": "France 24",
    "title": "Sánchez hace un último esfuerzo de campaña para vencer a la derecha antes de unas elecciones decisivas",
@@ -929,6 +1039,16 @@
    "url": "https://www.france24.com/es/europa/20261127-s%C3%A1nchez-hace-un-%C3%BAltimo-esfuerzo-de-campa%C3%B1a-para-vencer-a-la-derecha-antes-de-unas-elecciones-decisivas",
    "date": "2026-11-27T21:27:42+00:00",
    "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "01bb0b54acf0",
+   "source": "Radio Cooperativa",
+   "title": "Colo Colo recibe a un Deportes La Serena ilusionado con la clasificación internacional",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La acción de este sábado 28 de noviembre en la penúltima fecha de la Liga de Primera culminará con el duelo entre Colo Colo y Deportes La Serena en el Estadio Monumental, que gran parte de la presión en el cuadro forastero.",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/colo-colo-recibe-a-un-deportes-la-serena-ilusionado-con-la-clasificacion/2026-11-27/182559.html",
+   "date": "2026-11-27T21:25:59+00:00",
+   "category": "",
    "type": "Prensa"
   },
   {
@@ -972,16 +1092,6 @@
    "type": "Prensa"
   },
   {
-   "id": "3d22ef131e93",
-   "source": "Deutsche Welle",
-   "title": "Relatora de la ONU advierte que Costa Rica deberá rendir cuentas por acusaciones \"falsas\" de terrorismo",
-   "description": "Albanese, que acusa a Israel de genocidio y crímenes de guerra en la Franja de Gaza y Cisjordania, llegó el jueves al país para recibir el título de doctora honoris causa pero le impidieron la entrada.",
-   "url": "https://www.dw.com/es/relatora-de-la-onu-advierte-que-costa-rica-deberá-rendir-cuentas-por-acusaciones-falsas-de-terrorismo/a-80082610?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-11-27T20:47:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "ef0c4068d7a3",
    "source": "Ex-Ante",
    "title": "David Bravo sobre desempleo: “Chile es una rareza por el deterioro prolongado del mercado laboral”",
@@ -1002,16 +1112,6 @@
    "type": "Prensa"
   },
   {
-   "id": "781eabfef57c",
-   "source": "Ex-Ante",
-   "title": "Sala Cuna Universal: Un avance histórico",
-   "description": "Hoy, con un fondo solidario que financia establecimientos autorizados, queda abierta la pregunta sobre quién asume estas excepciones si no existe un mecanismo de transferencia…",
-   "url": "https://www.ex-ante.cl/afteroffice/sala-cuna-universal-avance-historico/",
-   "date": "2026-11-27T20:22:44+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "b7ded5e6577d",
    "source": "France 24",
    "title": "Grecia vs. Museo Británico: la batalla por los mármoles del Partenón",
@@ -1019,16 +1119,6 @@
    "url": "https://www.france24.com/es/programas/cultura/20261127-grecia-vs-museo-brit%C3%A1nico-la-batalla-por-los-m%C3%A1rmoles-del-parten%C3%B3n",
    "date": "2026-11-27T19:44:40+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "5d4689000106",
-   "source": "Río en Línea",
-   "title": "Desempleo en Los Ríos llega al 9,9% y registra fuerte alza de personas sin trabajo",
-   "description": "La tasa de desocupación en la Región de Los Ríos alcanzó un 9,9% durante el trimestre agosto-octubre de 2026, lo que representa un aumento de 1,6 puntos porcentuales en comparación con el mismo período del año anterior, según los resultados de la Encuesta Nacional de Empleo (ENE)",
-   "url": "https://www.rioenlinea.cl/desempleo-en-los-rios-llega-al-99-y-registra-fuerte-alza-de-personas-sin-trabajo/",
-   "date": "2026-11-27T19:29:01+00:00",
-   "category": "Regiones (Los Ríos)",
    "type": "Prensa"
   },
   {
@@ -1092,36 +1182,6 @@
    "type": "Prensa"
   },
   {
-   "id": "e8306656890a",
-   "source": "France 24",
-   "title": "Sánchez se la juega con la vivienda: ¿qué decidirán los españoles?",
-   "description": "Los españoles vuelven a las urnas con la vivienda en el centro de la campaña. El desalojo de una jubilada de 87 años y el rechazo de dos decretos en el Congreso extendieron el malestar por todo el país, y Pedro Sánchez respondió con un adelanto electoral. Una apuesta arriesgada: ",
-   "url": "https://www.france24.com/es/programas/en-foco/20261127-s%C3%A1nchez-se-la-juega-con-la-vivienda-qu%C3%A9-decidir%C3%A1n-los-espa%C3%B1oles",
-   "date": "2026-11-27T17:54:31+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "ae64ddc34a42",
-   "source": "France 24",
-   "title": "Prostitución forzada en Corea en bases militares de EE. UU.: las víctimas van a juicio",
-   "description": "Durante décadas, decenas de miles de mujeres en Corea del Sur fueron obligadas a prostituirse en burdeles autorizados por el Estado para los soldados estadounidenses desplegados tras la Guerra de Corea. Muchas denuncian violaciones, agresiones y encierro forzado. Tras años de sil",
-   "url": "https://www.france24.com/es/programas/en-foco/20261127-prostituci%C3%B3n-forzada-en-corea-en-bases-militares-de-ee-uu-las-v%C3%ADctimas-van-a-juicio",
-   "date": "2026-11-27T17:03:35+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "facd88c549ae",
-   "source": "France 24",
-   "title": "Agua del mar Rojo para Jordania: un plan de 6.700 millones de dólares",
-   "description": "Jordania es uno de los países con menos agua del mundo y busca la solución en el mar Rojo. En Áqaba se construye una gran desalinizadora que costará 6.700 millones de dólares y que, desde 2030, debería cubrir el 40% del agua potable de uso doméstico del país. El agua tendrá que r",
-   "url": "https://www.france24.com/es/programas/medio-ambiente/20261127-agua-del-mar-rojo-para-jordania-un-plan-de-6-700-millones-de-d%C3%B3lares",
-   "date": "2026-11-27T16:39:17+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "4f17bd93d3fa",
    "source": "Deutsche Welle",
    "title": "Marc Márquez anuncia su retirada tras el Gran Premio de Valencia",
@@ -1159,26 +1219,6 @@
    "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
    "date": "2026-11-27T16:13:07+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "c5ad4277b432",
-   "source": "France 24",
-   "title": "¿Quién es Ada Colau? De la alcaldía de Barcelona al intento de reagrupar a la izquierda española",
-   "description": "",
-   "url": "https://www.france24.com/es/europa/20261127-qui%C3%A9n-es-ada-colau-de-la-alcald%C3%ADa-de-barcelona-al-intento-de-reagrupar-a-la-izquierda-espa%C3%B1ola",
-   "date": "2026-11-27T15:48:18+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "1601e672a52c",
-   "source": "France 24",
-   "title": "Directo París y los choques violentos entre hinchas del Marsella y el Levski Sofía",
-   "description": "La victoria del Olympique de Marsella sobre Levski Sofía en la Europa League quedó opacada por graves incidentes entre aficionados en el estadio Vélodrome. Los enfrentamientos dejaron hinchas heridos e incluso hospitalizados, y han provocado una investigación de las autoridades f",
-   "url": "https://www.france24.com/es/video/20261127-directo-par%C3%ADs-y-los-choques-violentos-entre-hinchas-del-marsella-y-el-levski-sof%C3%ADa",
-   "date": "2026-11-27T15:42:24+00:00",
-   "category": "Europa",
    "type": "Prensa"
   },
   {
@@ -1249,16 +1289,6 @@
    "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
    "date": "2026-11-27T14:00:14+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "5563319d045e",
-   "source": "The Guardian",
-   "title": "Labor faces prospect of electoral wipeout in Victoria as voters turn to Liberals and One Nation",
-   "description": "Former ALP strategist says Ben Carroll government at risk of losing more than 30 seats in Saturday’s election, to fall behind Pauline Hanson’s party Victoria election live results: votes tracker, map and seat counts Live: Victorian election 2026 – latest news Victorian election 2",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/28/vic-election-labor-faces-electoral-wipeout-as-voters-turn-to-liberals-and-one-nation-ntwnfb",
-   "date": "2026-11-27T14:00:13+00:00",
-   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -1852,16 +1882,6 @@
    "type": "Prensa"
   },
   {
-   "id": "ecd204d8c2ef",
-   "source": "CIPER Chile",
-   "title": "Chats de conservador Yáber revelan supuestas gestiones de Sergio Gahona e Issa Kort para nombrar a Bárbara Quintana en la Corte de Rancagua",
-   "description": "La entrada Chats de conservador Yáber revelan supuestas gestiones de Sergio Gahona e Issa Kort para nombrar a Bárbara Quintana en la Corte de Rancagua se publicó primero en CIPER Chile .",
-   "url": "https://www.ciperchile.cl/2026/11/25/chats-de-conservador-yaber-revelan-supuestas-gestiones-de-sergio-gahona-e-issa-kort-para-nombrar-a-barbara-quintana-en-la-corte-de-rancagua/?utm_source=rss&utm_medium=rss&utm_campaign=chats-de-conservador-yaber-revelan-supuestas-gestiones-de-sergio-gahona-e-issa-kort-para-nombrar-a-barbara-quintana-en-la-corte-de-rancagua",
-   "date": "2026-11-25T17:46:08+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "cc4972f359e2",
    "source": "BBC Mundo",
    "title": "Menos sexo y más porno: lo que revela el último informe nacional sobre la sexualidad de los británicos",
@@ -1889,16 +1909,6 @@
    "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
    "date": "2026-11-25T14:03:18+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "d9bbfa5fdb0f",
-   "source": "BBC Mundo",
-   "title": "\"500.000 muertos\": la filtración de datos que revela las abrumadoras cifras de soldados rusos fallecidos en la guerra de Ucrania",
-   "description": "Las cifras obtenidas por unos hackers muestran cómo la invasión a gran escala de Ucrania ha transformado significativamente los patrones de mortalidad en Rusia.",
-   "url": "https://www.bbc.com/mundo/articles/cq5y1lpz5pr8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-25T13:17:56+00:00",
-   "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
@@ -2020,16 +2030,6 @@
    "date": "2026-11-24T15:31:27+00:00",
    "category": "Políticas públicas",
    "type": "Académica"
-  },
-  {
-   "id": "bf59e667235d",
-   "source": "BBC Mundo",
-   "title": "\"No creo que el narcotráfico sea invencible, pero en la práctica lo es para quienes hoy gobiernan\": por qué la violencia persiste en Colombia 10 años después del acuerdo de paz",
-   "description": "El acuerdo con las FARC, elogiado en el extranjero, es constantemente atacado dentro de Colombia y no termina de consolidarse, ¿Por qué? ¿Hay algo en la historia del país que explique la continua violencia?",
-   "url": "https://www.bbc.com/mundo/articles/cwzr53jr1xnpo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-24T12:30:34+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
   },
   {
    "id": "dc87afb6e563",
