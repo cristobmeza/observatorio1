@@ -1,14 +1,34 @@
 {
- "updated": "2026-11-29T05:00:17.789840+00:00",
+ "updated": "2026-11-29T05:59:24.337801+00:00",
  "items": [
+  {
+   "id": "6e8ddd4da7b3",
+   "source": "Al Jazeera",
+   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+   "description": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+   "date": "2026-11-29T05:44:12+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
   {
    "id": "d46cc4f3b249",
    "source": "The Guardian",
-   "title": "Victorian election 2026 live results: One Nation set to win two lower house seats; NSW Labor reacts to Victorian ‘wake up call’",
+   "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
    "description": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard t",
    "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-   "date": "2026-11-29T04:46:22+00:00",
+   "date": "2026-11-29T05:37:39+00:00",
    "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "8b4c4456fa10",
+   "source": "Al Jazeera",
+   "title": "Spain votes as far right eyes first government role in half a century",
+   "description": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+   "date": "2026-11-29T04:50:30+00:00",
+   "category": "Socialismo y pensamiento económico",
    "type": "Prensa"
   },
   {
@@ -29,6 +49,16 @@
    "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
    "date": "2026-11-29T04:14:06+00:00",
    "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "5bb418064d5c",
+   "source": "BBC Mundo",
+   "title": "Las visiones políticas contrapuestas que reflejan la España dividida que acude a las urnas este domingo",
+   "description": "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia.",
+   "url": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T04:04:20+00:00",
+   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -202,6 +232,16 @@
    "type": "Prensa"
   },
   {
+   "id": "dc60704b6cd4",
+   "source": "France 24",
+   "title": "El Alavés asalta el Bernabéu y frena al Real Madrid",
+   "description": "Terminó la racha de diez victorias seguidas para el equipo que dirige José Mourinho. Esta vez no hubo remontada merengue en el Santiago Bernabéu y el cuadro de Chamartín pagó caro sus errores en defensa. Además, el inglés Jude Bellingham se marchó expulsado. El Atlético de Madrid",
+   "url": "https://www.france24.com/es/deportes/20261129-el-alav%C3%A9s-asalta-bernab%C3%A9u-frena-real-madrid",
+   "date": "2026-11-29T02:18:35+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
    "id": "756650837e5c",
    "source": "Radio Cooperativa",
    "title": "Familia de Vozinha llegó al Monumental y se quedó con las ganas de verlo jugar",
@@ -354,8 +394,8 @@
   {
    "id": "0673fa62420e",
    "source": "Al Jazeera",
-   "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-   "description": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+   "title": "Iran war live: Iran says US drone struck boat as fighting rages in Yemen",
+   "description": "Iran's army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
    "date": "2026-11-29T00:00:47+00:00",
    "category": "Oriente Medio",
@@ -792,16 +832,6 @@
    "type": "Prensa"
   },
   {
-   "id": "dd466e426d52",
-   "source": "Al Jazeera",
-   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-   "description": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
-   "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-   "date": "2026-11-28T18:27:22+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "b7cfe339e77f",
    "source": "France 24",
    "title": "En toda Francia se celebran manifestaciones contra la violencia contra las mujeres",
@@ -809,16 +839,6 @@
    "url": "https://www.france24.com/es/europa/20261128-en-toda-francia-se-celebran-manifestaciones-contra-la-violencia-contra-las-mujeres",
    "date": "2026-11-28T18:14:08+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "60667835773b",
-   "source": "Al Jazeera",
-   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-   "description": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-   "date": "2026-11-28T18:06:10+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -1012,16 +1032,6 @@
    "type": "Prensa"
   },
   {
-   "id": "0a9a64f136b9",
-   "source": "France 24",
-   "title": "Taiwán vota en elecciones locales marcadas por la presión de China",
-   "description": "Taiwán celebra unas elecciones locales clave en las que millones de ciudadanos eligen alcaldes y concejales Aunque la campaña se centró en temas como vivienda, transporte y servicios, los resultados son vistos como una prueba de fuerza para los principales partidos de la isla. En",
-   "url": "https://www.france24.com/es/video/20261128-taiw%C3%A1n-vota-en-elecciones-locales-marcadas-por-la-presi%C3%B3n-de-china",
-   "date": "2026-11-28T14:42:34+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "94d72004a58d",
    "source": "Ex-Ante",
    "title": "Vivir y morir en Villa Alemana: la leyenda negra de una ciudad de crímenes, videntes y poetas",
@@ -1120,16 +1130,6 @@
    "date": "2026-11-28T12:14:49+00:00",
    "category": "Oriente Medio",
    "type": "Prensa"
-  },
-  {
-   "id": "5653c0ec3f29",
-   "source": "Naciones Unidas",
-   "title": "Rechazan la petición de Argentina de detener las perforaciones petroleras frente a las islas Malvinas",
-   "description": "El Tribunal del Derecho del Mar rechaza la solicitud de paralizar el proyecto petrolero Sea Lion, al norte de las Malvinas, al considerar que el caso no puede separarse de la disputa sobre la soberanía del archipiélago. Las empresas implicadas aseguran que mantienen sus planes pa",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542221",
-   "date": "2026-11-28T12:00:00+00:00",
-   "category": "Empresas y mercados",
-   "type": "Oficial"
   },
   {
    "id": "a5309e9c36c2",
@@ -1482,36 +1482,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c509147958bf",
-   "source": "Naciones Unidas",
-   "title": "Corredor Seco, recortes y refugiadas, Costa Rica, España... Las noticias del viernes",
-   "description": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño. Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia. Comité de expertos insta a Costa Rica a permitir la entrada de Francesca Albanese. Un experto pide a Esp",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542220",
-   "date": "2026-11-27T12:00:00+00:00",
-   "category": "Europa",
-   "type": "Oficial"
-  },
-  {
-   "id": "795e269480ec",
-   "source": "Naciones Unidas",
-   "title": "El Corredor Seco de América Central entra en la lista de focos de hambre por El Niño",
-   "description": "El fenómeno de El Niño ha situado al Corredor Seco de América Central y a África austral entre los nuevos focos de hambre del mundo. En total, 16 zonas podrían sufrir un deterioro significativo de la inseguridad alimentaria aguda entre diciembre de 2026 y mayo de 2027, según advi",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542219",
-   "date": "2026-11-27T12:00:00+00:00",
-   "category": "África",
-   "type": "Oficial"
-  },
-  {
-   "id": "56877c1812a8",
-   "source": "Naciones Unidas",
-   "title": "Los recortes debilitan la protección de mujeres y niñas refugiadas frente a la violencia",
-   "description": "Los drásticos recortes presupuestarios están debilitando gravemente los servicios de protección para mujeres y niñas refugiadas y apátridas, así como para otras personas expuestas a la violencia de género. Entre ellas está Mariam, que sobrevivió a una década de cautiverio y viola",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542218",
-   "date": "2026-11-27T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
    "id": "d0f1c5b76373",
    "source": "BBC Mundo",
    "title": "La científica mexicana que ayudó a descubrir el origen de los murciélagos y por qué son inmunes a los virus que transmiten",
@@ -1752,36 +1722,6 @@
    "type": "Prensa"
   },
   {
-   "id": "f59a53b48dc4",
-   "source": "Naciones Unidas",
-   "title": "El comercio marítimo mundial se estanca y amenaza con encarecer el costo de la vida",
-   "description": "Los conflictos armados, las restricciones provocadas por la sequía y la incertidumbre comercial están frenando el transporte marítimo mundial. Un nuevo informe de las Naciones Unidas advierte de que el encarecimiento del combustible y del transporte podría reducir el poder adquis",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542217",
-   "date": "2026-11-26T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
-   "id": "ee43faad8166",
-   "source": "Naciones Unidas",
-   "title": "Aumentan los casos de mpox en las Américas y llaman a reforzar la vacunación",
-   "description": "El aumento de los contagios desde septiembre, principalmente en Brasil, y la creciente detección de una variante del virus han llevado a la Organización Panamericana de la Salud a emitir una alerta epidemiológica. En lo que va de año, la región ha registrado más de 3200 casos con",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542216",
-   "date": "2026-11-26T12:00:00+00:00",
-   "category": "Sociedad",
-   "type": "Oficial"
-  },
-  {
-   "id": "51a1f9518ab4",
-   "source": "Naciones Unidas",
-   "title": "Mpox en las Américas, comercio marítimo, Haití, conflicto y ébola…Las noticias del jueves",
-   "description": "La Organización Panamericana de la Salud alerta de un aumento de los casos de mpox en las Américas; el comercio marítimo mundial se estanca en 2026 y el aumento de los costes del transporte amenaza con encarecer los alimentos y la energía; solo uno de cada cuatro centros sanitari",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542215",
-   "date": "2026-11-26T12:00:00+00:00",
-   "category": "Sociedad",
-   "type": "Oficial"
-  },
-  {
    "id": "4fcbd8a8e99a",
    "source": "CIPER Chile",
    "title": "Ya no basta el esfuerzo: la gente espera más del Estado",
@@ -1882,36 +1822,6 @@
    "type": "Prensa"
   },
   {
-   "id": "69573ad9c460",
-   "source": "Naciones Unidas",
-   "title": "Palestina, violencia de género, estrecho de Ormuz, Nepal… Las noticias del miércoles",
-   "description": "El Alto Comisionado para los Derechos Humanos alerta del creciente riesgo de crímenes atroces contra el pueblo palestino; los recortes de ayuda dejan a las mujeres migrantes sin protección frente a la violencia; un nadador cruza el estrecho de Ormuz para denunciar el impacto ambi",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542211",
-   "date": "2026-11-25T12:00:00+00:00",
-   "category": "Sociedad",
-   "type": "Oficial"
-  },
-  {
-   "id": "1977804e2527",
-   "source": "Naciones Unidas",
-   "title": "La ONU pide actuar antes de que se comentan nuevos «crímenes atroces» contra los palestinos",
-   "description": "La continuación de los ataques, las políticas y las violaciones israelíes contra los palestinos hacen temer «un riesgo creciente», advierte ONU Derechos Humanos, que recuerda todos los Estados tienen la obligación de actuar ahora para prevenirlos.",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542209",
-   "date": "2026-11-25T12:00:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Oficial"
-  },
-  {
-   "id": "1984da0ca6ee",
-   "source": "Naciones Unidas",
-   "title": "Violencia sexual: el hijo mayor de Gisèle Pelicot quiere acabar con el silencio de los hombres",
-   "description": "Si su madre luchó por romper el silencio vergonzoso de las mujeres, él quiere romper el silencio encubridor de los hombres: «Hay muchos hombres que saben, que callan y que nunca han dicho nada», asegura David Pelicot.",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542208",
-   "date": "2026-11-25T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
    "id": "90dc373e6f61",
    "source": "The Guardian",
    "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
@@ -1992,36 +1902,6 @@
    "type": "Académica"
   },
   {
-   "id": "dc87afb6e563",
-   "source": "Naciones Unidas",
-   "title": "47.000 feminicidios en 2025: América Latina entre las regiones más golpeadas",
-   "description": "Cada hora mueren cinco mujeres a manos de parejas o familiares en el mundo. En América Latina 24 al día son víctimas de la violencia. Un dato preocupante muestra la violencia de género de forma reveladora en la región: entre 2010 y 2025, los homicidios en general bajaron, casi el",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542207",
-   "date": "2026-11-24T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
-   "id": "11b9f5cb478f",
-   "source": "Naciones Unidas",
-   "title": "La terquedad de trabajar por la paz: el músico colombiano que convirtió un fusil en guitarra",
-   "description": "Diez años después de la firma del Acuerdo de Paz en Colombia, el músico César López vuelve a encontrarse con su escopetarra en la sede de las Naciones Unidas. El instrumento, nacido de uno de los episodios más dolorosos de la violencia en Colombia, encierra una pregunta que sigue",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542203",
-   "date": "2026-11-24T12:00:00+00:00",
-   "category": "América Latina",
-   "type": "Oficial"
-  },
-  {
-   "id": "0f9e6ca75963",
-   "source": "Naciones Unidas",
-   "title": "Proceso de paz en Colombia, violencia contra las mujeres, IA y guerras, gripe aviar… Las noticias del martes",
-   "description": "Guterres pide redoblar los esfuerzos por la paz en Colombia. El brote de ébola agrava la violencia contra las mujeres en la República Democrática del Congo. Cinco mujeres y niñas son asesinadas cada hora por sus parejas o familiares. El Secretario General alerta de los riesgos de",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542206",
-   "date": "2026-11-24T12:00:00+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Oficial"
-  },
-  {
    "id": "b4440bcd1a2a",
    "source": "Organización Mundial del Comercio",
    "title": "El Brasil solicita el establecimiento de un grupo especial de solución de diferencias en relación con los derechos adicionales impuestos por los Estados Unidos",
@@ -2050,36 +1930,6 @@
    "date": "2026-11-23T13:30:48+00:00",
    "category": "Políticas públicas",
    "type": "Académica"
-  },
-  {
-   "id": "a7f87bd0c380",
-   "source": "Naciones Unidas",
-   "title": "La diáspora latinoamericana se triplica 30 años: 48 millones viven fuera de su país de nacimiento",
-   "description": "Un informe sobre migración y población mide cómo la migración ha alterado nacimientos, defunciones y edades. El resultado es contundente: si desde 1990 el saldo migratorio hubiera sido cero, América del Norte tendría hoy un 23% menos de habitantes, Oceanía un 24% menos y Europa u",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542204",
-   "date": "2026-11-23T12:00:00+00:00",
-   "category": "Sociedad",
-   "type": "Oficial"
-  },
-  {
-   "id": "cb9a8d04e372",
-   "source": "Naciones Unidas",
-   "title": "Guterres advierte que la IA traerá un cambio histórico de poder",
-   "description": "La IA no debería ampliar las desigualdades globales, sino estar moldeada por la humanidad, con la humanidad y para toda la humanidad. Las empresas deben pagar por los daños de sus sistemas y crear un «botón de apagado» para emergencias.",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542202",
-   "date": "2026-11-23T12:00:00+00:00",
-   "category": "Empresas y mercados",
-   "type": "Oficial"
-  },
-  {
-   "id": "ac0b8486ab09",
-   "source": "Naciones Unidas",
-   "title": "Ataques contra civiles en Ucrania, IA, violencia machista… las noticias del lunes",
-   "description": "La guerra en Ucrania se intensifica: un ataque con drones contra un bloque de viviendas deja once muertos y los apagones se extienden por todo el país. En Barbados, el Secretario General pide un marco multilateral para gestionar los riesgos de la inteligencia artificial. Y ONU Mu",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542201",
-   "date": "2026-11-23T12:00:00+00:00",
-   "category": "Sociedad",
-   "type": "Oficial"
   },
   {
    "id": "9d6b5304f1df",
@@ -2122,16 +1972,6 @@
    "type": "Oficial"
   },
   {
-   "id": "386085e4c143",
-   "source": "Naciones Unidas",
-   "title": "La COP31 termina sin pacto climático por la división sobre los combustibles fósiles",
-   "description": "El titular de la ONU califica el fracaso como un revés “profundamente decepcionante” y advierte que \"no hay ambigüedad en la ciencia\". \"No podemos apagar el fuego mientras le echamos combustible\", dijo, acusando a los poderosos intereses de los combustibles fósiles de obstruir la",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542199",
-   "date": "2026-11-22T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
    "id": "086e2986da51",
    "source": "Estudios Públicos (CEP)",
    "title": "Modernizar el Estado sin escándalo",
@@ -2150,26 +1990,6 @@
    "date": "2026-11-20T12:38:25+00:00",
    "category": "Políticas públicas",
    "type": "Académica"
-  },
-  {
-   "id": "22b9b4891a4d",
-   "source": "Naciones Unidas",
-   "title": "Discordia en la COP31, Ucrania, Afganistán y hambre global: las noticias del viernes",
-   "description": "Discordia en el último día de la cumbre del clima contra el borrador del acuerdo. Ucrania registra el máximo de niños muertos en casi cuatro años. En Afganistán, la mitad de las organizaciones de mujeres anuncia que tendrá que cerrar sus servicios por falta de dinero. El Programa",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542198",
-   "date": "2026-11-20T12:00:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Oficial"
-  },
-  {
-   "id": "28709fcfa3bd",
-   "source": "Naciones Unidas",
-   "title": "COP31: Sin mención a los combustibles fósiles, no habrá acuerdo, aseguran varios países",
-   "description": "Los países definieron seis prioridades que deseaban ver reflejadas en el acuerdo: la necesidad de una transición, decidir con la ciencia en la mano, obligar a pagar a quienes contaminan, electrificar los países con base en las energías limpias, reducir las emisiones de metano y f",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542196",
-   "date": "2026-11-20T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
   },
   {
    "id": "3ea436713532",
@@ -2202,46 +2022,6 @@
    "type": "Académica"
   },
   {
-   "id": "802397a77c8d",
-   "source": "Naciones Unidas",
-   "title": "No se necesita aprobación del gobierno para formar una asociación",
-   "description": "Ante la reducción del espacio público por parte de los Gobiernos, un Comité de la ONU emite un observación general sobre el Pacto Internacional de Derechos Civiles y Políticos: la libertad de asociación, reconocida en las leyes internacionales, permite a las personas unirse de fo",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542195",
-   "date": "2026-11-19T12:00:00+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Oficial"
-  },
-  {
-   "id": "22d422e119b8",
-   "source": "Naciones Unidas",
-   "title": "COP31: Los combustibles fósiles quedan fuera del borrador del acuerdo",
-   "description": "La decisión preocupa a los activistas presentes en la Conferencia y exigen un plan significativo que proteja a todo el mundo. Actualmente, el borrador sí respalda la meta de Turquía de aumentar al 35% la proporción de electricidad en el consumo final de energía mundial para 2035 ",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542194",
-   "date": "2026-11-19T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
-   "id": "0814133f0656",
-   "source": "Naciones Unidas",
-   "title": "Myanmar, COP31 y El Niño en Guatemala… las noticias del jueves",
-   "description": "La Corte Internacional de Justicia declara a Myanmar responsable de genocidio contra los rohinyá. En la COP31 desaparece del borrador final la salida de los combustibles fósiles. El Niño deja a más de tres millones de guatemaltecos en riesgo de hambre.",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542193",
-   "date": "2026-11-19T12:00:00+00:00",
-   "category": "Derecho internacional",
-   "type": "Oficial"
-  },
-  {
-   "id": "0bdc53589be3",
-   "source": "Naciones Unidas",
-   "title": "La Corte Internacional de Justicia declara a Myanmar culpable de genocidio contra los rohinyás",
-   "description": "La Corte Internacional de Justicia, el principal órgano judicial de la ONU, dictó este jueves su sentencia en el caso “Gambia contra Myanmar” sobre la aplicación de la Convención sobre el Genocidio, en la que declara a Myanmar responsable del crimen cometido contra la etnia rohin",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542191",
-   "date": "2026-11-19T12:00:00+00:00",
-   "category": "Jurisprudencia",
-   "type": "Oficial"
-  },
-  {
    "id": "ec27049b0f67",
    "source": "Organización Mundial del Comercio",
    "title": "Panamá solicita adherirse al Acuerdo sobre Tecnología de la Información ampliado",
@@ -2269,76 +2049,6 @@
    "url": "https://www.wto.org/spanish/news_s/news26_s/stud_19nov26_558_s.htm",
    "date": "2026-11-19T00:00:00+00:00",
    "category": "Comercio internacional",
-   "type": "Oficial"
-  },
-  {
-   "id": "dd1639ffa76d",
-   "source": "Naciones Unidas",
-   "title": "COP31: 21 asuntos sin resolver a tres días del final",
-   "description": "La cumbre del clima de Antalya acumula asuntos entre corchetes, lo que significa “sin acuerdo” en jerga diplomática. No son temas menores, sino capítulos como financiación, el abandono de los combustibles fósiles y adaptación al cambio climático. Todo ello mientras arranca el seg",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542190",
-   "date": "2026-11-18T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
-   "id": "7e3ebfd07f73",
-   "source": "Naciones Unidas",
-   "title": "Impulsados por China, los registros de patentes alcanzan un récord",
-   "description": "De las aproximadamente 224.000 solicitudes adicionales presentadas en el mundo en 2025, 113.693 lo fueron en China. Con cerca de 1,9 millones de solicitudes, el país se mantiene ampliamente a la cabeza del ranking mundial, por delante de Estados Unidos (489.766), Japón (466.301),",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542189",
-   "date": "2026-11-18T12:00:00+00:00",
-   "category": "China y Asia",
-   "type": "Oficial"
-  },
-  {
-   "id": "897bff50b480",
-   "source": "Naciones Unidas",
-   "title": "El Darién se vacía: los cruces caen un 90 %, mientras nace una gran ruta migratoria hacia el sur de América",
-   "description": "Muchos venezolanos están regresando a casa y muchos cubanos se están instalando en Brasil y Uruguay. \"La migración no ha parado: la gente busca nuevas rutas y otras direcciones\", señala la agencia de la ONU para las migraciones.",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542188",
-   "date": "2026-11-18T12:00:00+00:00",
-   "category": "América Latina",
-   "type": "Oficial"
-  },
-  {
-   "id": "d0d748d6c970",
-   "source": "Naciones Unidas",
-   "title": "Alerta: Los antibióticos están dejando de funcionar contra infecciones comunes",
-   "description": "La agencia de la salud señala que hay tres líneas de defensa de antibióticos, pero cada vez que cae una, los pacientes se acercan más a no tener buenas opciones en absoluto. Además, en los hospitales donde se toman pocas muestras de sangre para identificar la bacteria detrás de u",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542187",
-   "date": "2026-11-18T12:00:00+00:00",
-   "category": "Sociedad",
-   "type": "Oficial"
-  },
-  {
-   "id": "c7aeb14f917e",
-   "source": "Naciones Unidas",
-   "title": "Manila, Yemen, pensiones y alpacas… las noticias del miércoles",
-   "description": "Líderes mundiales se reúnen en Manila para erradicar la violencia contra los niños, mientras UNICEF cuenta 64 menores muertos en Yemen en tres meses de escalada. La CEPAL publica su Panorama Social con un mensaje: las pensiones evitan que los mayores caigan en la pobreza. Y qué p",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542185",
-   "date": "2026-11-18T12:00:00+00:00",
-   "category": "Sociedad",
-   "type": "Oficial"
-  },
-  {
-   "id": "3989e9eeefdd",
-   "source": "Naciones Unidas",
-   "title": "Bolivia, Estados Unidos y México pierden su estatus de países libres del sarampión",
-   "description": "La agencia de la ONU para la salud en las Américas alerta de que la transmisión endémica se ha restablecido en los tres países, en un año que multiplica por cuatro los casos en las Américas: 58.213 contagios y 82 muertes. El descenso de las tasas de vacunación ha propiciado el re",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542184",
-   "date": "2026-11-17T12:00:00+00:00",
-   "category": "América Latina",
-   "type": "Oficial"
-  },
-  {
-   "id": "5a333fcf87a4",
-   "source": "Naciones Unidas",
-   "title": "COP31: La protección de los océanos llega a la mesa de negociaciones",
-   "description": "Desde identificar la vida marina en una simple taza de agua marina hasta recurrir a los conocimientos indígenas para prevenir incendios forestales, científicos y comunidades indígenas mostraron el martes en la COP31 propuestas para proteger la naturaleza, pero la falta de financi",
-   "url": "https://news.un.org/feed/view/es/story/2026/11/1542183",
-   "date": "2026-11-17T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Oficial"
   },
   {
