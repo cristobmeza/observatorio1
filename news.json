@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-29T05:59:24.337801+00:00",
+ "updated": "2026-11-29T07:07:24.013229+00:00",
  "items": [
   {
-   "id": "6e8ddd4da7b3",
+   "id": "a689719c98d1",
    "source": "Al Jazeera",
-   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
-   "description": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
-   "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
-   "date": "2026-11-29T05:44:12+00:00",
+   "title": "Journalism is quietly stifled across Latin America",
+   "description": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
+   "url": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+   "date": "2026-11-29T06:41:06+00:00",
    "category": "Oriente Medio",
    "type": "Prensa"
   },
@@ -17,8 +17,38 @@
    "title": "Victorian election 2026 live results: Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’; One Nation set to win two lower house seats",
    "description": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard t",
    "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-   "date": "2026-11-29T05:37:39+00:00",
+   "date": "2026-11-29T06:39:26+00:00",
    "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "eb95b9d1a7a5",
+   "source": "The Guardian",
+   "title": "Help Neets into work or education to limit impact of shrinking population, experts say",
+   "description": "Message follows Alan Milburn’s ambitious report designed to help young people enter the workforce Alan Milburn’s plans to tackle the Neet crisis could help mitigate concerns over shrinking populations, according to experts. In many countries there has been a decline in the averag",
+   "url": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
+   "date": "2026-11-29T06:00:00+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "39b7e5fc3a79",
+   "source": "Deutsche Welle",
+   "title": "Más de 40 muertos dejan bombardeos lanzados por el Gobierno militar en cinco regiones de Birmania",
+   "description": "Los ataques fueron lanzados por el Gobierno militar en Birmania, según informó el Consejo Ejecutivo Interino, autoridad local vinculada a las fuerzas opositoras.",
+   "url": "https://www.dw.com/es/más-de-40-muertos-dejan-bombardeos-lanzados-por-el-gobierno-militar-en-cinco-regiones-de-birmania/a-80089036?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-11-29T05:57:00+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "6e8ddd4da7b3",
+   "source": "Al Jazeera",
+   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+   "description": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+   "date": "2026-11-29T05:44:12+00:00",
+   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -394,7 +424,7 @@
   {
    "id": "0673fa62420e",
    "source": "Al Jazeera",
-   "title": "Iran war live: Iran says US drone struck boat as fighting rages in Yemen",
+   "title": "LIVE: Iran says US drone struck boat as fighting rages in Yemen",
    "description": "Iran's army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
    "date": "2026-11-29T00:00:47+00:00",
@@ -752,16 +782,6 @@
    "type": "Prensa"
   },
   {
-   "id": "7a3a64baea70",
-   "source": "Al Jazeera",
-   "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-   "description": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
-   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-   "date": "2026-11-28T18:48:52+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "437e89b102a6",
    "source": "Ex-Ante",
    "title": "La fórmula de la brasileña Natura para competir en el mercado de belleza en Chile (y sus alianzas con Falabella y Rappi)",
@@ -1012,16 +1032,6 @@
    "type": "Prensa"
   },
   {
-   "id": "2705d31a4956",
-   "source": "The Guardian",
-   "title": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
-   "description": "One man due to be sentenced in January after pleading guilty to sexually assaulting 17-year-old girl Police investigating claims of widespread sexual abuse of children in Southampton have arrested more than 30 people. One man is due to be sentenced in January after pleading guilt",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
-   "date": "2026-11-28T14:55:46+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "319086f4480f",
    "source": "France 24",
    "title": "Informe desde Madrid: ¿en qué consiste la jornada de reflexión en España previo a las elecciones?",
@@ -1202,16 +1212,6 @@
    "type": "Prensa"
   },
   {
-   "id": "532d4efe3d6d",
-   "source": "Deutsche Welle",
-   "title": "La apuesta de Asia Central para alejarse de Rusia está llena de retos",
-   "description": "El Corredor Medio aspira a convertirse en un puente entre Europa y Asia y a reducir la dependencia de Asia Central respecto a Rusia. Un camino plagado de obstáculos.",
-   "url": "https://www.dw.com/es/la-apuesta-de-asia-central-para-alejarse-de-rusia-está-llena-de-retos/a-80081264?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-11-28T08:39:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
    "id": "9dc2e4fb8c18",
    "source": "The Guardian",
    "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
@@ -1222,21 +1222,21 @@
    "type": "Prensa"
   },
   {
-   "id": "3ec1db3de125",
-   "source": "The Guardian",
-   "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-   "description": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been de",
-   "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-   "date": "2026-11-28T05:00:30+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "166d2227a688",
    "source": "The Guardian",
    "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
    "description": "I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise. My colleagues and I had been working our way through more",
    "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
+   "date": "2026-11-28T05:00:30+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "3ec1db3de125",
+   "source": "The Guardian",
+   "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+   "description": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been de",
+   "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
    "date": "2026-11-28T05:00:30+00:00",
    "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
