@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:39:56.912686+00:00",
+ "updated": "2026-11-29T16:41:55.073580+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -44,12 +44,12 @@
   },
   "BBC Mundo": {
    "ok": true,
-   "n": 34,
+   "n": 33,
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml"
   },
   "Deutsche Welle": {
    "ok": true,
-   "n": 17,
+   "n": 18,
    "url": "https://rss.dw.com/xml/rss-sp-all"
   },
   "France 24": {
@@ -69,7 +69,7 @@
   },
   "Agencia EFE": {
    "ok": false,
-   "err": "HTTP Error 500: Internal Server Error"
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "Biblioteca del Congreso Nacional": {
    "ok": false,
@@ -114,9 +114,8 @@
    "err": "HTTP Error 404: Not Found"
   },
   "Naciones Unidas": {
-   "ok": true,
-   "n": 30,
-   "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml"
+   "ok": false,
+   "err": "not well-formed (invalid token): line 1, column 0"
   },
   "Fondo Monetario Internacional": {
    "ok": false,
