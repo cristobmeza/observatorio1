@@ -1,6 +1,136 @@
 {
- "updated": "2026-11-29T11:45:30.988499+00:00",
+ "updated": "2026-11-29T12:52:27.859984+00:00",
  "items": [
+  {
+   "id": "aa8533065c79",
+   "source": "Ex-Ante",
+   "title": "Criteria: aprobación de Kast sube 8 puntos en dos semanas y llega a 26% (Lea aquí la encuesta completa)",
+   "description": "En la evaluación de instituciones públicas, PDI (57%) y Carabineros (56%) concentran la mayor aprobación. Las peor evaluadas son el Senado (7% aprueba y 79%…",
+   "url": "https://www.ex-ante.cl/politica/criteria-aprobacion-kast-llega-26/",
+   "date": "2026-11-29T12:32:36+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "523f0e1014fe",
+   "source": "Radio Cooperativa",
+   "title": "Detuvieron a los 14 franceses que ingresaron al monumento Gigante de Tarapacá",
+   "description": "La Brigada Investigadora de Delitos Contra el Medio Ambiente y Patrimonio Cultural (Bidema) Arica de la PDI detuvo en Calama a 14 ciudadanos de nacionalidad francesa este sábado , acusados del delito de daños a monumentos nacionales tras ingresar de forma no autorizada al cerro U",
+   "url": "https://www.cooperativa.cl/noticias/pais/region-de-arica/detuvieron-a-los-14-franceses-que-ingresaron-al-monumento-gigante-de/2026-11-29/092651.html",
+   "date": "2026-11-29T12:26:51+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "16981a87ea6a",
+   "source": "The Guardian",
+   "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+   "description": "Likud leader Netanyahu, who is fighting for political survival, has offered to rotate top job with main rival Gadi Eisenkot has met Benjamin Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of ",
+   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "date": "2026-11-29T12:23:02+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "15bae3f87561",
+   "source": "Radio Cooperativa",
+   "title": "River Plate venció a Instituto y jugará con Independiente en semis del Clausura argentino",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-argentina/river-plate-vencio-a-instituto-y-jugara-con-independiente-en-semis-del/2026-11-29/091816.html",
+   "date": "2026-11-29T12:18:16+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "8b5b33d2d48d",
+   "source": "Al Jazeera",
+   "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+   "description": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+   "date": "2026-11-29T12:16:59+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "48666cb1ee9d",
+   "source": "Al Jazeera",
+   "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+   "description": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+   "date": "2026-11-29T12:15:03+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "1f4b77247f6d",
+   "source": "Deutsche Welle",
+   "title": "38 millones de votantes están llamados a decidir el futuro de España",
+   "description": "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno. Las mesas de votación estarán abiertas hasta las 20:00 horas.",
+   "url": "https://www.dw.com/es/38-millones-de-votantes-están-llamados-a-decidir-el-futuro-de-españa/live-80089302?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-11-29T12:09:00+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "4dc1ca61c9df",
+   "source": "Al Jazeera",
+   "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+   "description": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+   "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+   "date": "2026-11-29T12:05:31+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "67e052a452b4",
+   "source": "The Guardian",
+   "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
+   "description": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances I’ll wrap up the blog there for now: Users of streaming services like Netflix, Amazon Prime and Disney+ may have to pay for the BBC licence fee – even if they don’t use the publi",
+   "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+   "date": "2026-11-29T12:02:57+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "633ccfbda6aa",
+   "source": "France 24",
+   "title": "🔴 En directo: España vota en unas elecciones que ponen en juego la continuidad de Pedro Sánchez",
+   "description": "",
+   "url": "https://www.france24.com/es/europa/20261129-en-directo-espa%C3%B1a-vota-en-unas-elecciones-que-ponen-en-juego-la-continuidad-de-s%C3%A1nchez",
+   "date": "2026-11-29T12:02:10+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "83d5f6786fad",
+   "source": "The Guardian",
+   "title": "Are Britain’s railways becoming less safe?",
+   "description": "After derailments, a rise in assaults and worrying summer heat, a regulator admits there are ‘lots of things that keep me awake’ One remarkable feat of transport systems is making passengers all but forget, whether crossing the air bridge for a flight or stepping through the slid",
+   "url": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
+   "date": "2026-11-29T12:00:08+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "4f642a5d2764",
+   "source": "BBC Mundo",
+   "title": "\"Espero que otras mujeres se sientan más empoderadas para defenderse\": las complicaciones del parto que nunca desaparecen",
+   "description": "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz.",
+   "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T11:56:15+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "95659b3ce1d1",
+   "source": "Al Jazeera",
+   "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
+   "description": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
+   "date": "2026-11-29T11:44:09+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
   {
    "id": "00b13ec80444",
    "source": "Ex-Ante",
@@ -19,6 +149,16 @@
    "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
    "date": "2026-11-29T11:37:11+00:00",
    "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "b4f0864d4b0a",
+   "source": "Ex-Ante",
+   "title": "Sanchez y Feijóo ya votaron: cómo llegan los candidatos a las elecciones de España de hoy, según las encuestas finales",
+   "description": "De acuerdo con un promedio de los últimos sondeos de esta semana, realizado por el diario El País de cara a las elecciones en España…",
+   "url": "https://www.ex-ante.cl/internacional/elecciones-espana-encuestas-finales/",
+   "date": "2026-11-29T11:28:59+00:00",
+   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -52,20 +192,10 @@
    "type": "Prensa"
   },
   {
-   "id": "67e052a452b4",
-   "source": "The Guardian",
-   "title": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
-   "description": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances Powell acknowledged that while the marked academic testing scores of British schools over the past decade had gone up, “the disadvantage gaps has not narrowed at all”. She highli",
-   "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
-   "date": "2026-11-29T11:02:34+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "1fc0cb38a8fb",
    "source": "The Guardian",
    "title": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
-   "description": "Education secretary speaks as child sexual abuse survivors call for channel to pull documentary Channel 4’s decision to give Huw Edwards a platform is “deeply disappointing”, the education secretary has said, as survivors of sexual abuse called on the broadcaster to cancel plans ",
+   "description": "Education secretary speaks as child sexual abuse survivors call for channel to pull documentary UK politics live – latest updates Channel 4’s decision to give Huw Edwards a platform is “deeply disappointing”, the education secretary has said, as survivors of sexual abuse called o",
    "url": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
    "date": "2026-11-29T10:59:44+00:00",
    "category": "Relaciones internacionales y geopolítica",
@@ -112,16 +242,6 @@
    "type": "Prensa"
   },
   {
-   "id": "1f4b77247f6d",
-   "source": "Deutsche Welle",
-   "title": "38 millones de votantes están llamados a decidir el futuro de España",
-   "description": "Las elecciones permitirán conformar el Parlamento que elegirá al presidente del Gobierno. Las mesas de votación estarán abiertas hasta las 20:00 horas.",
-   "url": "https://www.dw.com/es/38-millones-de-votantes-están-llamados-a-decidir-el-futuro-de-españa/live-80089302?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-11-29T10:35:00+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
    "id": "508bfc800d15",
    "source": "The Guardian",
    "title": "Spain voting in election that could put far right in power for first time since Franco",
@@ -134,7 +254,7 @@
   {
    "id": "56aae917ad98",
    "source": "Al Jazeera",
-   "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+   "title": "Israeli settler industries in West Bank strangling the Palestinian economy",
    "description": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
    "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
    "date": "2026-11-29T10:29:24+00:00",
@@ -382,16 +502,6 @@
    "type": "Prensa"
   },
   {
-   "id": "eb95b9d1a7a5",
-   "source": "The Guardian",
-   "title": "Help Neets into work or education to limit impact of shrinking population, experts say",
-   "description": "Message follows Alan Milburn’s ambitious report designed to help young people enter the workforce Alan Milburn’s plans to tackle the Neet crisis could help mitigate concerns over shrinking populations, according to experts. In many countries there has been a decline in the averag",
-   "url": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
-   "date": "2026-11-29T06:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "39b7e5fc3a79",
    "source": "Deutsche Welle",
    "title": "Más de 40 muertos dejan bombardeos lanzados por el Gobierno militar en cinco regiones de Birmania",
@@ -399,46 +509,6 @@
    "url": "https://www.dw.com/es/más-de-40-muertos-dejan-bombardeos-lanzados-por-el-gobierno-militar-en-cinco-regiones-de-birmania/a-80089036?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-11-29T05:57:00+00:00",
    "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "6e8ddd4da7b3",
-   "source": "Al Jazeera",
-   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
-   "description": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
-   "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
-   "date": "2026-11-29T05:44:12+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "8b4c4456fa10",
-   "source": "Al Jazeera",
-   "title": "Spain votes as far right eyes first government role in half a century",
-   "description": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
-   "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-   "date": "2026-11-29T04:50:30+00:00",
-   "category": "Socialismo y pensamiento económico",
-   "type": "Prensa"
-  },
-  {
-   "id": "27e95d03f84a",
-   "source": "Al Jazeera",
-   "title": "Eight European countries call on Palestinian Authority to hold elections",
-   "description": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
-   "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
-   "date": "2026-11-29T04:40:10+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "08d7910b241a",
-   "source": "Al Jazeera",
-   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-   "description": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
-   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-   "date": "2026-11-29T04:14:06+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -622,16 +692,6 @@
    "type": "Prensa"
   },
   {
-   "id": "765659ec5231",
-   "source": "Radio Cooperativa",
-   "title": "La Serena rescató un empate ante Colo Colo y se ilusionó con entrar a Sudamericana",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/la-serena-rescato-un-empate-ante-colo-colo-y-se-ilusiono-con-entrar-a/2026-11-28/225348.html",
-   "date": "2026-11-29T01:53:48+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "4fc63b3bd04a",
    "source": "Radio Cooperativa",
    "title": "Bolivia amenazó con no disputar el tercer puesto del Mundial de fútbol de talla baja",
@@ -639,16 +699,6 @@
    "url": "https://www.cooperativa.cl/noticias/deportes/futbol/internacional/bolivia-amenazo-con-no-disputar-el-tercer-puesto-del-mundial-de-futbol/2026-11-28/224946.html",
    "date": "2026-11-29T01:49:46+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "2be76577bf5b",
-   "source": "Radio Cooperativa",
-   "title": "Colo Colo lamentó empate con La Serena en su último duelo como local en la Liga",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo cerró sus partidos como anfitrión en la Liga de Primera con un luchado empate 2-2 frente a Deportes La Serena por la penúltima fecha, resultado que le permitió a los \"granates\" mantenerse en carrera por clasificar",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/colo-colo-lamento-empate-con-la-serena-en-su-ultimo-duelo-como-local-en/2026-11-28/224307.html",
-   "date": "2026-11-29T01:43:07+00:00",
-   "category": "Partidos políticos",
    "type": "Prensa"
   },
   {
@@ -892,16 +942,6 @@
    "type": "Prensa"
   },
   {
-   "id": "16981a87ea6a",
-   "source": "The Guardian",
-   "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-   "description": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival The Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political su",
-   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-   "date": "2026-11-28T20:04:23+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "38e6d870bbaf",
    "source": "BBC Mundo",
    "title": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
@@ -1022,16 +1062,6 @@
    "type": "Prensa"
   },
   {
-   "id": "b4f0864d4b0a",
-   "source": "Ex-Ante",
-   "title": "España: qué dicen las encuestas finales para las elecciones de hoy donde Sánchez se juega su permanencia",
-   "description": "De acuerdo con un promedio de los últimos sondeos de esta semana, realizado por el diario El País de cara a las elecciones en España…",
-   "url": "https://www.ex-ante.cl/internacional/elecciones-espana-encuestas-finales/",
-   "date": "2026-11-28T17:28:59+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
    "id": "0702ec3421bf",
    "source": "France 24",
    "title": "Gestación subrogada en México: “El vacío jurídico está permitiendo que el negocio florezca”",
@@ -1069,16 +1099,6 @@
    "url": "https://www.ciperchile.cl/2026/11/28/y-usted-calladita-el-poder-y-los-limites-de-lo-aceptable-en-el-debate-electoral-espanol/?utm_source=rss&utm_medium=rss&utm_campaign=y-usted-calladita-el-poder-y-los-limites-de-lo-aceptable-en-el-debate-electoral-espanol",
    "date": "2026-11-28T16:20:16+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "d2e6dcc412d1",
-   "source": "France 24",
-   "title": "La oposición conserva sus bastiones, mientras el oficialismo logra avances en las elecciones locales de Taiwán",
-   "description": "El KMT, cuyo presidente se reunió en abril con Xi Jinping y está a favor de los vínculos con Beijing, ganó una reñida batalla por el control de la capital, Taipéi, en la que el nominado del PDP era el académico sancionado por China Puma Shen. Al mismo tiempo, el partido gobernant",
-   "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261128-la-oposici%C3%B3n-conserva-sus-bastiones-mientras-el-oficialismo-logra-avances-en-las-elecciones-locales-de-taiw%C3%A1n",
-   "date": "2026-11-28T16:18:59+00:00",
-   "category": "Partidos políticos",
    "type": "Prensa"
   },
   {
@@ -1139,26 +1159,6 @@
    "url": "https://www.ex-ante.cl/entrevista/antonio-walker-aborda-candidatura-cpc/",
    "date": "2026-11-28T15:44:01+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "319086f4480f",
-   "source": "France 24",
-   "title": "Informe desde Madrid: ¿en qué consiste la jornada de reflexión en España previo a las elecciones?",
-   "description": "España entra en jornada de reflexión antes de las elecciones. Durante este día, la legislación electoral prohíbe la propaganda política, la difusión de entrevistas a candidatos y cualquier llamado al voto, tanto por parte de medios como de partidos. Mientras la mayoría de aspiran",
-   "url": "https://www.france24.com/es/video/20261128-informe-desde-barcelona-en-qu%C3%A9-consiste-la-jornada-de-reflexi%C3%B3n-en-espa%C3%B1a-previo-a-las-elecciones",
-   "date": "2026-11-28T14:46:13+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "94d72004a58d",
-   "source": "Ex-Ante",
-   "title": "Vivir y morir en Villa Alemana: la leyenda negra de una ciudad de crímenes, videntes y poetas",
-   "description": "Un nuevo femicidio devuelve a la comuna a las páginas policiales. Pero la ciudad de los molinos y escenario de las falsas apariciones de la…",
-   "url": "https://www.ex-ante.cl/cronica/vivir-morir-en-villa-alemana-leyenda-negra/",
-   "date": "2026-11-28T14:22:13+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -1959,16 +1959,6 @@
    "url": "https://www.theguardian.com/world/2026/nov/25/indian-cockroach-movement-leader-asks-court-for-permission-to-fly-to-uk",
    "date": "2026-11-25T11:15:35+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "720a4170f446",
-   "source": "BBC Mundo",
-   "title": "\"La chica del metro\", la influencer que pasó 2 meses en una unidad psiquiátrica por error",
-   "description": "Los vídeos que la creadora de contenido grabó bailando en el metro de Londres se hicieron virales en internet en 2023.",
-   "url": "https://www.bbc.com/mundo/articles/cwm25mze7950o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-25T10:50:11+00:00",
-   "category": "América Latina",
    "type": "Prensa"
   },
   {
