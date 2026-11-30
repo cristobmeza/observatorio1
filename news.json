@@ -1,14 +1,254 @@
 {
- "updated": "2026-11-30T14:58:57.515363+00:00",
+ "updated": "2026-11-30T16:01:39.958303+00:00",
  "items": [
   {
    "id": "ae65d4a797c0",
    "source": "The Guardian",
-   "title": "Burnham tells liaison committee cyberattack on DWP was ‘enabled by AI’ – UK politics live",
+   "title": "Burnham says he wants global agreement on AI controls – UK politics live",
    "description": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence technology is moving, Do",
    "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-   "date": "2026-11-30T14:53:44+00:00",
+   "date": "2026-11-30T15:52:10+00:00",
    "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "c0548f7aafde",
+   "source": "Ex-Ante",
+   "title": "[Confidencial] Cómo fue la despedida a Niu Qingbao, el poderoso embajador de China en Chile",
+   "description": "El canciller Francisco Pérez Mackenna le entregó el viernes la Orden al Mérito de Chile en el grado de Gran Cruz, una de las condecoraciones…",
+   "url": "https://www.ex-ante.cl/internacional/despedida-poderoso-embajador-china/",
+   "date": "2026-11-30T15:52:08+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "ba951a781fb1",
+   "source": "The Guardian",
+   "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+   "description": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant amid a risk of fraud UK politics live – latest updates A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revea",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+   "date": "2026-11-30T15:45:27+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "56637859896d",
+   "source": "Radio Cooperativa",
+   "title": "Antonio Walker quedó como único candidato para liderar la CPC tras retiro de su competidor",
+   "description": "Richard von Appen, presidente Ultramar y exlíder de la Sociedad de Fomento Fabril (Sofofa), decidió retirar su candidatura para presidir la Confederación de la Producción del Comercio (CPC) , lo que dejó al presidente de la Sociedad Nacional de Agricultura (SNA), Antonio Walker ,",
+   "url": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-quedo-como-unico-candidato-para-liderar-la-cpc-tras/2026-11-30/123828.html",
+   "date": "2026-11-30T15:38:28+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "18b95b9282ef",
+   "source": "Al Jazeera",
+   "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+   "description": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
+   "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
+   "date": "2026-11-30T15:35:47+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "874ea639577f",
+   "source": "Radio Cooperativa",
+   "title": "Jugadores de Concepción fueron acusados de incumplir las bases del torneo",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El árbitro del partido entre Deportes Concepción y Universidad de Chile (1-5), Rodrigo Carvajal, informó del incumplimiento de las bases del torneo de la Liga de Primera luego de detectar el uso de medias blancas en cinco j",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/deportes-concepcion/jugadores-de-concepcion-fueron-acusados-de-incumplir-las-bases-del-torneo/2026-11-30/123053.html",
+   "date": "2026-11-30T15:30:53+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
+   "id": "221b58e74d07",
+   "source": "Río en Línea",
+   "title": "Tras escándalo de corrupción y renuncia de alcalde en prisión: Daniel Quezada asumirá en Río Bueno",
+   "description": "Río Bueno ya tiene nuevo alcalde. Daniel Mauricio Quezada Pérez fue elegido este lunes 30 de noviembre como máxima autoridad comunal, luego de una sesión extraordinaria del Concejo Municipal convocada para resolver la vacancia dejada por Luis Reyes Álvarez. La elección estuvo mar",
+   "url": "https://www.rioenlinea.cl/tras-escandalo-de-corrupcion-y-renuncia-de-alcalde-en-prision-daniel-quezada-asumira-en-rio-bueno/",
+   "date": "2026-11-30T15:24:42+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "d4ec9709be24",
+   "source": "Al Jazeera",
+   "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+   "description": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
+   "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
+   "date": "2026-11-30T15:22:27+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "5dc7a2653fac",
+   "source": "Radio Cooperativa",
+   "title": "Analista español: El PSOE siempre les habló a las mayorías, salvo en los últimos ocho años",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/mundo/espana/analista-espanol-el-psoe-siempre-les-hablo-a-las-mayorias-salvo-en-los/2026-11-30/122049.html",
+   "date": "2026-11-30T15:20:49+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "21539d57163e",
+   "source": "Al Jazeera",
+   "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+   "description": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
+   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+   "date": "2026-11-30T15:20:40+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "3bd744417c37",
+   "source": "Ex-Ante",
+   "title": "Codelco: más que quién es el dueño, importa cómo ejerce",
+   "description": "Ejercer bien la propiedad exige algo más sencillo: que el Estado asuma su responsabilidad. Ser dueño no basta: hay que ejercer como tal. Codelco volvió…",
+   "url": "https://www.ex-ante.cl/afteroffice/codelco-importa-como-ejerce/",
+   "date": "2026-11-30T15:20:01+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "2e3e5f9ed1b4",
+   "source": "The Guardian",
+   "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+   "description": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path t",
+   "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+   "date": "2026-11-30T15:19:59+00:00",
+   "category": "Socialismo y pensamiento económico",
+   "type": "Prensa"
+  },
+  {
+   "id": "62e61de567ab",
+   "source": "Radio Cooperativa",
+   "title": "Gigante de Tarapacá: arqueólogo cuestionó los recortes a la protección del patrimonio",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/cultura/patrimonio/chile/gigante-de-tarapaca-arqueologo-cuestiono-los-recortes-a-la-proteccion/2026-11-30/121905.html",
+   "date": "2026-11-30T15:19:05+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "b719e7ec26e7",
+   "source": "Radio Cooperativa",
+   "title": "La Roja sub 17 vence a Marruecos en dieciseisavos del Mundial",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Este lunes, la selección chilena sub 17 dirigida por Ariel Leporati se mide ante Marruecos en dieciseisavos de final del Mundial de la categoría en Catar: Chile 1-0 Marruecos , Primer tiempo. Aspire Zone, Cancha 7. Sigue el",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/mundial-sub-17/la-roja-sub-17-vence-a-marruecos-en-dieciseisavos-del-mundial/2026-11-30/121812.html",
+   "date": "2026-11-30T15:18:12+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "02166fbf450c",
+   "source": "The Guardian",
+   "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+   "description": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed specu",
+   "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+   "date": "2026-11-30T15:10:33+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "2a4cb340b61e",
+   "source": "France 24",
+   "title": "Duma: cómo Siria y Rusia encubrieron un ataque químico",
+   "description": "Ocho años después del ataque químico en Duma, que marcó la guerra de Siria, supervivientes, testigos y actores internacionales rompen su silencio. Una investigación de nuestra corresponsal Jenna Le Bras reconstruye la operación de encubrimiento y desinformación que intentó borrar",
+   "url": "https://www.france24.com/es/programas/reporteros/20261130-duma-c%C3%B3mo-siria-y-rusia-encubrieron-un-ataque-qu%C3%ADmico",
+   "date": "2026-11-30T15:06:16+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "fd8ff8cf7ada",
+   "source": "France 24",
+   "title": "\"La España de Feijóo y Abascal\": así es el proyecto común del PP y Vox",
+   "description": "España vira a la derecha con el Partido Popular (PP) de Alberto Núñez Feijóo y su posibilidad de lograr una mayoría absoluta junta a los ultra de Vox. Las promesas de ambos apuntan a reforzar los valores tradicionales, endurecimiento de penas y mayor fuerza policial. En vivienda,",
+   "url": "https://www.france24.com/es/programas/revista-de-prensa/20261130-la-espa%C3%B1a-de-feij%C3%B3o-y-abascal-as%C3%AD-es-el-proyecto-com%C3%BAn-del-pp-y-vox",
+   "date": "2026-11-30T15:05:20+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
+   "id": "d02864f5f1a2",
+   "source": "The Guardian",
+   "title": "Two admit breaking into William and Catherine’s Norfolk home and stealing cufflinks",
+   "description": "Mirgen Doku and Arilen Ndoci, who scaled drainpipe at Anmer Hall, said in court they were ‘so sorry’ Two men have apologised and asked for “forgiveness” after admitting to breaking into the Prince and Princess of Wales’s country mansion in Norfolk and stealing six pairs of cuffli",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/30/two-admit-breaking-into-william-and-catherine-norfolk-home-anmer-hall",
+   "date": "2026-11-30T15:05:08+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "2efc65cb798a",
+   "source": "France 24",
+   "title": "¿La condena de Nicolas Sarkozy tiene algún impacto en el escenario electoral en Francia?",
+   "description": "La condena del expresidente francés Nicolas Sarkozy por el caso de la financiación libia de su campaña vuelve a situarlo en el centro del debate político en Francia. Aunque Sarkozy ya no ocupa cargos públicos, el fallo judicial reabre discusiones sobre la ética, la transparencia ",
+   "url": "https://www.france24.com/es/video/20261130-la-condena-de-nicolas-sarkozy-tiene-alg%C3%BAn-impacto-en-el-escenario-electoral-en-francia",
+   "date": "2026-11-30T15:04:23+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "559ed4051c0b",
+   "source": "France 24",
+   "title": "Directo Latam y las reacciones al nombramiento de Trabuco como ministro de Hacienda",
+   "description": "El presidente de Brasil, Luiz Inácio Lula da Silva, nombró al banquero Luiz Carlos Trabuco Cappi como futuro ministro de Hacienda para el inicio de su próximo mandato. La noticia fue bien recibida por los inversionistas ante la expectativa de una gestión económica más orientada a",
+   "url": "https://www.france24.com/es/video/20261130-directo-latam-y-las-reacciones-al-nombramiento-de-trabuco-como-ministro-de-hacienda",
+   "date": "2026-11-30T15:02:58+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "aa75f8508af9",
+   "source": "Radio Cooperativa",
+   "title": "Arbitro informó lanzamiento de pirotecnia por parte de la barra de Colo Colo",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El árbitro del partido entre Colo Colo y Deportes La Serena (2-2), Franco Jiménez, informó del uso de pirotecnia por parte de la barra del cuadro albo , algo que ya había sido denunciado la semana anterior en el duelo que e",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/arbitro-informo-lanzamiento-de-pirotecnia-por-parte-de-la-barra-de-colo/2026-11-30/120132.html",
+   "date": "2026-11-30T15:01:32+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
+   "id": "e009cd67b181",
+   "source": "France 24",
+   "title": "La revolución musical en español: ¿por qué el mundo canta cada vez más en nuestro idioma?",
+   "description": "El inglés pierde terreno en las listas musicales internacionales mientras el español gana protagonismo. De Bad Bunny a Rosalía, pasando por Karol G y Shakira, una nueva generación de artistas está transformando el mapa sonoro mundial. Lo que hace unos años podía parecer una tende",
+   "url": "https://www.france24.com/es/programas/en-primera-plana/20261130-la-revoluci%C3%B3n-musical-en-espa%C3%B1ol-por-qu%C3%A9-el-mundo-canta-cada-vez-m%C3%A1s-en-nuestro-idioma",
+   "date": "2026-11-30T14:56:53+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "95bf4342e588",
+   "source": "Deutsche Welle",
+   "title": "Duterte ante la Corte Penal Internacional: un juicio que marcará el futuro de Filipinas",
+   "description": "El expresidente filipino Rodrigo Duterte afronta un juicio en La Haya por su letal guerra contra las drogas. El proceso podría determinar el futuro de una poderosa dinastía política. Las familias de las víctimas esperan.",
+   "url": "https://www.dw.com/es/duterte-ante-la-corte-penal-internacional-un-juicio-que-marcará-el-futuro-de-filipinas/a-80098900?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-11-30T14:55:00+00:00",
+   "category": "Conflictos armados y seguridad internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "c5bc1abae1eb",
+   "source": "France 24",
+   "title": "Elecciones en España: migrantes e Israel, dos elementos de las desinformaciones virales",
+   "description": "España celebró elecciones generales este domingo 29 de noviembre. En medio de la campaña electoral, las redes sociales se han convertido en un espacio de circulación de contenidos falsos y engañosos sobre los partidos políticos, sus candidatos y sus propuestas. Desde supuestas ay",
+   "url": "https://www.france24.com/es/programas/des-informando/20261130-elecciones-en-espa%C3%B1a-migrantes-e-israel-dos-elementos-de-las-desinformaciones-virales",
+   "date": "2026-11-30T14:53:01+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "708bda3f59d4",
+   "source": "Al Jazeera",
+   "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
+   "description": "A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.",
+   "url": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
+   "date": "2026-11-30T14:50:50+00:00",
+   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -22,20 +262,10 @@
    "type": "Prensa"
   },
   {
-   "id": "2e3e5f9ed1b4",
-   "source": "The Guardian",
-   "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
-   "description": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path t",
-   "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-   "date": "2026-11-30T14:49:53+00:00",
-   "category": "Socialismo y pensamiento económico",
-   "type": "Prensa"
-  },
-  {
    "id": "92d6976e8a8b",
    "source": "The Guardian",
    "title": "Victims’ commissioner joins calls for Channel 4 not to air Huw Edwards documentary",
-   "description": "Claire Waxman echos former minister Jess Phillips in saying focus of programme must be on survivors with input from experts Channel 4 should not air its documentary on the child sexual abuse offender and former BBC news presenter Huw Edwards unless the focus is squarely on surviv",
+   "description": "Claire Waxman echos former minister Jess Phillips in saying focus of programme must be on survivors Channel 4 should not air its documentary on the child sexual abuse offender and former BBC news presenter Huw Edwards unless the focus is squarely on survivors, the victims’ commis",
    "url": "https://www.theguardian.com/media/2026/nov/30/sex-offenders-huw-edwards-interviews-jess-phillips-observer-channel-4",
    "date": "2026-11-30T14:47:56+00:00",
    "category": "Relaciones internacionales y geopolítica",
@@ -52,10 +282,20 @@
    "type": "Prensa"
   },
   {
+   "id": "dcff8c568468",
+   "source": "France 24",
+   "title": "Informe desde París: Sarkozy es declarado culpable por la trama de financiación libia de su campaña",
+   "description": "La Justicia francesa declaró culpable al expresidente Nicolas Sarkozy por su participación en la trama de financiación ilegal vinculada al régimen del exlíder libio Muamar Gadafi. El caso investiga si fondos procedentes de Libia ayudaron a financiar la campaña presidencial de Sar",
+   "url": "https://www.france24.com/es/video/20261130-informe-desde-par%C3%ADs-sarkozy-es-declarado-culpable-por-la-trama-de-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
+   "date": "2026-11-30T14:45:23+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
    "id": "d1aa23b31703",
    "source": "The Guardian",
-   "title": "Vox party vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
-   "description": "Far-right party’s leader cites national priority and remigration policies as it prepares for key role in formation of next government Europe live – latest updates Spain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to b",
+   "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+   "description": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU Spanish general election: full results Europe live – latest updates Spain’s ant",
    "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
    "date": "2026-11-30T14:44:46+00:00",
    "category": "Relaciones internacionales y geopolítica",
@@ -72,22 +312,32 @@
    "type": "Prensa"
   },
   {
-   "id": "aed503fc9a8f",
-   "source": "The Guardian",
-   "title": "Benefits recipients warned about fraud risk amid DWP hack",
-   "description": "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth day UK politics live – latest updates Tell us: have you been affected by the DWP hack? Millions of welfare claimants have been placed on alert for fraudsters after a major hac",
-   "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
-   "date": "2026-11-30T14:38:01+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "b34495886a0c",
    "source": "Radio Cooperativa",
    "title": "Senapred declaró Alerta Roja en Putaendo por crecida de río",
    "description": "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) declaró Alerta Roja para la comuna de Putendo , en el Valle del Aconcagua, al interior de la Región de Valparaíso, por la crecida y riesgo de desborde del Río Putaendo, el sector de Los Patos. #SenapredValpo",
    "url": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/senapred-declaro-alerta-roja-en-putaendo-por-crecida-de-rio/2026-11-30/113748.html",
    "date": "2026-11-30T14:37:48+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "206f35709f79",
+   "source": "Radio Cooperativa",
+   "title": "Nuevos shows para 2027: Yuri, Lucero y Salvatore Adamo",
+   "description": "La gira \"Entre Amigas Tour\" de Yuri y Lucero tendrá una segunda fecha en Chile, porque al concierto del 11 de junio se sumó otro, pero esta vez el 12 de junio en el Arena Monticello . El show, con entradas en Ticketmaster, es un derivado femenino de la gira que en 2025 protagoniz",
+   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/nuevos-shows-para-2027-yuri-lucero-y-salvatore-adamo/2026-11-30/113259.html",
+   "date": "2026-11-30T14:32:59+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "fe8a2d9d084a",
+   "source": "Radio Cooperativa",
+   "title": "Nueva cuenta regresiva de Kast alivia la espera de los chilenos, según los republicanos",
+   "description": "El director ejecutivo de Acción Republicana, Ignacio Dülger , señaló en El Primer Café que la nueva cuenta regresiva planteada por José Antonio Kast -un plazo de 100 días, de aquí al 11 de marzo, para \"rendir cuenta a los chilenos\" en economía, empleo y seguridad - tiene una seri",
+   "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/nueva-cuenta-regresiva-de-kast-alivia-la-espera-de-los-chilenos-segun/2026-11-30/112947.html",
+   "date": "2026-11-30T14:29:47+00:00",
    "category": "",
    "type": "Prensa"
   },
@@ -102,11 +352,11 @@
    "type": "Prensa"
   },
   {
-   "id": "210348ee353b",
+   "id": "e7cf4f2c357e",
    "source": "Radio Cooperativa",
-   "title": "Nico Pino tras su abandono en Fórmula 2: \"Vamos a seguir dándolo todo para conseguir la revancha\"",
+   "title": "Nico Pino y su abandono en Fórmula 2: \"Seguiré dándolo todo para conseguir la revancha\"",
    "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Un hito para el automovilismo nacional concretó Nico Pino este fin de semana al realizar su estreno oficial en la Fórmula 2 defendiendo al equipo emiratí AIX Racing en el Gran Premio de Catar. En el circuito de Lusail, el p",
-   "url": "https://www.cooperativa.cl/noticias/deportes/automovilismo/chilenos/nico-pino-tras-su-abandono-en-formula-2-vamos-a-seguir-dandolo-todo/2026-11-30/112045.html",
+   "url": "https://www.cooperativa.cl/noticias/deportes/automovilismo/chilenos/nico-pino-y-su-abandono-en-formula-2-seguire-dandolo-todo-para/2026-11-30/112045.html",
    "date": "2026-11-30T14:20:45+00:00",
    "category": "",
    "type": "Prensa"
@@ -162,26 +412,6 @@
    "type": "Prensa"
   },
   {
-   "id": "d82327260b4b",
-   "source": "The Guardian",
-   "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
-   "description": "Exclusive: Ministry of Justice rejects call to extend ‘positions of trust’ rules to employers and managers UK politics live – latest updates A call for a ban on employers and managers having sex with staff aged 16 or 17 has been rejected by the government. Darren Jones, who serve",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
-   "date": "2026-11-30T13:59:16+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "c0a92357bd53",
-   "source": "Radio Cooperativa",
-   "title": "A un día de dar a luz: Vale Roth sorprendió con increíbles piruetas en la recta final de su embarazo",
-   "description": "Valentina Roth sorprendió a sus seguidores al compartir un video realizando distintas piruetas cuando faltaba solo un día para el nacimiento de su tercer hijo, Cristóbal. A través de su cuenta de Instagram, la bailarina mostró que todavía podía hacer una rueda, una invertida, sen",
-   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/a-un-dia-de-dar-a-luz-vale-roth-sorprendio-con-increibles-piruetas-en/2026-11-30/105915.html",
-   "date": "2026-11-30T13:59:15+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "273bbbdc85ea",
    "source": "Al Jazeera",
    "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
@@ -219,16 +449,6 @@
    "url": "https://www.ex-ante.cl/opinion/quiroz-el-ultimo-chicago-boy-alvaro-vergara/",
    "date": "2026-11-30T13:55:54+00:00",
    "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "fb8929cc0b16",
-   "source": "Radio Cooperativa",
-   "title": "Cristiano Ronaldo y su hijo compartieron por primera vez una práctica profesional",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El astro portugués Cristiano Ronaldo y su hijo mayor, Cristiano Ronaldo Jr., de 16 años , compartieron este lunes por primera vez el césped en un entrenamiento con el primer equipo de Al Nassr saudí, según informó el diario",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/cristiano-ronaldo/cristiano-ronaldo-y-su-hijo-compartieron-por-primera-vez-una-practica/2026-11-30/105427.html",
-   "date": "2026-11-30T13:54:27+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -272,16 +492,6 @@
    "type": "Prensa"
   },
   {
-   "id": "8cc942afbf5c",
-   "source": "Radio Cooperativa",
-   "title": "Hombre intentó quemarse a lo bonzo frente a La Moneda: llevaba cinco meses sin trabajo",
-   "description": "Un hombre de 32 años intentó quemarse a lo bonzo este lunes en la Plaza de la Constitución, frente al Palacio de La Moneda, y fue auxiliado por Carabineros y personal de salud. Según la información preliminar de Carabineros, el hombre está cesante hace cinco meses y tenía problem",
-   "url": "https://www.cooperativa.cl/noticias/pais/policial/hombre-intento-quemarse-a-lo-bonzo-frente-a-la-moneda-llevaba-cinco/2026-11-30/103634.html",
-   "date": "2026-11-30T13:36:34+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
    "id": "76b67beb3b91",
    "source": "Al Jazeera",
    "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
@@ -304,7 +514,7 @@
   {
    "id": "293060d36ba6",
    "source": "Al Jazeera",
-   "title": "French court rejects Sarkozy’s appeal in Libya financing case",
+   "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
    "description": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.",
    "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
    "date": "2026-11-30T13:32:07+00:00",
@@ -354,7 +564,7 @@
   {
    "id": "fe9601749f77",
    "source": "BBC Mundo",
-   "title": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
+   "title": "Pedro Sánchez renuncia al liderazgo del PSOE y a su acta de diputado tras perder las elecciones generales en España",
    "description": "El político, que ha gobernado desde 2018, anunció que también dejará su acta de diputado.",
    "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-30T13:13:43+00:00",
@@ -369,16 +579,6 @@
    "url": "https://www.france24.com/es/video/20261130-francia-volver%C3%A1-sarkozy-a-prisi%C3%B3n-a-la-espera-del-veredicto-de-apelaci%C3%B3n-por-caso-gadafi",
    "date": "2026-11-30T13:13:21+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "e0fae5cda1f3",
-   "source": "Radio Cooperativa",
-   "title": "Kim vuelve a China: claves de una alianza entre misiles, puentes y pulsos entre potencias",
-   "description": "La próxima visita de Estado de Kim Jong-un a China , anunciada este lunes, consolida el acercamiento bilateral en momentos en que Pionyang, reforzado por sus lazos con Pekín y Moscú, parece relegar el diálogo con Washington , y genera expectación sobre la cooperación en asuntos m",
-   "url": "https://www.cooperativa.cl/noticias/mundo/peninsula-de-corea/corea-del-norte/kim-vuelve-a-china-claves-de-una-alianza-entre-misiles-puentes-y/2026-11-30/101119.html",
-   "date": "2026-11-30T13:11:19+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -409,26 +609,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
    "date": "2026-11-30T13:10:03+00:00",
    "category": "Socialismo y pensamiento económico",
-   "type": "Prensa"
-  },
-  {
-   "id": "b29b4b5c2657",
-   "source": "Radio Cooperativa",
-   "title": "Alamos por chats filtrados de Sartor: Hay una auditoría forense y luego tomaremos decisiones",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El presidente de Azul Azul, Eduardo Álamos, confirmó que la concesionaria que rige los destinos de Universidad de Chile ordenó la realización de una auditoría forense luego de la filtración de mensajes dada a conocer en un ",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-chats-filtrados-de-sartor-hay-una-auditoria-forense-y-luego/2026-11-30/100856.html",
-   "date": "2026-11-30T13:08:56+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "2af27192596c",
-   "source": "Radio Cooperativa",
-   "title": "ONU advirtió expansión de la trata de personas con las redes sociales y la IA",
-   "description": "La trata de personas , una forma de esclavitud contemporánea, es un multimillonario negocio ilegal cada vez más digital y transnacional en el que las redes criminales usan plataformas de internet para localizar y captar a víctimas vulnerables a las que después explotan, alerta la",
-   "url": "https://www.cooperativa.cl/noticias/mundo/organismos-internacionales/onu/onu-advirtio-expansion-de-la-trata-de-personas-con-las-redes-sociales-y/2026-11-30/100632.html",
-   "date": "2026-11-30T13:06:32+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -482,23 +662,13 @@
    "type": "Prensa"
   },
   {
-   "id": "3b1be81de772",
+   "id": "f9fe63dcda01",
    "source": "Radio Cooperativa",
-   "title": "Rihanna rompe el silencio sobre el tiroteo en su casa: \"Fue aterrador\"",
-   "description": "Rihanna ha hablado por primera vez públicamente su silencio sobre el tiroteo que sufrió en su casa el pasado marzo, afirmando que ella y su familia tuvieron suerte de seguir con vida y que lo sucedido fue traumático y aterrador. \"Fue aterrador, porque no sabía cómo llegar a mis h",
-   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/rihanna-rompe-el-silencio-sobre-el-tiroteo-en-su-casa-fue-aterrador/2026-11-30/094007.html",
-   "date": "2026-11-30T12:40:07+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "d71c52c4f337",
-   "source": "Radio Cooperativa",
-   "title": "David Bravo advierte que cada punto de crecimiento económico genera menos empleo",
-   "description": "El economista David Bravo , director del Centro de Encuestas y Estudios Longitudinales de la Universidad Católica, advirtió este lunes en El Diario de Cooperativa que Chile lleva 80 meses de crisis laboral y que el crecimiento económico por sí solo difícilmente permitirá reducir ",
-   "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/david-bravo-advierte-que-cada-punto-de-crecimiento-economico-genera/2026-11-30/091935.html",
-   "date": "2026-11-30T12:19:35+00:00",
-   "category": "",
+   "title": "[Streaming] Acusación contra ministro Rabat: Defensa descarta cuestión previa",
+   "description": "Al mediodía de este lunes comenzó en la Cámara de Diputadas y Diputados la votación de la acusación constitucional contra el ministro de Justicia, Fernando Rabat . El juicio político aborda las rebajas de condena otorgadas a pederastas , los beneficios concedidos a condenados por",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/streaming-acusacion-contra-ministro-rabat-defensa-descarta-cuestion/2026-11-30/092733.html",
+   "date": "2026-11-30T12:27:33+00:00",
+   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -549,16 +719,6 @@
    "url": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
    "date": "2026-11-30T12:00:36+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "00a45a2723be",
-   "source": "Radio Cooperativa",
-   "title": "Presunto líder de banda huyó en calzoncillos y fue detenido en una automotora",
-   "description": "El presunto líder de una banda dedicada al robo de locales comerciales en el sector oriente de Santiago huyó en calzoncillos durante un allanamiento en su domicilio en La Florida. La Policía de Investigaciones (PDI) lo detuvo en una automotora de La Cisterna , donde también arres",
-   "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/presunto-lider-de-banda-huyo-en-calzoncillos-y-fue-detenido-en-una/2026-11-30/085542.html",
-   "date": "2026-11-30T11:55:42+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -732,26 +892,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c2b0a56a5e7a",
-   "source": "Al Jazeera",
-   "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
-   "description": "American Cooper Lutkenhaus and China’s Yan Ziyi received the men's and women's Rising Star awards.",
-   "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
-   "date": "2026-11-30T09:20:14+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "02166fbf450c",
-   "source": "The Guardian",
-   "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-   "description": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries has reported, possibly leaving as soon as Monday, amid renewed s",
-   "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-   "date": "2026-11-30T09:13:58+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "12c514abf066",
    "source": "Deutsche Welle",
    "title": "\"Contundente victoria de la derecha española\": así reaccionó el mundo",
@@ -759,36 +899,6 @@
    "url": "https://www.dw.com/es/contundente-victoria-de-la-derecha-española-así-reaccionó-el-mundo/a-80094699?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-11-30T09:11:00+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "5308dc2878e1",
-   "source": "Al Jazeera",
-   "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
-   "description": "Spain's election results watched as PM Sanchez was last remaining left-wing leader of a major EU country.",
-   "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
-   "date": "2026-11-30T09:05:50+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "b61d48073cf9",
-   "source": "Al Jazeera",
-   "title": "Spain’s far right is triumphant, but the left is not defeated",
-   "description": "To survive, the socialists should not get too comfortable with the high electoral support they received.",
-   "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss",
-   "date": "2026-11-30T08:58:01+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "5344248700a6",
-   "source": "Al Jazeera",
-   "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-   "description": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions.",
-   "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-   "date": "2026-11-30T08:44:22+00:00",
-   "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
@@ -839,16 +949,6 @@
    "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
    "date": "2026-11-30T04:11:36+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "35281ae0d794",
-   "source": "Deutsche Welle",
-   "title": "EE.UU. dice que atacó un barco iraní que colocaba minas navales en el estrecho de Ormuz",
-   "description": "Según el CETCOM, el bombardeo fue en respuesta a que la guardia iraní \"lanzó un dron marino\" dirigido a colocar minas en la zona.",
-   "url": "https://www.dw.com/es/ee-uu-dice-que-atacó-un-barco-iraní-que-colocaba-minas-navales-en-el-estrecho-de-ormuz/a-80093917?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-11-30T04:11:00+00:00",
-   "category": "Conflictos armados y seguridad internacional",
    "type": "Prensa"
   },
   {
@@ -912,46 +1012,6 @@
    "type": "Prensa"
   },
   {
-   "id": "804095a60e4f",
-   "source": "France 24",
-   "title": "Elecciones en España: ¿a qué retos se enfrentará la derecha en el poder?",
-   "description": "🇪🇸🗳️ El Partido Popular (PP) ganó las elecciones generales de este domingo 29 de noviembre y, junto al ultraderechista Vox, alcanzó la mayoría absoluta en el Congreso de España. El resultado pone fin a ocho años de gobiernos socialistas. ¿A qué retos se enfrentará el país en esta",
-   "url": "https://www.france24.com/es/video/20261130-elecciones-en-espan%CC%83a-a-que%CC%81-retos-se-enfrentara%CC%81-la-derecha-en-el-poder",
-   "date": "2026-11-30T03:15:42+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "c9fea4541b81",
-   "source": "France 24",
-   "title": "Celebraciones en sede del PP tras triunfo elecciones generales en España",
-   "description": "El líder del Partido Popular, Alberto Núñez Feijóo, celebró la victoria de su formación en las elecciones generales y felicitó a Santiago Abascal por los resultados de Vox, partido de ultraderecha con el que suma mayoría absoluta en el Congreso. Desde la sede del PP en Madrid, nu",
-   "url": "https://www.france24.com/es/video/20261130-celebraciones-en-sede-del-pp-tras-triunfo-elecciones-generales-en-espa%C3%B1a",
-   "date": "2026-11-30T03:15:23+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "96babc8d082d",
-   "source": "France 24",
-   "title": "Xavier Torrens: \"El PSOE perdió las elecciones, pero no la izquierda en general\"",
-   "description": "El presidente del Gobierno español, Pedro Sánchez, reconoció la derrota de su partido, el PSOE, en las elecciones que convocó anticipadamente para este 29 de noviembre. El conservador Partido Popular (PP) y el partido de extrema derecha Vox consiguieron una mayoría absoluta conju",
-   "url": "https://www.france24.com/es/video/20261130-xavier-torrens-el-psoe-perdi%C3%B3-las-elecciones-pero-no-la-izquierda-en-general",
-   "date": "2026-11-30T03:15:01+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "386ec0dfe175",
-   "source": "France 24",
-   "title": "Miguel Gomis: \"No es tan fácil cambiar las políticas públicas en España\"",
-   "description": "El líder de Vox, Santiago Abascal, celebró los resultados electorales de las elecciones generales en España con un \"misión cumplida: hemos echado a Pedro Sánchez\". En su intervención, atribuyó la salida del presidente a una movilización conjunta y sostuvo que el crecimiento de Vo",
-   "url": "https://www.france24.com/es/video/20261130-miguel-gomis-no-es-tan-f%C3%A1cil-cambiar-las-pol%C3%ADticas-p%C3%BAblicas-en-espa%C3%B1a",
-   "date": "2026-11-30T03:14:32+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
    "id": "ba89e539794b",
    "source": "Ex-Ante",
    "title": "Perfil: Feijóo, un político de origen humilde, moderado en las formas, pero que sabe ser duro",
@@ -969,16 +1029,6 @@
    "url": "https://www.ex-ante.cl/internacional/sanchez-no-habla-de-irse-tras-derrota/",
    "date": "2026-11-30T02:07:21+00:00",
    "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "c1a34d8d9765",
-   "source": "France 24",
-   "title": "El poder de Vox para formar gobierno en España",
-   "description": "Vox, el partido de extrema derecha de Santiago Abascal, igualó su récord de 52 diputados en las elecciones generales de este domingo 29 de noviembre y obtuvo unos cuatro millones y medio de votos, la cifra más alta de su historia. Sin sus escaños, el PP de Alberto Núñez Feijóo no",
-   "url": "https://www.france24.com/es/europa/20261130-el-poder-de-vox-para-formar-gobierno-en-espa%C3%B1a",
-   "date": "2026-11-30T01:51:58+00:00",
-   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -1002,16 +1052,6 @@
    "type": "Prensa"
   },
   {
-   "id": "e4a424aa8ea6",
-   "source": "Río en Línea",
-   "title": "Alerta Meteorológica por calor extremo en la Región de Los Ríos: ¿Qué zonas afectará?",
-   "description": "La Dirección Meteorológica de Chile emitió una Alerta Meteorológica debido a las altas temperaturas que se pronostican para el sur del país durante los próximos días. Según la Alerta Meteorológica, se prevé que entre el miércoles y el viernes calor extremo desde la Región de La A",
-   "url": "https://www.rioenlinea.cl/alerta-meteorologica-por-calor-extremo-en-la-region-de-los-rios-que-zonas-afectara/",
-   "date": "2026-11-30T01:28:54+00:00",
-   "category": "Regiones (Los Ríos)",
-   "type": "Prensa"
-  },
-  {
    "id": "67c109a0a76b",
    "source": "BBC Mundo",
    "title": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
@@ -1029,26 +1069,6 @@
    "url": "https://www.bbc.com/mundo/articles/cmpdw2vx67d6o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-30T01:00:12+00:00",
    "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "596923136ae7",
-   "source": "France 24",
-   "title": "Victoria del PP y avance de Vox: ¿qué explica el giro a la derecha en España?",
-   "description": "El Partido Popular (PP) ganó las elecciones generales de este domingo 29 de noviembre y, junto al ultraderechista Vox, alcanza la mayoría absoluta en el Congreso. El resultado pone fin a ocho años de gobiernos socialistas. Analistas consultados por France 24 ofrecen lecturas sobr",
-   "url": "https://www.france24.com/es/europa/20261130-victoria-del-pp-y-avance-de-vox-qu%C3%A9-explica-el-giro-a-la-derecha-en-espa%C3%B1a",
-   "date": "2026-11-30T00:56:58+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "68f25ba0df1a",
-   "source": "France 24",
-   "title": "\"A la España progresista le pido que no se rinda, que resista\": Pedro Sánchez",
-   "description": "🇪🇸🗣️ El presidente del Gobierno español, #PedroSánchez, reconoció la derrota de su partido, el PSOE, en las elecciones que convocó anticipadamente para este 29 de noviembre. \"El bloque progresista no ha sido lo suficientemente fuerte\", aseguró.",
-   "url": "https://www.france24.com/es/video/20261130-a-la-espa%C3%B1a-progresista-le-pido-que-no-se-rinda-que-resista-pedro-s%C3%A1nchez",
-   "date": "2026-11-30T00:52:06+00:00",
-   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -1109,26 +1129,6 @@
    "url": "https://www.ex-ante.cl/nacional/presupuesto-educacion-superior-mesa-ues/",
    "date": "2026-11-29T22:44:11+00:00",
    "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "b706cb912d6a",
-   "source": "Ex-Ante",
-   "title": "Trasfondo: Las razones de la derrota de Sánchez y su decisión de liderar la oposición a Feijóo",
-   "description": "El líder socialista español Pedro Sánchez pierde La Moncloa tras ocho años y medio, con un entorno cercado por acusaciones de corrupción en los tribunales…",
-   "url": "https://www.ex-ante.cl/internacional/razones-de-derrota-de-sanchez-espana/",
-   "date": "2026-11-29T22:29:33+00:00",
-   "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "61dbf9544778",
-   "source": "Ex-Ante",
-   "title": "Perfil: Santiago Abascal, líder de la derecha dura española que logró un resultado histórico y fue clave para derrotar a Sánchez",
-   "description": "El fundador de Vox, Santiago Abascal, suavizó el tono en la campaña para las elecciones de hoy, donde igualó el mejor desempeño de su historia,…",
-   "url": "https://www.ex-ante.cl/internacional/abascal-lider-clave-derrotar-sanchez/",
-   "date": "2026-11-29T21:34:55+00:00",
-   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -1880,6 +1880,16 @@
    "date": "2026-11-26T00:39:10+00:00",
    "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
+  },
+  {
+   "id": "8c2373492d8b",
+   "source": "Organización Mundial del Comercio",
+   "title": "Los Miembros examinan enfoques pragmáticos con respecto a las conversaciones sobre el trato especial y diferenciado",
+   "description": "Tras las decisiones sobre el trato especial y diferenciado adoptadas este año por la Decimocuarta Conferencia Ministerial (CM14) y por el Consejo General, los Miembros de la OMC se reunieron el 26 de noviembre de 2026 para examinar enfoques prácticos con respecto a dos propuestas",
+   "url": "https://www.wto.org/spanish/news_s/news26_s/devel_26nov26_567_s.htm",
+   "date": "2026-11-26T00:00:00+00:00",
+   "category": "Comercio internacional",
+   "type": "Oficial"
   },
   {
    "id": "3777963ae0cd",
