@@ -1,24 +1,384 @@
 {
- "updated": "2026-12-01T15:00:49.846287+00:00",
+ "updated": "2026-12-01T16:57:26.974929+00:00",
  "items": [
   {
-   "id": "3fc3837e2c8b",
-   "source": "The Guardian",
-   "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
-   "description": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,00",
-   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "date": "2026-12-01T14:52:43+00:00",
+   "id": "44cb1e7ff04c",
+   "source": "Deutsche Welle",
+   "title": "Presidentes de Alemania y Chequia piden incluir la ayuda a Kiev en el presupuesto de la Unión Europea",
+   "description": "La guerra en Ucrania es un tema central durante la visita a Praga de Frank-Walter Steinmeier, que pidió apoyar al país con municiones. Los países bálticos mientras tanto se comprometieron a impulsar el proceso de adhesió",
+   "url": "https://www.dw.com/es/presidentes-de-alemania-y-chequia-piden-incluir-la-ayuda-a-kiev-en-el-presupuesto-de-la-unión-europea/a-80110048?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-01T16:40:00+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "42fa62c8d49a",
+   "source": "BBC Mundo",
+   "title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+   "description": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
+   "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T16:35:23+00:00",
    "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
    "id": "28912976fc70",
    "source": "The Guardian",
-   "title": "Nandy ‘extremely sceptical’ there is public interest justification for Huw Edwards documentary – UK politics live",
-   "description": "Channel 4 responds to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the morning broadcast round to pu",
+   "title": "Former Ofcom chief condemns ‘pile-on’ over Huw Edwards documentary by politicians who haven’t seen it – UK politics live",
+   "description": "Channel 4 earlier responded to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the morning broadcast ro",
    "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-   "date": "2026-12-01T14:52:39+00:00",
+   "date": "2026-12-01T16:35:01+00:00",
    "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "ee062c21177d",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera reporter takes cover from Russian drone",
+   "description": "Al Jazeera’s Audrey Macalpine had to take shelter in Kyiv as air defences are activated.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_al-jazeera-reporter-takes-cover-from-russian-drone-011226?traffic_source=rss",
+   "date": "2026-12-01T16:29:48+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "90fa4ac5dfd6",
+   "source": "The Guardian",
+   "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
+   "description": "Residents of Narva, mostly Russian speakers, say closure will make life more difficult, causing more collateral damage from war A scything wind blasted flurries of snow across the empty car park. The gates leading to the Friendship Bridge were firmly shut. In the gloom of the des",
+   "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
+   "date": "2026-12-01T16:23:10+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "ecec2b4759dd",
+   "source": "BBC Mundo",
+   "title": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
+   "description": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
+   "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T16:21:21+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "4fe3322586f8",
+   "source": "France 24",
+   "title": "Jensen Huang sostiene ante el Congreso de EE. UU. que no creía que Alice Huang fuera espía china",
+   "description": "Jensen Huang, consejero delegado de Nvidia, publica un comunicado antes de su comparecencia en el Congreso de EE. UU. en el que asegura que desconocía que Alice Huang, la ejecutiva de Megaspeed con la que mantuvo una relación extramatrimonial, fuera una espía china.",
+   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261201-jensen-huang-sostiene-ante-el-congreso-de-ee-uu-que-no-cre%C3%ADa-que-alice-huang-fuera-esp%C3%ADa-china-durante",
+   "date": "2026-12-01T16:20:17+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "e0d40687820b",
+   "source": "Al Jazeera",
+   "title": "Jensen Huang arrives on Capitol Hill for closed-door hearing",
+   "description": "Nvidia CEO Jensen Huang has arrived to testify in a closed-door interview with US lawmakers.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss",
+   "date": "2026-12-01T16:19:16+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "666e7b60bf75",
+   "source": "Radio Cooperativa",
+   "title": "Fernando Ortiz: La Copa Chile es un objetivo que queremos cumplir",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Fernando Ortiz, director técnico de Colo Colo, recalcó la importancia que tiene la conquista de la Copa Chile para el conjunto \"albo\", en la antesala del duelo de ida de las semifinales ante O'Higgins en Rancagua. \"Es un co",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/fernando-ortiz-la-copa-chile-es-un-objetivo-que-queremos-cumplir/2026-12-01/131047.html",
+   "date": "2026-12-01T16:10:47+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "ca45a8b1366d",
+   "source": "Al Jazeera",
+   "title": "Nvidia CEO faces congressional grilling after affair with alleged spy",
+   "description": "Jensen Huang faces congressional scrutiny over alleged ties to Alice Huang, a suspected Chinese spy.",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
+   "date": "2026-12-01T16:08:25+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "3fc3837e2c8b",
+   "source": "The Guardian",
+   "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
+   "description": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,00",
+   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+   "date": "2026-12-01T16:07:28+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "c919ebde8bc0",
+   "source": "Radio Cooperativa",
+   "title": "Corfuch eligió directiva tras 20 años de inactividad: Reinardo Gajewski asumirá como presidente",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La Corporación de Fútbol Profesional de la Universidad de Chile (Corfuch) completó un hito clave en su reactivación institucional luego de que este 30 de noviembre su Tribunal Electoral declarara electa a la lista \"El Sende",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/corfuch-eligio-directiva-tras-20-anos-de-inactividad-reinardo-gajewski/2026-12-01/130241.html",
+   "date": "2026-12-01T16:02:41+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "b52a4939f5ad",
+   "source": "France 24",
+   "title": "La ONU acusa a Israel de crímenes de guerra en Líbano; colonos atacan iglesias cristianas palestinas",
+   "description": "La Oficina de Derechos Humanos de las Naciones Unidas acusó este martes 1 de diciembre a Israel de haber cometido presuntos crímenes de guerra y de lesa humanidad en Líbano, y exigió investigaciones y medidas internacionales para poner fin a la \"impunidad\". El informe de la organ",
+   "url": "https://www.france24.com/es/video/20261201-la-onu-acusa-a-israel-de-cr%C3%ADmenes-de-guerra-en-l%C3%ADbano-colonos-atacan-iglesias-cristianas-palestinas",
+   "date": "2026-12-01T16:02:20+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "30b8c4fb3404",
+   "source": "France 24",
+   "title": "Informe desde Beijing: Kim Jong-Un es recibido en China para su primera visita de Estado",
+   "description": "Kim Jong-un llegó este martes en su tren blindado a Beijing, a primera hora de la tarde, para su segundo encuentro con el presidente chino en lo que va de 2026. Fue recibido por China con todo el protocolo para una visita de Estado, la primera de un mandatario norcoreano en 44 añ",
+   "url": "https://www.france24.com/es/video/20261201-informe-desde-beijing-kim-jong-un-es-recibido-en-china-para-su-primera-visita-de-estado",
+   "date": "2026-12-01T15:59:40+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "8523b44270bb",
+   "source": "Radio Cooperativa",
+   "title": "TVN completa la parrilla del Festival de La Serena 2027: Artistas y humoristas confirmados",
+   "description": "TVN presentó la parrilla completa de artistas y humoristas para el Festival de La Serena 2027, el cual transmitirá los días 8 y 9 de enero . En su primera jornada el certamen tendrá a Luis Jara y Zúmbale Primo en la música, mientras que en el humor estará Erwin Padilla , comedian",
+   "url": "https://www.cooperativa.cl/noticias/magazine/festivales/la-serena/tvn-completa-la-parrilla-del-festival-de-la-serena-2027-artistas-y/2026-12-01/125436.html",
+   "date": "2026-12-01T15:54:36+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "cd725f0ff601",
+   "source": "Al Jazeera",
+   "title": "Democrats pick Chuck Schumer over Van Hollen as US Senate majority leader",
+   "description": "Schumer will continue decade-long leadership of Senate Democrats, in defeat over party's progressive flank.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race?traffic_source=rss",
+   "date": "2026-12-01T15:53:38+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "ae7849e66020",
+   "source": "Radio Cooperativa",
+   "title": "Arrau rechazó \"comparación mañosa\" entre cifras de seguridad de Kast y Boric",
+   "description": "El ministro de Seguridad Pública, Martín Arrau , apuntó a una \"comparación mañosa\" por parte del diario La Tercera a raíz de una nota que reportó un alza de los casos policiales en los primeros siete meses del Gobierno de José Antonio Kast, respecto de los reportados al comienzo ",
+   "url": "https://www.cooperativa.cl/noticias/pais/seguridad-ciudadana/arrau-rechazo-comparacion-manosa-entre-cifras-de-seguridad-de-kast-y/2026-12-01/125333.html",
+   "date": "2026-12-01T15:53:33+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "aea4935cf316",
+   "source": "Ex-Ante",
+   "title": "El fin de un ciclo político en España",
+   "description": "El desafío del Partido Popular en España es lograr un compromiso de mayoría de votos en el Congreso de Diputados y al mismo tiempo un…",
+   "url": "https://www.ex-ante.cl/opinion/el-fin-de-un-ciclo-politico-en-espana/",
+   "date": "2026-12-01T15:53:06+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "167cac92a7f5",
+   "source": "France 24",
+   "title": "¿Cuál es el balance del ébola a más de medio año del brote?",
+   "description": "Desde que se declaró el nuevo brote de ébola a mediados de mayo, la República Democrática del Congo ha notificado más de 12.000 casos. Es la segunda epidemia más grande registrada hasta la fecha, ha llegado a otros cuatro países y la comunidad científica sigue buscando una vacuna",
+   "url": "https://www.france24.com/es/programas/%C3%A1frica-7-d%C3%ADas/20261201-cu%C3%A1l-es-el-balance-del-%C3%A9bola-a-m%C3%A1s-de-medio-a%C3%B1o-del-brote",
+   "date": "2026-12-01T15:53:01+00:00",
+   "category": "África",
+   "type": "Prensa"
+  },
+  {
+   "id": "6847771af36d",
+   "source": "BBC Mundo",
+   "title": "Por qué el \"estado de flujo\" podría ser la clave de la felicidad (y cómo conseguirlo)",
+   "description": "Quienes alcanzan el \"estado de flujo\" suelen experimentar una mayor sensación de bienestar y una menor depresión.",
+   "url": "https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T15:52:00+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "77d8fc315d27",
+   "source": "Radio Cooperativa",
+   "title": "Dos carabineros con lesiones graves tras choque en la Ruta 5 Norte",
+   "description": "Dos funcionarios de Carabineros resultaron heridos de gravedad este martes luego de que una patrulla policial fuera colisionada por un camión robado a la altura del kilómetro 22 de la Ruta 5 Norte, en dirección al sur. El impacto provocó la destrucción total del retén móvil insti",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/accidentes-de-transito/dos-carabineros-con-lesiones-graves-tras-choque-en-la-ruta-5-norte/2026-12-01/124126.html",
+   "date": "2026-12-01T15:41:26+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "9cf19e5a0556",
+   "source": "Deutsche Welle",
+   "title": "Jensen Huang dice que no creía que Alice Huang fuera una espía china y que no le proporcionó \"información sensible\"",
+   "description": "El jefe de Nvidia asegura ante el Congreso de Estados Unidos que no cometió ninguna falta, aunque pide perdón por sus infidelidades, según su testimonio adelantado a la prensa, ya que la declaración es a puerta cerrada.",
+   "url": "https://www.dw.com/es/jensen-huang-dice-que-no-creía-que-alice-huang-fuera-una-espía-china-y-que-no-le-proporcionó-información-sensible/a-80109121?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-01T15:41:00+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "1b31cf3cfdcb",
+   "source": "France 24",
+   "title": "Argentina quiere consolidarse como el sexto exportador de gas en el mundo",
+   "description": "El presidente Javier Milei informó respecto a una inversión cercana a los USD 51.000 millones para Argentina LNG, un proyecto que pretende desarrollar aún más el yacimiento gasífero y petrolero de Vaca Muerta, al sur de la nación. De acuerdo con el mandatario serán 12 millones de",
+   "url": "https://www.france24.com/es/programas/econom%C3%ADa/20261201-economia-argentina-gas-vaca-muerta",
+   "date": "2026-12-01T15:36:20+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "03c50d329bdc",
+   "source": "Al Jazeera",
+   "title": "When are the 2026 CAF Awards, who are the favourites and how to watch them?",
+   "description": "Achraf Hakimi and Sadio Mane are favourites for the men's award and Cameroon’s Monique Ngock leads the women's nominations.",
+   "url": "https://www.aljazeera.com/sports/2026/12/1/when-are-the-2026-caf-awards-who-are-the-favourites-and-how-to-watch-them?traffic_source=rss",
+   "date": "2026-12-01T15:36:17+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "0115e37f22dd",
+   "source": "Radio Cooperativa",
+   "title": "Massú anticipó duelo ante Francia: Es una potencia, pero en la Davis puede pasar cualquier cosa",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El capitán del equipo chileno de Copa Davis, Nicolás Massú, analizó el exigente panorama que dejó el sorteo efectuado este domingo para las Qualifiers 2027 , instancia en la que Chile deberá visitar en febrero próximo a Fra",
+   "url": "https://www.cooperativa.cl/noticias/deportes/tenis/copa-davis/massu-anticipo-duelo-ante-francia-es-una-potencia-pero-en-la-davis/2026-12-01/123602.html",
+   "date": "2026-12-01T15:36:02+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "5dd72cb39827",
+   "source": "Al Jazeera",
+   "title": "‘Intolerable’: Settler attacks on West Bank churches prompt condemnations",
+   "description": "The pogroms see fires set to St George Melkite Greek Catholic Church in Taybeh and the Latin Convent ⁠Church in Aboud.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss",
+   "date": "2026-12-01T15:33:47+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "579c8ba25a89",
+   "source": "Ex-Ante",
+   "title": "Jueza autoriza a regresar al país a chileno que estuvo tres meses preso por racismo en Brasil",
+   "description": "La jueza brasileña Fabiana Alves autorizó este lunes que Germán Naranjo —quien pasó tres meses preso en la cárcel de Guarulhos tras insultar en términos…",
+   "url": "https://www.ex-ante.cl/internacional/german-naranjo-acusado-racismo-brasil/",
+   "date": "2026-12-01T15:30:33+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "f3af03085b93",
+   "source": "Al Jazeera",
+   "title": "Qatar says it’s trying to revive US-Iran talks",
+   "description": "Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
+   "date": "2026-12-01T15:27:17+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "f0c91e1ab54c",
+   "source": "France 24",
+   "title": "Colonos israelíes queman y vandalizan dos iglesias, un monasterio y un vehículo en Cisjordania",
+   "description": "",
+   "url": "https://www.france24.com/es/medio-oriente/20261201-colonos-israel%C3%ADes-queman-y-vandalizan-dos-iglesias-un-monasterio-y-un-veh%C3%ADculo-en-cisjordania",
+   "date": "2026-12-01T15:26:26+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "5e01ce7f13aa",
+   "source": "The Guardian",
+   "title": "British factories boosted by spending on AI and defence, survey shows - as it happened",
+   "description": "British manufacturing upturn gathers pace in November, while eurozone factories expand at fastest rate in 4 1/2 years and inflation in the bloc falls to 3.7% Nvidia’s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin – US politics l",
+   "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+   "date": "2026-12-01T15:24:50+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "d1f4d3c96524",
+   "source": "Radio Cooperativa",
+   "title": "Caso Firmas: Juan Luis Castro declaró como imputado ante Ministerio Público",
+   "description": "El senador Juan Luis Castro (PS) declaró en calidad de imputado en el denominado caso Firmas, investigación que encabeza el Ministerio Público por el retiro de los permisos constitucionales de los parlamentarios Ximena Órdenes (PPD) y Fidel Espinoza (PS ) mientras acompañaban al ",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/caso-firmas-juan-luis-castro-declaro-como-imputado-ante-ministerio/2026-12-01/122320.html",
+   "date": "2026-12-01T15:23:20+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "6b8b4796ed3a",
+   "source": "Radio Cooperativa",
+   "title": "¿Chile a la vista? Bon Jovi anuncia su regreso a Sudamérica",
+   "description": "La gira \"Forever Tour\" de Bon Jovi sumó nuevas fechas en Estados Unidos y Europa, pero además considera el regreso de la banda que lidera Jon Bon Jovi a Sudamérica , aunque por ahora con solamente un concierto confirmado. Según publicó en sus redes el grupo, el 5 de septiembre de",
+   "url": "https://www.cooperativa.cl/noticias/magazine/musica/rock/chile-a-la-vista-bon-jovi-anuncia-su-regreso-a-sudamerica/2026-12-01/122132.html",
+   "date": "2026-12-01T15:21:32+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "297756f5052a",
+   "source": "Al Jazeera",
+   "title": "Torture claims rock Ukraine as officer who staged ‘crucifixion’ returns",
+   "description": "The military officer, who is said to have abused several other servicemen, faces up to 10 years in jail.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
+   "date": "2026-12-01T15:16:02+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "aa52272ca29c",
+   "source": "Radio Cooperativa",
+   "title": "La UC sacó promoción de 90 entradas a 90 pesos para el Fan Fest Cruzado 2027",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Con miras a la conmemoración de sus 90 años, Universidad Católica anunció el inicio de la venta de entradas para el Fan Fest Cruzado 2027 , el cual contará con una especial promoción para los hinchas de la franja. Según com",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-saco-promocion-de-90-entradas-a-90-pesos-para-el-fan-fest-cruzado/2026-12-01/121149.html",
+   "date": "2026-12-01T15:11:49+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "2e3e201cabe4",
+   "source": "Radio Cooperativa",
+   "title": "Republicanos defiende a Quiroz tras la CEP: \"Es el adulto responsable que llega a poner orden\"",
+   "description": "El diputado republicano Stephan Schubert defendió en El Primer Café la labor del ministro de Hacienda, Jorge Quiroz , pese a su esquiva valoración ciudadana. La encuesta del Centro de Estudios Públicos conocida este martes señala al jefe de la billetera fiscal como el personaje p",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/republicanos-defiende-a-quiroz-tras-la-cep-es-el-adulto-responsable/2026-12-01/120132.html",
+   "date": "2026-12-01T15:01:32+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "0453e80a183e",
+   "source": "France 24",
+   "title": "¿Cuántos apátridas hay en el mundo y dónde está la mayoría?",
+   "description": "Imagina que naciste en un país, creciste en sus calles, hablas su idioma, pero oficialmente no existes. No tienes un documento que diga quién eres, ni pasaporte, ni forma de demostrar que perteneces a alguna parte. ¿Qué significa vivir sin nacionalidad, cómo se llega a esa situac",
+   "url": "https://www.france24.com/es/programas/en-5-minutos/20261201-cu%C3%A1ntos-ap%C3%A1tridas-hay-en-el-mundo-y-d%C3%B3nde-est%C3%A1-la-mayor%C3%ADa",
+   "date": "2026-12-01T14:59:47+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "ea4f6ce533ca",
+   "source": "Radio Cooperativa",
+   "title": "¿Cuándo y a qué hora se estrenará la primera temporada de \"Harry Potter\"?",
+   "description": "HBO Max dio a conocer el calendario de estreno de los episodios de \"Harry Potter y la piedra filosofal\" , la primera temporada de la serie basada en las novelas de J.K. Rowling. La serie debutará con sus dos primeros episodios el próximo 25 de diciembre en la medianoche de Los An",
+   "url": "https://www.cooperativa.cl/noticias/magazine/streaming/cuando-y-a-que-hora-se-estrenara-la-primera-temporada-de-harry/2026-12-01/115902.html",
+   "date": "2026-12-01T14:59:02+00:00",
+   "category": "Filosofía política",
+   "type": "Prensa"
+  },
+  {
+   "id": "af6428c5bf01",
+   "source": "Al Jazeera",
+   "title": "Israeli settler attacks on churches in the West Bank: What we know",
+   "description": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
+   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
+   "date": "2026-12-01T14:52:25+00:00",
+   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -32,12 +392,22 @@
    "type": "Prensa"
   },
   {
-   "id": "5ed1c847d2a3",
+   "id": "dd2680802510",
+   "source": "France 24",
+   "title": "La CIA ocultó información sobre el asesinato de JFK, según nuevo informe: 'TIME'",
+   "description": "Un nuevo informe de un comité de la Cámara de Representantes acusa a la CIA de ocultar información sobre el asesinato del expresidente John F. Kennedy. El documento llega tras investigaciones a los archivos desclasificados en 2025, por orden de Donald Trump. La Revista 'Time' pub",
+   "url": "https://www.france24.com/es/programas/revista-de-prensa/20261201-la-cia-ocult%C3%B3-infromaci%C3%B3n-sobre-el-asesinato-de-jfk-seg%C3%BAn-nuevo-informe-time",
+   "date": "2026-12-01T14:50:19+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "97215d0b6e28",
    "source": "Radio Cooperativa",
-   "title": "Inglaterra probará el \"desafío del director técnico\" en el VAR a partir de enero de 2027",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El fútbol inglés se prepara para probar una llamativa modificación en la aplicación del videoarbitraje dado que 2027 se testeará un nuevo sistema de VAR denominado \"desafío del director técnico\" , modalidad también conocida",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/inglaterra-probara-el-desafio-del-director-tecnico-en-el-var-a-partir/2026-12-01/114813.html",
-   "date": "2026-12-01T14:48:13+00:00",
+   "title": "Niños y adultos mayores escriben sus cartas de Navidad en Correos de Chile",
+   "description": "Correos de Chile celebra la trigésimocuarta edición de la campaña \" Todos los sueños merecen cumplirse \", que consisten en que niños envían sus cartas al Viejo Pascuero mediante el correo nacional y los voluntarios tratan de cumplir ese sueño. Marcela Döll, jefa de Relaciones Ext",
+   "url": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ninos-y-adultos-mayores-escriben-sus-cartas-de-navidad-en-correos-de-chile/2026-12-01/114836.html",
+   "date": "2026-12-01T14:48:36+00:00",
    "category": "",
    "type": "Prensa"
   },
@@ -45,10 +415,20 @@
    "id": "68bb09747fd7",
    "source": "The Guardian",
    "title": "Think you know primary school spelling and grammar? Try our quiz and find out",
-   "description": "To mark the government’s decision to scrap KS2 tests for 10 and 11-year-olds, we’ve put our own together for you News that the government is scrapping compulsory spelling and grammar tests for primary school leavers in England has prompted plenty of huffing and puffing about the ",
+   "description": "To mark the government’s decision to scrap KS2 tests for 10- and 11-year-olds, we’ve put our own together for you News that the government is scrapping compulsory spelling and grammar tests for primary school leavers in England has prompted plenty of huffing and puffing about the",
    "url": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
    "date": "2026-12-01T14:43:50+00:00",
    "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "7734ca66d2e7",
+   "source": "France 24",
+   "title": "India e Israel: la alianza militar que une a Modi y Netanyahu",
+   "description": "Narendra Modi ha sido de los pocos líderes globales en visitar Israel en los últimos años (fue el primer jefe de Gobierno indio en hacerlo, en 2017) y ha basado una parte importante de su política exterior en una fuerte alianza militar con Israel, hasta convertir a la India en el",
+   "url": "https://www.france24.com/es/programas/historia/20261201-india-e-israel-la-alianza-militar-que-une-a-modi-y-netanyahu",
+   "date": "2026-12-01T14:40:50+00:00",
+   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -132,36 +512,6 @@
    "type": "Prensa"
   },
   {
-   "id": "e13af1a97803",
-   "source": "Radio Cooperativa",
-   "title": "La premiada \"The Studio\" anuncia fecha para su segunda temporada",
-   "description": "La plataforma Apple TV anunció la fecha de estreno de la segunda temporada de su premiada serie \"The Studio\" y reveló su primer avance. Protagonizada, escrita y dirigida por Seth Rogen, \"The Studio\" sigue a un recién ascendido ejecutivo de la industria de Hollywood que, junto a s",
-   "url": "https://www.cooperativa.cl/noticias/magazine/streaming/la-premiada-the-studio-anuncia-fecha-para-su-segunda-temporada/2026-12-01/111059.html",
-   "date": "2026-12-01T14:10:59+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "6af19733e4bf",
-   "source": "Radio Cooperativa",
-   "title": "Claudio Bravo por dilatada renovación de Vidal: \"El cariño debía haber sido distinto\"",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El exarquero Claudio Bravo analizó el proceso de renovación que se ha dado entre Arturo Vidal y Colo Colo, y cuestionó la forma y los plazos en que se manejó la negociación. Consultado sobre si el mediocampista merecía un g",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/claudio-bravo-por-dilatada-renovacion-de-vidal-el-carino-debia-haber/2026-12-01/110843.html",
-   "date": "2026-12-01T14:08:43+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "5e01ce7f13aa",
-   "source": "The Guardian",
-   "title": "British factories boosted by spending on AI and defence, survey shows - business live",
-   "description": "British manufacturing upturn gathers pace in November, while eurozone factories expand at fastest rate in 4 1/2 years and inflation in the bloc falls to 3.7% Nvidia’s Jensen Huang says he did not believe Alice Huang to be Chinese spy as Capitol Hill hearings begin – US politics l",
-   "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-   "date": "2026-12-01T14:06:21+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "9a8376ca7cb7",
    "source": "Río en Línea",
    "title": "Mujer de 38 años fue detenida tras reconocer su participación en homicidio ocurrido en Mariquina",
@@ -182,13 +532,13 @@
    "type": "Prensa"
   },
   {
-   "id": "c2b4ebafbd7f",
+   "id": "faacf9c150fa",
    "source": "Radio Cooperativa",
-   "title": "The Wailers estará en Santiago tras histórico show en Rapa Nui",
-   "description": "El grupo de reggae The Wailers , que desde Jamaica mantiene vivo el legado de su fundador, Bob Marley, es el número principal de una particular edición del Surfestival: en Rapa Nui y gratuito, en Hanga Vare Vare . Junto a los caribeños en la isla estarán Movimiento Original, Taoa",
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/the-wailers-estara-en-santiago-tras-historico-show-en-rapa-nui/2026-12-01/110336.html",
-   "date": "2026-12-01T14:03:36+00:00",
-   "category": "",
+   "title": "Mulet denunció amenazas de muerte tras críticas por su ausencia en votación contra Rabat",
+   "description": "El diputado Jaime Mulet (FRVS) denunció haber recibido amenazas de muerte que vinculó con las críticas por su ausencia en la votación de la acusación constitucional contra el ministro de Justicia, Fernando Rabat . La Cámara rechazó el libelo este lunes. El parlamentario pidió a l",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/mulet-denuncio-amenazas-de-muerte-tras-criticas-por-su-ausencia-en/2026-12-01/110101.html",
+   "date": "2026-12-01T14:01:01+00:00",
+   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -262,26 +612,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c33ff935142e",
-   "source": "Radio Cooperativa",
-   "title": "Encuesta CEP: La brecha generacional en el uso de IA llega a 70 puntos",
-   "description": "La última encuesta del Centro de Estudios Públicos (CEP) reveló una brecha de 70 puntos porcentuales en el uso de inteligencia artificial (IA) entre los adultos más jóvenes y los de mayor edad. Mientras el 87% de las personas de 18 a 29 años dijo haberla utilizado alguna vez, la ",
-   "url": "https://www.cooperativa.cl/noticias/pais/poblacion/encuesta-cep-la-brecha-generacional-en-el-uso-de-ia-llega-a-70-puntos/2026-12-01/104415.html",
-   "date": "2026-12-01T13:44:15+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "a0ca5b0d3604",
-   "source": "Radio Cooperativa",
-   "title": "Karla Rubilar: \"La paciencia de la ciudadanía se está llevando a un límite\"",
-   "description": "Karla Rubilar , exministra vocera y de Desarrollo Social en el segundo Gobierno de Sebastián Piñera, hizo en El Primer Café un enfático llamado a que la Administración Kast adopte medidas urgentes para abordar la recesión económica y el alto desempleo. La hoy académica de la Univ",
-   "url": "https://www.cooperativa.cl/noticias/pais/politica/karla-rubilar-la-paciencia-de-la-ciudadania-se-esta-llevando-a-un/2026-12-01/104329.html",
-   "date": "2026-12-01T13:43:29+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
    "id": "4584ee792357",
    "source": "Al Jazeera",
    "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
@@ -304,21 +634,11 @@
   {
    "id": "6f5d7e600170",
    "source": "BBC Mundo",
-   "title": "Negarle la entrada a Albanese a Costa Rica \"es una barbaridad y un reflejo de la intolerancia que caracteriza al gobierno\": Laura Chinchilla",
+   "title": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla",
    "description": "La exmandataria sostiene en una entrevista que el veto gubernamental al ingreso al país de una relatora de la ONU es parte de una actitud “de intolerancia y de un tratamiento soez hacia las personas”.",
    "url": "https://www.bbc.com/mundo/articles/cke8967ddjdeo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-01T13:39:25+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "6904d5103fce",
-   "source": "Radio Cooperativa",
-   "title": "Macha y el Bloque Depresivo estrenan registro de su histórico Estadio Nacional de 2025",
-   "description": "El colectivo Macha y el Bloque Depresivo estrenaron en plataformas digitales el registro del histórico concierto que ofrecieron en el Estadio Nacional en 2025. El clip, disponible en su cuenta de Youtube, tiene una duración de casi 90 minutos y muestra el paseo del grupo por clás",
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/musica-chilena/macha-y-el-bloque-depresivo-estrenan-registro-de-su-historico-estadio/2026-12-01/103413.html",
-   "date": "2026-12-01T13:34:13+00:00",
-   "category": "",
+   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -352,16 +672,6 @@
    "type": "Prensa"
   },
   {
-   "id": "7028c8ae8009",
-   "source": "Radio Cooperativa",
-   "title": "Remezón en México: América confirmó que futbolista que jugó el Mundial dio positivo por dopaje",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Un fuerte remezón sufrió el fútbol mexicano luego de que Club América confirmara ayer lunes, a través de un comunicado oficial, que uno de los integrantes de su primer equipo masculino arrojó un resultado analítico adverso ",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-mexicana/remezon-en-mexico-america-confirmo-que-futbolista-que-jugo-el-mundial/2026-12-01/102759.html",
-   "date": "2026-12-01T13:27:59+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "25b6dc89ddd7",
    "source": "The Guardian",
    "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
@@ -369,26 +679,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
    "date": "2026-12-01T13:26:17+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "758fe7884f86",
-   "source": "Radio Cooperativa",
-   "title": "Bancada PS pide \"buscar la responsabilidad en las abstenciones\" tras fallida acusación contra Rabat",
-   "description": "El jefe de la bancada del Partido Socialista en la Cámara de Diputadas y Diputados, Raúl Leiva , afirmó este martes que las abstenciones desde el Partido de la Gente (PDG) y los descuelgues parlamentarios , como la ausencia en la votación del diputado Jaime Mulet , son los princi",
-   "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/bancada-ps-pide-buscar-la-responsabilidad-en-las-abstenciones-tras/2026-12-01/101919.html",
-   "date": "2026-12-01T13:19:19+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "194613cff648",
-   "source": "Radio Cooperativa",
-   "title": "En visita de Estado, Kim Jong-un situó a China como su \"máxima prioridad\"",
-   "description": "El líder norcoreano, Kim Jong-un , afirmó este martes en Beijing (Pekín) que las relaciones con China son su \"máxima prioridad\" en política exterior . Durante su primera visita de Estado al país, el presidente chino, Xi Jinping , le aseguró que el respaldo de Beijing a la \"causa ",
-   "url": "https://www.cooperativa.cl/noticias/mundo/china/relaciones-exteriores/en-visita-de-estado-kim-jong-un-situo-a-china-como-su-maxima-prioridad/2026-12-01/101627.html",
-   "date": "2026-12-01T13:16:27+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -412,16 +702,6 @@
    "type": "Prensa"
   },
   {
-   "id": "6bd4dcfe82bb",
-   "source": "Radio Cooperativa",
-   "title": "Conmebol anunció cambio clave para el Preolímpico de 2027",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La Conmebol comunicó un cambio clave para el Torneo Preolímpico 2027, certamen que pasará a disputarse a mitad de año para facilitar que las principales figuras sudamericanas puedan competir por un lugar en los Juegos Olímp",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/preolimpico/conmebol-anuncio-cambio-clave-para-el-preolimpico-de-2027/2026-12-01/100031.html",
-   "date": "2026-12-01T13:00:31+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "d6da726a1057",
    "source": "Al Jazeera",
    "title": "Kim Jong Un arrives in China for state visit",
@@ -434,8 +714,8 @@
   {
    "id": "9095c8a213ad",
    "source": "The Guardian",
-   "title": "Ford to end German car production after nearly a century",
-   "description": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition Business live – latest updates Ford is to end a 100-year history of producing cars in Germany with the closure of its Cologne plant which had produced the Ford Fiesta. The",
+   "title": "Ford to end car production in Germany after nearly a century",
+   "description": "US carmaker to shut Cologne plant with loss of 2,300 jobs amid Chinese competition and slowing EV transition Business live – latest updates Ford is to end a 100-year history of producing cars in Germany with the closure of its Cologne plan that used to produce the Ford Fiesta. Th",
    "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
    "date": "2026-12-01T12:52:57+00:00",
    "category": "Relaciones internacionales y geopolítica",
@@ -444,7 +724,7 @@
   {
    "id": "967a4822c3bb",
    "source": "BBC Mundo",
-   "title": "¿Europa gira a la derecha?: cómo el resultado de las elecciones en España podría tener un efecto en el continente",
+   "title": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
    "description": "El resultado de estos comicios confirma el giro ideológico que atraviesa el Viejo Continente.",
    "url": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-01T12:52:35+00:00",
@@ -455,7 +735,7 @@
    "id": "e438d6a718a1",
    "source": "The Guardian",
    "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
-   "description": "Andy Burnham condemns Moscow’s ‘complete disregard for peace’ after residence hit by shrapnel Europe live – latest updates The UK ambassador’s residence in Kyiv has been damaged by a Russian attack, Andy Burnham has confirmed while condemning Moscow’s “complete disregard for peac",
+   "description": "Andy Burnham condemns Moscow’s ‘complete disregard for peace’ after residence hit by shrapnel Europe live – latest updates The UK ambassador’s residence in Kyiv has been damaged byin the midst of a large scale Russian drone and missile attack, Andy Burnham has confirmed while con",
    "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
    "date": "2026-12-01T12:51:01+00:00",
    "category": "Relaciones internacionales y geopolítica",
@@ -469,16 +749,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
    "date": "2026-12-01T12:40:28+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "ef02e9adf49b",
-   "source": "Radio Cooperativa",
-   "title": "Pamela Díaz renunció a \"Vértigo extremo\" y Canal 13 en medio de filtración de videos",
-   "description": "Pamela Díaz confirmó su renuncia a Canal 13 y al programa \"Vértigo Extremo\" en medio de un complejo momento personal y familiar. Tras la filtración de un video íntimo de su hija Trini Neira , \"La Fiera\" enfrentó su salida de Canal 13 luego de haber conducido apenas 7 episodios de",
-   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/pamela-diaz-renuncio-a-vertigo-extremo-y-canal-13-en-medio-de/2026-12-01/094019.html",
-   "date": "2026-12-01T12:40:19+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -594,7 +864,7 @@
   {
    "id": "5853713bdcab",
    "source": "BBC Mundo",
-   "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": las nuevas infecciones por el virus aumentan en América Latina",
+   "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": por qué aumentan las nuevas infecciones del virus en América Latina",
    "description": "Para el Día Mundial del Sida, BBC Mundo conversó con dos personas que viven con VIH y con expertos sobre la situación en América Latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%.",
    "url": "https://www.bbc.com/mundo/articles/ck987ley4vd0o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-01T11:27:14+00:00",
@@ -612,43 +882,13 @@
    "type": "Prensa"
   },
   {
-   "id": "e8971abd68c6",
+   "id": "e29f32414f5e",
    "source": "Deutsche Welle",
-   "title": "Xi Jinping recibe a Kim Jon-un en la primera visita de Estado de un líder norcoreano a China desde 1982",
+   "title": "Xi Jinping recibe a Kim Jong-un en la primera visita de Estado de un líder norcoreano a China desde 1982",
    "description": "El presidente chino, Xi Jinping, recibió en Pekín al líder norcoreano Kim Jong-un, en su primera visita de Estado a China, tras la cumbre trilateral Xi-Trump-Putin.",
-   "url": "https://www.dw.com/es/xi-jinping-recibe-a-kim-jon-un-en-la-primera-visita-de-estado-de-un-líder-norcoreano-a-china-desde-1982/a-80105762?maca=spa-rss-sp-all-1122-xml-mrss",
+   "url": "https://www.dw.com/es/xi-jinping-recibe-a-kim-jong-un-en-la-primera-visita-de-estado-de-un-líder-norcoreano-a-china-desde-1982/a-80105762?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-01T11:23:00+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "783c7ad4d935",
-   "source": "Al Jazeera",
-   "title": "Why is North Korea’s Kim Jong Un visiting China now?",
-   "description": "Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China's help.",
-   "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
-   "date": "2026-12-01T11:17:08+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "f82a1212517d",
-   "source": "Al Jazeera",
-   "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-   "description": "Strikes occur after President Zelenskyy put cities on high alert, ordered closure of roads and bridges.",
-   "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
-   "date": "2026-12-01T11:15:45+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "3746fd32935a",
-   "source": "Al Jazeera",
-   "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-   "description": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
-   "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-   "date": "2026-12-01T10:55:08+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -672,16 +912,6 @@
    "type": "Prensa"
   },
   {
-   "id": "addb6d59e02a",
-   "source": "Al Jazeera",
-   "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
-   "description": "India's reigning chess champion, Gukesh Dommaraju, trails Javokhir Sindarov in the championship in Switzerland.",
-   "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
-   "date": "2026-12-01T10:22:49+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "03ba5587a3e3",
    "source": "Deutsche Welle",
    "title": "Ford pondrá fin a la producción de vehículos en Alemania, según medios",
@@ -689,26 +919,6 @@
    "url": "https://www.dw.com/es/ford-pondrá-fin-a-la-producción-de-vehículos-en-alemania-según-medios/a-80104750?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-01T10:21:00+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "69aa36f8c574",
-   "source": "Al Jazeera",
-   "title": "HIV infections rise in several countries as prevention funding falls",
-   "description": "December 1 marks World AIDS Day, as nearly 41 million around the world still live with HIV.",
-   "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
-   "date": "2026-12-01T10:17:13+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "982be580be50",
-   "source": "Al Jazeera",
-   "title": "Why is Estonia closing all border crossings with Russia?",
-   "description": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn.",
-   "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
-   "date": "2026-12-01T10:03:04+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -722,16 +932,6 @@
    "type": "Prensa"
   },
   {
-   "id": "e35325b26b14",
-   "source": "Al Jazeera",
-   "title": "Palestine solidarity on display in Turkish football",
-   "description": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
-   "date": "2026-12-01T09:54:24+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "ebffa6e62dbd",
    "source": "Deutsche Welle",
    "title": "Recados mayas, cocina china, el Cristo Negro de Esquipulas o la espartería: la Unesco declara nuevo patrimonio cultural inmaterial de la humanidad",
@@ -739,36 +939,6 @@
    "url": "https://www.dw.com/es/recados-mayas-cocina-china-el-cristo-negro-de-esquipulas-o-la-espartería-la-unesco-declara-nuevo-patrimonio-cultural-inmaterial-de-la-humanidad/a-80103219?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-01T09:54:00+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "39ad676cbd40",
-   "source": "The Guardian",
-   "title": "Norway to allow university gender quotas amid shortage of men on some courses",
-   "description": "Courses such as psychology and social work apply to reserve places for male applicants regardless of grades Norwegian universities are to be permitted to introduce gender quotas for the first time next year as the proportion of men entering higher education shrinks, in particular",
-   "url": "https://www.theguardian.com/world/2026/dec/01/norway-university-gender-quotas-shortage-of-men",
-   "date": "2026-12-01T09:53:25+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "896f04f76812",
-   "source": "Al Jazeera",
-   "title": "Israeli settlers target churches in attacks on Palestinian villages",
-   "description": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
-   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
-   "date": "2026-12-01T09:43:10+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "ddee56fb7060",
-   "source": "Al Jazeera",
-   "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
-   "description": "The influential tech CEO is likely to be grilled on potential Chinese access to his firm's technology.",
-   "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
-   "date": "2026-12-01T09:31:36+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -952,16 +1122,6 @@
    "type": "Prensa"
   },
   {
-   "id": "dc17bbb1fb08",
-   "source": "France 24",
-   "title": "Noboa celebra triunfo de la \"democracia plena\" en Ecuador, mientras el correísmo cuestiona los resultados",
-   "description": "El presidente ecuatoriano destacó como \"un claro ejemplo de que vivimos en una democracia plena\" la supuesta pluralidad de los resultados en los comicios regionales del 29 de noviembre, en los que su formación, ADN, conquistó las prefecturas de siete de las 23 provincias. Mientra",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-noboa-celebra-triunfo-de-la-democracia-plena-en-ecuador-mientras-el-corre%C3%ADsmo-cuestiona-los-resultados",
-   "date": "2026-12-01T01:52:22+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "90f4a72efab4",
    "source": "BBC Mundo",
    "title": "\"He estado en terapia durante la mayor parte de mi vida adulta\": Pedro Pascal habla sobre el duelo por la muerte de su madre",
@@ -969,36 +1129,6 @@
    "url": "https://www.bbc.com/mundo/articles/c6jd70gm8xg8o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-01T01:49:00+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "1f39c4186d8a",
-   "source": "France 24",
-   "title": "América Latina busca reducir su dependencia energética ante las tensiones geopolíticas",
-   "description": "La guerra en Medio Oriente y las dificultades en el estrecho de Ormuz durante 2026 volvieron a poner en evidencia la vulnerabilidad de los mercados energéticos frente a los conflictos internacionales. En este contexto, la diversificación de los suministros y el avance hacia fuent",
-   "url": "https://www.france24.com/es/programas/econom%C3%ADa/20261201-am%C3%A9rica-latina-busca-reducir-su-dependencia-energ%C3%A9tica-ante-las-tensiones-geopol%C3%ADticas",
-   "date": "2026-12-01T01:30:34+00:00",
-   "category": "Empresas y mercados",
-   "type": "Prensa"
-  },
-  {
-   "id": "32ab96f45045",
-   "source": "Deutsche Welle",
-   "title": "Evacuaciones y alerta de emergencia ante la llegada de tormenta en el sur de California",
-   "description": "La alcaldesa de Los Ángeles, Karen Bass, firmó una declaración de emergencia local debido al riesgo de intensas lluvias e inundaciones.",
-   "url": "https://www.dw.com/es/evacuaciones-y-alerta-de-emergencia-ante-la-llegada-de-tormenta-en-el-sur-de-california/a-80102578?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-01T01:30:00+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "a17d038b5c16",
-   "source": "France 24",
-   "title": "American Ascent: cuando el movimiento MAGA fomenta una \"guerra fría civil\"",
-   "description": "Tras las elecciones de mitad de mandato en Estados Unidos ha surgido un nuevo movimiento de extrema derecha pro-MAGA. Con el respaldo de un multimillonario, American Ascent quiere prepararse para ganar la \"guerra fría civil\", según explicaba 'The Guardian' el domingo 29 de noviem",
-   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261201-american-ascent-cuando-el-movimiento-maga-fomenta-una-guerra-fr%C3%ADa-civil",
-   "date": "2026-12-01T01:25:19+00:00",
-   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -1012,16 +1142,6 @@
    "type": "Prensa"
   },
   {
-   "id": "250beee110eb",
-   "source": "France 24",
-   "title": "Cinco años de cárcel para Sarkozy en Francia: ¿por qué fue condenado?",
-   "description": "🇫🇷 Francia: la Justicia francesa declaró culpable al expresidente Nicolas Sarkozy por su participación en la trama de financiación ilegal vinculada al régimen del exlíder libio Muamar Gadafi.",
-   "url": "https://www.france24.com/es/video/20261201-cinco-an%CC%83os-de-ca%CC%81rcel-para-sarkozy-en-francia-por-que%CC%81-fue-condenado",
-   "date": "2026-12-01T00:49:41+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "6814962e2cce",
    "source": "Ex-Ante",
    "title": "Lo que implica para Kast (y para la oposición) el rechazo de la AC contra Rabat",
@@ -1029,46 +1149,6 @@
    "url": "https://www.ex-ante.cl/politica/efectos-kast-oposicion-rechazo-ac-rabat/",
    "date": "2026-12-01T00:34:36+00:00",
    "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "e7d26ce3ede0",
-   "source": "France 24",
-   "title": "Bukele defiende su misión en Haití: es \"voluntaria\" y \"no habrá consecuencias\" para quienes la abandonan",
-   "description": "El presidente salvadoreño salió al paso de los cuestionamientos en torno al envío de un contingente de 2.500 hombres de su país para reforzar la Fuerza de Supresión de Pandillas (GSF) en Haití. En una extensa publicación en redes sociales, aclaró que ninguno de los desplegados ha",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-bukele-defiende-su-misi%C3%B3n-en-hait%C3%AD-es-voluntaria-y-no-habr%C3%A1-consecuencias-para-quienes-la-abandonan",
-   "date": "2026-12-01T00:20:28+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "49960aa1c055",
-   "source": "Deutsche Welle",
-   "title": "El norcoreano Kim Jong-un viaja de Pyongyang a Pekín para reunirse con el presidente chino Xi Jinping",
-   "description": "El gobernante de Corea del Norte viajará 20 horas en tren, para una visita de Estado en la que se reunirá con Xi Jinping.",
-   "url": "https://www.dw.com/es/el-norcoreano-kim-jong-un-viaja-de-pyongyang-a-pekín-para-reunirse-con-el-presidente-chino-xi-jinping/a-80102561?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-01T00:15:00+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "c026bc1da6ff",
-   "source": "France 24",
-   "title": "ONU alerta sobre el uso de IA y redes sociales para captar víctimas de trata de personas",
-   "description": "Naciones Unidas publicó un informe en el que advirtió sobre el uso de las redes sociales por parte de redes criminales para captar nuevas víctimas de trata de personas. Los delincuentes utilizarían herramientas de inteligencia artificial para procesar grandes volúmenes de datos e",
-   "url": "https://www.france24.com/es/video/20261201-onu-alerta-sobre-el-uso-de-ia-y-redes-sociales-para-captar-v%C3%ADctimas-de-trata-de-personas",
-   "date": "2026-12-01T00:03:44+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "9d33f5796b4a",
-   "source": "France 24",
-   "title": "Venezuela: Machado promete un “entorno más atractivo” para la inversión en su programa de gobierno",
-   "description": "",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261130-venezuela-machado-promete-un-entorno-m%C3%A1s-atractivo-para-la-inversi%C3%B3n-en-su-programa-de-gobierno",
-   "date": "2026-11-30T23:58:42+00:00",
-   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -1092,26 +1172,6 @@
    "type": "Prensa"
   },
   {
-   "id": "fd024a3957a1",
-   "source": "France 24",
-   "title": "España en gráficos: ¿Qué deja el 29N?",
-   "description": "En nuestra sección 'En Contexto' visualizamos en gráficos el país que deja la elección del domingo en España. El mapa de la distribución del voto muestra una ola azul del Partido Popular (PP) con pocas excepciones en Cataluña y País Vasco. Sin embargo, el PP de Alberto Nuñez Feij",
-   "url": "https://www.france24.com/es/programas/en-contexto/20261130-espa%C3%B1a-en-gr%C3%A1ficos-qu%C3%A9-deja-el-29n",
-   "date": "2026-11-30T22:48:14+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "0e32b9d2e0ee",
-   "source": "BBC Mundo",
-   "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-   "description": "El temblor, que de momento no ha causado daños graves, también se sintió en la vecina Guatemala.",
-   "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T22:43:06+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "d8e28e5b54b8",
    "source": "BBC Mundo",
    "title": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
@@ -1119,16 +1179,6 @@
    "url": "https://www.bbc.com/mundo/articles/ck8794lwld28o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-30T22:27:06+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "247e169e7dca",
-   "source": "France 24",
-   "title": "Kim parte a China: primera visita de Estado de un líder norcoreano a Beijing en cuatro décadas",
-   "description": "Cuando atienda la invitación de Xi Jinping el 1 de diciembre, Kim Jong-Un se convertirá en el primer mandatario de su país en reunirse con su homólogo chino desde que lo hizo su abuelo y fundador de la nación, Kim Il-Sung, en 1982. Se espera que ambos líderes coordinen un mensaje",
-   "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261130-kim-parte-a-china-primera-visita-de-estado-de-un-l%C3%ADder-norcoreano-a-beijing-en-cuatro-d%C3%A9cadas",
-   "date": "2026-11-30T22:23:31+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -1189,26 +1239,6 @@
    "url": "https://www.ex-ante.cl/nacional/baquedano-providencia-vandalizan/",
    "date": "2026-11-30T21:05:32+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "751e6e183d52",
-   "source": "Ex-Ante",
-   "title": "[En vivo] Cámara de Diputados vota la acusación constitucional contra el ministro Rabat",
-   "description": "La Sala de la Cámara vota si la acusación constitucional contra Fernando Rabat pasa al Senado. El libelo cuestiona las rebajas de penas a condenados…",
-   "url": "https://www.ex-ante.cl/politica/acusacion-rabat-votacion-en-directo/",
-   "date": "2026-11-30T21:00:01+00:00",
-   "category": "Congreso Nacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "d0ef11efe338",
-   "source": "Ex-Ante",
-   "title": "Data centers ¿en mi patio no?",
-   "description": "Será determinante para la posición de Chile en el conflicto el primer data center para entrenamiento de IA. ¿Será una compañía China o una compañía…",
-   "url": "https://www.ex-ante.cl/afteroffice/data-centers-en-mi-patio-no/",
-   "date": "2026-11-30T20:28:15+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -1472,16 +1502,6 @@
    "type": "Oficial"
   },
   {
-   "id": "ca14efba72e5",
-   "source": "BBC Mundo",
-   "title": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
-   "description": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox.",
-   "url": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T22:50:15+00:00",
-   "category": "Congreso Nacional",
-   "type": "Prensa"
-  },
-  {
    "id": "7670f03536cb",
    "source": "Estudios Públicos (CEP)",
    "title": "Pistas para gobernar con la economía en contra",
@@ -1639,16 +1659,6 @@
    "url": "https://www.ciperchile.cl/2026/11/28/mesas-de-conversacion-estudio-tv-festival-ciper-udp/?utm_source=rss&utm_medium=rss&utm_campaign=mesas-de-conversacion-estudio-tv-festival-ciper-udp",
    "date": "2026-11-28T15:54:13+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "6c3bfbaed734",
-   "source": "BBC Mundo",
-   "title": "Veruschka, la aristócrata que se convirtió en una de las primeras supermodelos del mundo",
-   "description": "La alemana, que también destacó como artista y participó en grandes producciones cinematográficas, es uno de los grandes iconos de la moda desde la década de 1960.",
-   "url": "https://www.bbc.com/mundo/articles/cqp83j2n4554o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T13:16:00+00:00",
-   "category": "América Latina",
    "type": "Prensa"
   },
   {
@@ -2509,16 +2519,6 @@
    "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/notas-espectaculos-tv/2026/11/10/confirman-en-costa-rica-muerte-del-actor-chileno-leonardo-pierucci.shtml",
    "date": "2026-11-11T01:00:04+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "71bb8570c6a1",
-   "source": "Radio Cooperativa",
-   "title": "Cartelera de conciertos en Chile 2027",
-   "description": "CONCIERTOS 2027 EN CHILE ENERO DE 2027 7 de enero - Marineros - Casa de Salud Concepción - Entradas 8 de enero - Necrosis - Teatro Cariola - Entradas 8 de enero - FaceBrooklyn - Teatro Caupolicán - Entradas 9 de enero - Leeroy, Féfé y Bubaseta - Trotamundos Valparaíso - Entradas ",
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-en-chile-2027/2026-11-09/124529.html",
-   "date": "2026-11-09T15:45:29+00:00",
-   "category": "Sociedad",
    "type": "Prensa"
   },
   {
