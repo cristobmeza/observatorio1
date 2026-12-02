@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:11:16.367999+00:00",
+ "updated": "2026-12-02T13:58:58.984916+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -69,7 +69,7 @@
   },
   "Agencia EFE": {
    "ok": false,
-   "err": "HTTP Error 500: Internal Server Error"
+   "err": "HTTP Error 403: Forbidden"
   },
   "Biblioteca del Congreso Nacional": {
    "ok": false,
@@ -94,7 +94,7 @@
   },
   "Banco Central de Chile": {
    "ok": false,
-   "err": "mismatched tag: line 7, column 9"
+   "err": "HTTP Error 404: "
   },
   "Instituto Nacional de Estadísticas": {
    "ok": false,
