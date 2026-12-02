@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:18:10.968622+00:00",
+ "updated": "2026-12-02T06:01:26.391881+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -115,7 +115,7 @@
   },
   "Naciones Unidas": {
    "ok": false,
-   "err": "not well-formed (invalid token): line 1, column 0"
+   "err": "feed vacío"
   },
   "Fondo Monetario Internacional": {
    "ok": false,
