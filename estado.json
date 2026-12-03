@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:52:36.137862+00:00",
+ "updated": "2026-12-03T03:30:47.397417+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -94,7 +94,7 @@
   },
   "Banco Central de Chile": {
    "ok": false,
-   "err": "HTTP Error 404: "
+   "err": "mismatched tag: line 7, column 9"
   },
   "Instituto Nacional de Estadísticas": {
    "ok": false,

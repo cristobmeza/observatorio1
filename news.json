@@ -1,6 +1,376 @@
 {
- "updated": "2026-12-03T00:52:36.137862+00:00",
+ "updated": "2026-12-03T03:30:47.397417+00:00",
  "items": [
+  {
+   "id": "27a2c3a0edac",
+   "source": "Deutsche Welle",
+   "title": "Una crisis de última hora complica formación de un nuevo gobierno encabezado por Gadi Einsenkot en Israel",
+   "description": "El ex primer ministro Naftali Bennett rechazó formar una coalición que incluya a los partidos árabes para llevar al poder a Gadi Eisenkot.",
+   "url": "https://www.dw.com/es/una-crisis-de-última-hora-complica-formación-de-un-nuevo-gobierno-encabezado-por-gadi-einsenkot-en-israel/a-80124570?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-03T03:15:00+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
+   "id": "a83e743341de",
+   "source": "Al Jazeera",
+   "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
+   "description": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year's elections.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
+   "date": "2026-12-03T03:05:08+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "3f6003f059ab",
+   "source": "The Guardian",
+   "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+   "description": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama p",
+   "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+   "date": "2026-12-03T03:00:38+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "8e369d4cc9ff",
+   "source": "Radio Cooperativa",
+   "title": "Descalabro para Maripán: Inter de Porto Alegre sufrió el segundo descenso de su historia",
+   "description": "El chileno Guillermo Maripán vivió un descalabro este miércoles en Brasil, ya que su equipo Inter de Porto Alegre sufrió el segundo descenso de su historia, tras perder por 3-2 ante Cruzeiro en el Mineirao, en la última fecha del Brasileirao. El equipo gaúcho estaba obligado a ga",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-brasilena/descalabro-para-maripan-inter-de-porto-alegre-sufrio-el-segundo/2026-12-02/234929.html",
+   "date": "2026-12-03T02:49:29+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "0046002e4783",
+   "source": "The Guardian",
+   "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+   "description": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened tensions surrounding",
+   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+   "date": "2026-12-03T02:48:06+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "9c4bbca95db1",
+   "source": "Radio Cooperativa",
+   "title": "La U desafía a Coquimbo Unido en busca de una ventaja clave en semifinales de la Copa Chile",
+   "description": "Universidad de Chile, con la ilusión de cerrar la temporada con un título, desafía este jueves a Coquimbo Unido a las 18:00 horas (21:00 GMT) en el Estadio \"Francisco Sánchez Rumoroso\", con la misión de tomar ventaja clave en la ida de semifinales de la Copa Chile. El elenco estu",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/la-u-desafia-a-coquimbo-unido-en-busca-de-una-ventaja-clave-en/2026-12-02/234713.html",
+   "date": "2026-12-03T02:47:13+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "9e1d8f51c6d0",
+   "source": "Radio Cooperativa",
+   "title": "Caso Venezuela: Fiscalía CPI destacó \"avances\" y prometió novedades \"en las próximas semanas\"",
+   "description": "La Fiscalía de la Corte Penal Internacional (CPI) aseguró este miércoles que su oficina está \"muy satisfecha\" con los \"avances\" en la investigación sobre presuntos crímenes de lesa humanidad en Venezuela y confió en poder compartir más información en las \"próximas semanas\" , a ra",
+   "url": "https://www.cooperativa.cl/noticias/mundo/venezuela/dd-hh/caso-venezuela-fiscalia-cpi-destaco-avances-y-prometio-novedades-en/2026-12-02/234449.html",
+   "date": "2026-12-03T02:44:49+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "7a8d2db60e3d",
+   "source": "Al Jazeera",
+   "title": "BBC launches independent review of its coverage of Israel and Palestine",
+   "description": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+   "date": "2026-12-03T02:41:59+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "a19d7a792b3d",
+   "source": "The Guardian",
+   "title": "Albanese government approves largest coalmine expansion in NSW history",
+   "description": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion in ",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+   "date": "2026-12-03T02:29:51+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "bd9f5a4f362d",
+   "source": "Al Jazeera",
+   "title": "Moment missile hits central Kyiv",
+   "description": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+   "date": "2026-12-03T02:24:57+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "cfec0f7546bc",
+   "source": "The Guardian",
+   "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+   "description": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its wa",
+   "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+   "date": "2026-12-03T02:19:42+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "466df0f3f126",
+   "source": "Al Jazeera",
+   "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+   "description": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+   "date": "2026-12-03T02:18:48+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "94d47d30d4d5",
+   "source": "Radio Cooperativa",
+   "title": "Corte excarceló al papá del subsecretario Pavez",
+   "description": "La Corte de Apelaciones de Santiago revocó este miércoles la prisión preventiva de Máximo Pavez Cerda — padre del subsecretario del Interior, Máximo Pavez— , imputado por protagonizar un accidente de tránsito en estado de ebriedad . La Cuarta Sala del tribunal reemplazó la medida",
+   "url": "https://www.cooperativa.cl/noticias/pais/judicial/corte-excarcelo-al-papa-del-subsecretario-pavez/2026-12-02/231813.html",
+   "date": "2026-12-03T02:18:13+00:00",
+   "category": "Jurisprudencia",
+   "type": "Prensa"
+  },
+  {
+   "id": "397e1abf3df6",
+   "source": "Radio Cooperativa",
+   "title": "Antofagasta sacó mínima ventaja ante San Marcos de Arica en semis de la Liguilla del Ascenso",
+   "description": "Deportes Antofagasta sacó una mínima ventaja ante San Marcos de Arica e ste miércoles en la ida de semifinales de la Liguilla del Ascenso, al ganar por 1-2 en el Estadio \"Carlos Dittborn\". El conjunto dirigido por Luis Marcoleta impuso sus condiciones, pese a ser visitante, y sor",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-ascenso/antofagasta-saco-minima-ventaja-ante-san-marcos-de-arica-en-semis-de-la/2026-12-02/231708.html",
+   "date": "2026-12-03T02:17:08+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "edfe8eba1f7a",
+   "source": "France 24",
+   "title": "Kenia comienza a producir petróleo tras 15 años de espera",
+   "description": "Tras años de retrasos, Kenia inicia la producción comercial de petróleo en la cuenca de Lokichar, un proyecto que podría transformar la economía del país y diversificar sus exportaciones. Con reservas estimadas en 560 millones de barriles, el gobierno espera generar miles de mill",
+   "url": "https://www.france24.com/es/video/20261203-kenia-comienza-a-producir-petr%C3%B3leo-tras-15-a%C3%B1os-de-espera",
+   "date": "2026-12-03T02:06:46+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "7e882dcbae42",
+   "source": "Deutsche Welle",
+   "title": "La ONU pone fin a su misión de paz Minurso al este del muro del Sáhara Occidental",
+   "description": "La misión Minurso fue establecida en 1991 para supervisar el alto el fuego entre Marruecos y el Frente Polisario.",
+   "url": "https://www.dw.com/es/la-onu-pone-fin-a-su-misión-de-paz-minurso-al-este-del-muro-del-sáhara-occidental/a-80124554?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-03T02:03:00+00:00",
+   "category": "Conflictos armados y seguridad internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "f6578529922e",
+   "source": "France 24",
+   "title": "Caso Ueno Bank: la ex primera dama comparece ante la justicia en Paraguay",
+   "description": "La justicia paraguaya abrió una nueva investigación relacionada con el colapso de Ueno Bank, uno de los mayores escándalos financieros recientes del país. En este caso, la ex primera dama Leticia Ocampos fue imputada junto con su esposo, el expresidente Santiago Peña, por presunt",
+   "url": "https://www.france24.com/es/video/20261203-caso-ueno-bank-la-ex-primera-dama-comparece-ante-la-justicia-en-paraguay",
+   "date": "2026-12-03T02:01:10+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "45444e824f62",
+   "source": "Radio Cooperativa",
+   "title": "Palacios volvió a gritar campeón con Boca al ganar la final de la Copa Argentina",
+   "description": "Boca Juniors se coronó campeón de la Copa Argentina tras vencer por 3-0 a Platense en el Estadio Madre de Ciudades de Santiago del Estero, resultado con el que el volante chileno Carlos Palacios festejó y el club firmó una marca inédita de tres títulos en apenas 25 días, tras gan",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-argentina/palacios-volvio-a-gritar-campeon-con-boca-al-ganar-la-final-de-la-copa/2026-12-02/224847.html",
+   "date": "2026-12-03T01:48:47+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "42905b053462",
+   "source": "The Guardian",
+   "title": "Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years",
+   "description": "Coins found on the body show the man died between 1925 and the 1950s but police are yet to identify him Swiss police have appealed for help to identify the body of a man that had been trapped in a glacier for more than 70 years. A climber first saw the body in August on the Hufi ",
+   "url": "https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal",
+   "date": "2026-12-03T01:46:03+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "af03d32aad52",
+   "source": "Al Jazeera",
+   "title": "US appeals court clears the way for Nidal Hasan’s execution",
+   "description": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+   "date": "2026-12-03T01:45:39+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "0455241c74ee",
+   "source": "France 24",
+   "title": "El nuevo golpe de Rusia a Ucrania: un ataque a su emblemática ópera y ante la embajada alemana en un solo día",
+   "description": "Un ataque ruso con drones dañó este miércoles 2 de diciembre la Ópera Nacional de Ucrania, un edificio de 125 años en el centro histórico de Kiev, y la embajada de Alemania, ubicada a pocos metros. Un contrabajista que tocaba en la orquesta desde 1980 murió a causa de los bombard",
+   "url": "https://www.france24.com/es/europa/20261203-el-nuevo-golpe-de-rusia-a-ucrania-un-ataque-a-su-emblem%C3%A1tica-%C3%B3pera-y-a-la-embajada-alemana-en-un-solo-d%C3%ADa",
+   "date": "2026-12-03T01:41:53+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "b43971e659f6",
+   "source": "France 24",
+   "title": "Informe desde Washington: el Senado de EE. UU. aprueba nuevo proyecto de ley del caso Epstein",
+   "description": "La publicación de los archivos relacionados con el caso Epstein sigue generando controversia en Estados Unidos. Aunque el Departamento de Justicia ha hecho públicos millones de documentos vinculados al caso, aún mantiene bajo reserva una gran cantidad de información. Ahora, legis",
+   "url": "https://www.france24.com/es/video/20261203-informe-desde-washington-el-senado-de-ee-uu-aprueba-nuevo-proyecto-de-ley-del-caso-epstein",
+   "date": "2026-12-03T01:38:38+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "094f0fc2b20a",
+   "source": "Radio Cooperativa",
+   "title": "Arturo Vidal y su continuidad en Colo Colo: Quiero jugar un año más porque me siento bien",
+   "description": "Arturo Vidal , volante de Colo Colo, habló con los medios reunidos a la salida del Estadio El Teniente tras el triunfo ante O'Higgins por Copa Chile y se refirió a su comentada continuidad, manifestando su deseo de extender su permanencia por una temporada más. \"Ese tema no lo es",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/arturo-vidal/arturo-vidal-y-su-continuidad-en-colo-colo-quiero-jugar-un-ano-mas/2026-12-02/223438.html",
+   "date": "2026-12-03T01:34:38+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "f7a15a6e7bf6",
+   "source": "Al Jazeera",
+   "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+   "description": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+   "date": "2026-12-03T01:30:20+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "75fc464e6674",
+   "source": "Ex-Ante",
+   "title": "Panel Ciudadano UDD: Parisi, Kaiser, Matthei, Boric y Bachelet lideran carrera presidencial",
+   "description": "La encuesta Panel Ciudadano UDD muestra que, en una lista cerrada de candidatos, Parisi encabeza las preferencias con un 16%, seguido por Kaiser (15%), Matthei… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/parisi-kaiser-matthei-boric-bachelet/",
+   "date": "2026-12-03T01:20:13+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "ffb3d3ce6153",
+   "source": "Ex-Ante",
+   "title": "La historia de la frase de Kast que sorprendió al gabinete, fue corregida por Quiroz y que nadie repite en el gobierno",
+   "description": "El plazo de los 100 días que anunció el presidente Kast para llegar al 11 de marzo con una obra más robusta está ordenando la… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/frase-kast-que-sorprendio-al-gabinete/",
+   "date": "2026-12-03T01:18:46+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "340ba6f5fab7",
+   "source": "Ex-Ante",
+   "title": "Proyecto para mejorar el acceso de camiones al puerto de San Antonio recibe 1.539 reparos",
+   "description": "La ampliación del acceso al puerto de San Antonio por la Ruta 78, que suma una inversión de US$65,5 millones, enfrenta 1.539 observaciones ciudadanas. Entre… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/ruta-78-puerto-san-antonio-carretera-mop/",
+   "date": "2026-12-03T01:16:23+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "591adb26f6ba",
+   "source": "Ex-Ante",
+   "title": "La ruta de María Prieto con Kombuchacha, la firma de La Araucanía que conquistó a Kunstmann y prepara su arribo a México",
+   "description": "Fundada en 2018 en La Araucanía por el matrimonio de María Prieto y Antonio Sánchez, Kombuchacha dio un salto en su expansión tras la entrada… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/historia-expansion-marca-kombuchacha/",
+   "date": "2026-12-03T01:14:49+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "bd80c07d1325",
+   "source": "The Guardian",
+   "title": "Australians urged to limit time outside as all mainland states swelter through first summer heatwave",
+   "description": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales Get our breaking news email , free app or daily news podcast Millions of Australians have been urged to limit time outside, stay hydrated and monit",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+   "date": "2026-12-03T01:14:47+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "37072edd01ca",
+   "source": "Ex-Ante",
+   "title": "Trece ministros inhabilitados: CDE pide a la Suprema llamar a jueces de Corte de Apelaciones para destrabar desafuero de Calisto",
+   "description": "La Corte Suprema requiere de un quorum de 11 ministros para ver el desafuero por fraude al fisco del senador Calisto y le faltan tres.… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/nacional/cde-corte-suprema-desafuero-calisto/",
+   "date": "2026-12-03T01:10:22+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "09fc3aa80b53",
+   "source": "Radio Cooperativa",
+   "title": "Dos caballos murieron en accidente durante exhibición del Ejército",
+   "description": "Dos funcionarios del Ejército resultaron lesionados y dos caballos murieron tras un accidente registrado la tarde de este miércoles durante una presentación del Cuadro Negro del Regimiento Húsares de Angol , en la Región de La Araucanía. El hecho ocurrió en plena exhibición ecues",
+   "url": "https://www.cooperativa.cl/noticias/pais/ff-aa-y-de-orden/ejercito/dos-caballos-murieron-en-accidente-durante-exhibicion-del-ejercito/2026-12-02/221019.html",
+   "date": "2026-12-03T01:10:19+00:00",
+   "category": "Conflictos armados y seguridad internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "acf5cdc32492",
+   "source": "Radio Cooperativa",
+   "title": "\"Chupete\" Suazo disparó contra Felipe Flores tras protagonizar fuerte entrevero: No fue un jugador leal",
+   "description": "Con polémica terminó el triunfo de San Luis sobre Deportes Recoleta por la Liguilla del Ascenso, a raíz de un fuerte entrevero entre el director técnico quillotano Humberto Suazo y el delantero textilero F elipe Flores. Cuando el árbitro Héctor Jona pitó el final del compromiso, ",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-ascenso/chupete-suazo-disparo-contra-felipe-flores-tras-protagonizar-fuerte/2026-12-02/220909.html",
+   "date": "2026-12-03T01:09:09+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "64d3e1b1f1d7",
+   "source": "Al Jazeera",
+   "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+   "description": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+   "date": "2026-12-03T00:55:43+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "b22461208b2b",
+   "source": "Radio Cooperativa",
+   "title": "Ortiz fue cauto tras la goleada de Colo Colo a O'Higgins: \"No está cerrada la llave\"",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Fernando Ortiz , director técnico de Colo Colo, se presentó ante los medios tras el triunfo ante O'Higgins por las semifinales de ida en la Copa Chile y le restó carácter definitivo a la serie para evitar relajos en el plan",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/ortiz-fue-cauto-tras-la-goleada-de-colo-colo-a-o-higgins-no-esta/2026-12-02/215528.html",
+   "date": "2026-12-03T00:55:28+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "9fdd366e9823",
+   "source": "The Guardian",
+   "title": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
+   "description": "Ryan Batchelor blames ‘policy mistakes, delivery failures’ for Labor’s crushing defeat in email Get our daily political email , free app or daily news podcast Ryan Batchelor, a Victorian Labor upper house MP touted as a potential party leader in a major break with tradition, has ",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
+   "date": "2026-12-03T00:52:04+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "0417bbc540cf",
+   "source": "Radio Cooperativa",
+   "title": "Ordenan embargar bienes de Ignacia Michelson tras demanda de examiga",
+   "description": "Ignacia Michelson suma nuevos problemas con la Justicia al conocerse la decisión del Vigesimosexto Juzgado Civil de Santiago de acceder a embargar bienes de la modelo, a raíz de una millonaria demanda interpuesta en su contra por su examiga , la influencer Sofía Muñoz . De acuerd",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/ordenan-embargar-bienes-de-ignacia-michelson-tras-demanda-de-examiga/2026-12-02/213838.html",
+   "date": "2026-12-03T00:38:38+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "6ae3b8a3205b",
+   "source": "Radio Cooperativa",
+   "title": "Comercio y turismo de Valparaíso, en alerta por banda juvenil \"La jauría\"",
+   "description": "Los gremios del comercio y el turismo de Valparaíso se mantienen en estado de alerta ante el actuar de \"La jauría\" , agrupación delictual integrada principalmente por menores de edad , a la que se le atribuyen hurtos y robos con violencia contra transeúntes y locatarios en el cen",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/comercio-y-turismo-de-valparaiso-en-alerta-por-banda-juvenil-la-jauria/2026-12-02/213721.html",
+   "date": "2026-12-03T00:37:21+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
   {
    "id": "563ea1f14b8a",
    "source": "The Guardian",
@@ -72,16 +442,6 @@
    "type": "Prensa"
   },
   {
-   "id": "1346bef3326e",
-   "source": "Radio Cooperativa",
-   "title": "Presidente Kast encabezó encendido de árbol navideño frente a La Moneda",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/presidente-kast-encabezo-encendido-de-arbol-navideno-frente-a-la-moneda/2026-12-02/212803.html",
-   "date": "2026-12-03T00:28:03+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
    "id": "701c1b9f4a71",
    "source": "Al Jazeera",
    "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
@@ -89,36 +449,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
    "date": "2026-12-03T00:15:55+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "ad7c4252c6d7",
-   "source": "Radio Cooperativa",
-   "title": "Copa Chile: Madrid, Marchant y Pastrán brillaron en el triunfo de Colo Colo sobre O'Higgins en Rancagua",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/copa-chile-madrid-marchant-y-pastran-brillaron-en-el-triunfo-de-colo/2026-12-02/211158.html",
-   "date": "2026-12-03T00:11:58+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "3c6d4bb2aa2f",
-   "source": "Radio Cooperativa",
-   "title": "Colo Colo goleó a O'Higgins en Rancagua y acaricia la final de la Copa Chile",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Colo Colo dio un paso firme en sus aspiraciones por conquistar el doblete nacional tras vencer por 2-5 a O'Higgins en el Estadio El Teniente por la semifinal de ida de la Copa Chile, sacando una amplia ventaja en la llave q",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/colo-colo-goleo-a-o-higgins-en-rancagua-y-acaricia-la-final-de-la-copa/2026-12-02/210644.html",
-   "date": "2026-12-03T00:06:44+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "79008d6877b8",
-   "source": "Radio Cooperativa",
-   "title": "Akriila y Mon Laferte entre los mejores discos del 2026, según Rolling Stone",
-   "description": "Las artistas chilenas Akriila y Mon Laferte fueron escogidas dentro de los 100 mejores discos del 2026 por la edición estadounidense de la revista Rolling Stone . En su tradicional listado de los 100 mejores álbumes del año , donde destacan nombres como Olivia Rodrigo, Phoebe Bri",
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/musica-chilena/akriila-y-mon-laferte-entre-los-mejores-discos-del-2026-segun-rolling/2026-12-02/210632.html",
-   "date": "2026-12-03T00:06:32+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -172,33 +502,23 @@
    "type": "Prensa"
   },
   {
-   "id": "74dcc9925879",
-   "source": "Radio Cooperativa",
-   "title": "San Luis logró épica remontada ante Recoleta y sueña con llegar a la final de la Liguilla",
-   "description": "San Luis protagonizó una épica remontada por 2-3 ante Deportes Recoleta este miércoles en La Pintana, en la ida de la semifinal de la Liguilla del Ascenso, y los quillotanos sueñan con tener otra chance de subir de categoría. El equipo de Humberto Suazo, que perdió la final del A",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-ascenso/san-luis-logro-epica-remontada-ante-recoleta-y-suena-con-llegar-a-la/2026-12-02/210019.html",
-   "date": "2026-12-03T00:00:19+00:00",
-   "category": "",
+   "id": "b46666fee565",
+   "source": "Ex-Ante",
+   "title": "Caso Firmas: Castro apunta contra Paulina Vodanovic en declaración ante Fiscalía",
+   "description": "Pese al acuerdo del PS para distanciar a la senadora Vodanovic del caso Firmas, Juan Luis Castro habría declarado ante la Fiscalía que fue la… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/firmas-castro-vodanovic-declaracion/",
+   "date": "2026-12-03T00:00:22+00:00",
+   "category": "Congreso Nacional",
    "type": "Prensa"
   },
   {
    "id": "de4206500231",
    "source": "Al Jazeera",
-   "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-   "description": "A senior Iranian military official says Tehran will destroy regional energy hubs if its facilities face attacks.",
+   "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+   "description": "Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower.",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
    "date": "2026-12-03T00:00:00+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "b311e7b33bf1",
-   "source": "Radio Cooperativa",
-   "title": "El avance de la IA empuja la llegada de notebooks más livianos al mercado chileno",
-   "description": "La industria tecnológica lleva meses insistiendo en que la inteligencia artificial será la próxima gran razón para renovar un computador. Sin embargo, junto con las nuevas funciones, los fabricantes también están utilizando otro argumento más tangible: reducir peso y tamaño sin s",
-   "url": "https://www.cooperativa.cl/noticias/tecnologia/industria/el-avance-de-la-ia-empuja-la-llegada-de-notebooks-mas-livianos-al/2026-12-02/205216.html",
-   "date": "2026-12-02T23:52:16+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -219,16 +539,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
    "date": "2026-12-02T23:48:51+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "4ca76134d645",
-   "source": "Radio Cooperativa",
-   "title": "[VIDEO] Colo Colo despertó tras los descuentos de O'Higgins con un doblete de Lautaro Pastrán",
-   "description": "Colo Colo despertó después de los dos descuentos de O'Higgins y volvió a sacudir a los rancagüinos en El Teniente, en la ida de semifinales de la Copa Chile, con un doblete de Lautaro Pastrán. En el minuto 73, el delantero anotó tras una gran jugada colectiva y un centro de Alvar",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-colo-colo-desperto-tras-los-descuentos-de-o-higgins-con-un/2026-12-02/204526.html",
-   "date": "2026-12-02T23:45:26+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -262,16 +572,6 @@
    "type": "Prensa"
   },
   {
-   "id": "2556b027358f",
-   "source": "Radio Cooperativa",
-   "title": "[VIDEO] O'Higgins encendió el duelo con Colo Colo con los descuentos de Moreira y Schor",
-   "description": "O'Higgins reaccionó tras el tercer gol de Colo Colo y metió el partido de ida de las semifinales de la Copa Chile, con los descuentos de Esteban Moreira (64') e Ignacio Schor (70'). Aunque justo después del gol de Schor, los albos reaccionaron y anotaron uno más, anotado por Laut",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-o-higgins-encendio-el-duelo-con-colo-colo-con-los-descuentos-de/2026-12-02/203853.html",
-   "date": "2026-12-02T23:38:53+00:00",
-   "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
    "id": "b2626f3f4a4b",
    "source": "The Guardian",
    "title": "Tories withdraw amendment threatening to scupper Northern Ireland Troubles legislation",
@@ -282,23 +582,13 @@
    "type": "Prensa"
   },
   {
-   "id": "24eef23ba1bf",
-   "source": "Radio Cooperativa",
-   "title": "[VIDEO] Francisco Marchant anotó el tercero para Colo Colo ante O'Higgins en la Copa Chile",
-   "description": "Colo Colo anotó el 0-3 parcial ante O'Higgins en el segundo tiempo de la ida de semifinales de la Copa Chile 2026, con un remate de zurda de Francisco Marchant en el área. Marchant amagó, se acomodó en el área y soltó el disparo, que superó la débil cobertura del arquero Jorge Pe",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/video-francisco-marchant-anoto-el-tercero-para-colo-colo-ante/2026-12-02/203227.html",
-   "date": "2026-12-02T23:32:27+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "6a334474c1c5",
+   "id": "30323223903e",
    "source": "Ex-Ante",
-   "title": "Proyecto para mejorar el acceso de camiones al puerto de San Antonio recibe 1.549 reparos",
-   "description": "La ampliación del acceso al puerto de San Antonio por la Ruta 78, que suma una inversión de US$65,5 millones, enfrenta 1.539 observaciones ciudadanas. Entre…",
-   "url": "https://www.ex-ante.cl/negocios/ruta-78-puerto-san-antonio-carretera/",
-   "date": "2026-12-02T23:29:23+00:00",
-   "category": "",
+   "title": "El trasfondo de las conversaciones (y afinidades) que sellaron la dupla Walker-Donoso para liderar la CPC",
+   "description": "El titular de la Sociedad Nacional de Agricultura (SNA), Antonio Walker, encabeza la candidatura de consenso junto al extimonel de la Cámara Chilena de la… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/claves-dupla-walker-para-liderar-cpc/",
+   "date": "2026-12-02T23:30:23+00:00",
+   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -312,33 +602,13 @@
    "type": "Prensa"
   },
   {
-   "id": "142d253802c0",
-   "source": "Radio Cooperativa",
-   "title": "Corte de luz en Biobío dejó a más de 100 mil clientes sin suministro",
-   "description": "Más de 112 mil clientes se vieron afectados por un corte en el suministro eléctrico en ocho comunas de la provincia de Concepción , en la Región del Biobío, durante la tarde de este miércoles. La emergencia, generada por fallas en varias subestaciones, afectó a las comunas de Con",
-   "url": "https://www.cooperativa.cl/noticias/pais/region-del-biobio/corte-de-luz-en-biobio-dejo-a-mas-de-100-mil-clientes-sin-suministro/2026-12-02/202234.html",
-   "date": "2026-12-02T23:22:34+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "a530844126fb",
-   "source": "Radio Cooperativa",
-   "title": "Cadena de tiroteos en Nueva Jersey dejó dos niños, un policía y el presunto atacante muertos",
-   "description": "Dos niños y un policía murieron por disparos en una serie de tiroteos ocurridos en tres localidades de Nueva Jersey , en los que un hombre sospechoso de haber matado a los menores y herido a dos adultos también perdió la vida en un enfrentamiento con agentes del orden. El fiscal ",
-   "url": "https://www.cooperativa.cl/noticias/mundo/ee-uu/tiroteos/cadena-de-tiroteos-en-nueva-jersey-dejo-dos-ninos-un-policia-y-el/2026-12-02/202139.html",
-   "date": "2026-12-02T23:21:39+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "ffb3d3ce6153",
+   "id": "e0fb5bc61288",
    "source": "Ex-Ante",
-   "title": "La historia de la frase de Kast que sorprendió al gabinete, fue corregida por Quiroz y que nadie repite en el gobierno",
-   "description": "El plazo de los 100 días que anunció el presidente Kast para llegar al 11 de marzo con una obra más robusta está ordenando la…",
-   "url": "https://www.ex-ante.cl/politica/frase-kast-que-sorprendio-al-gabinete/",
-   "date": "2026-12-02T23:15:46+00:00",
-   "category": "Gobierno y administración pública",
+   "title": "Corte Suprema abre nueva pugna con Rabat por negarse a zanjar rebaja de penas a narco y autor de robo",
+   "description": "En dos fallos sucesivos, la segunda sala de la Corte Suprema ordenó al Ministerio de Justicia resolver “a la brevedad” si reducirá las penas de… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/nacional/suprema-abre-nueva-pugna-con-rabat/",
+   "date": "2026-12-02T23:10:54+00:00",
+   "category": "Jurisprudencia",
    "type": "Prensa"
   },
   {
@@ -402,16 +672,6 @@
    "type": "Prensa"
   },
   {
-   "id": "b0d37770bfa9",
-   "source": "Radio Cooperativa",
-   "title": "Machado dice sentirse vigilada en Venezuela y ve posible que haya elecciones en julio",
-   "description": "La líder opositora venezolana María Corina Machado dijo este miércoles que se siente vigilada en Caracas, donde regresó hace un mes tras casi 10 meses exiliada fuera del país , y agregó que ve posible que haya elecciones en Venezuela el próximo mes de julio. En una entrevista en ",
-   "url": "https://www.cooperativa.cl/noticias/mundo/venezuela/machado-dice-sentirse-vigilada-en-venezuela-y-ve-posible-que-haya/2026-12-02/194656.html",
-   "date": "2026-12-02T22:46:56+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
    "id": "e1519568dc1a",
    "source": "France 24",
    "title": "Bolivia vive nuevo foco de protestas por el diésel: los transportistas abren una huelga indefinida",
@@ -425,7 +685,7 @@
    "id": "16613523d872",
    "source": "Ex-Ante",
    "title": "El Estado, la pieza olvidada del crecimiento",
-   "description": "El Gobierno confía en que las reformas emprendidas permitirán recuperar el crecimiento. Es posible que contribuyan a ello, pero difícilmente bastarán mientras no se aborden…",
+   "description": "El Gobierno confía en que las reformas emprendidas permitirán recuperar el crecimiento. Es posible que contribuyan a ello, pero difícilmente bastarán mientras no se aborden… Lee la nota completa en Ex-Ante | Las noticias que importan",
    "url": "https://www.ex-ante.cl/afteroffice/estado-la-pieza-olvidada-crecimiento/",
    "date": "2026-12-02T22:26:23+00:00",
    "category": "Gobierno y administración pública",
@@ -462,16 +722,6 @@
    "type": "Prensa"
   },
   {
-   "id": "37072edd01ca",
-   "source": "Ex-Ante",
-   "title": "Trece ministros inhabilitados: CDE pide a la Suprema llamar a jueces de Corte de Apelaciones para destrabar desafuero de Calisto",
-   "description": "La Corte Suprema requiere de un quorum de 11 ministros para ver el desafuero por fraude al fisco del senador Calisto y le faltan tres.…",
-   "url": "https://www.ex-ante.cl/nacional/cde-corte-suprema-desafuero-calisto/",
-   "date": "2026-12-02T22:12:22+00:00",
-   "category": "Congreso Nacional",
-   "type": "Prensa"
-  },
-  {
    "id": "27251b4143df",
    "source": "CIPER Chile",
    "title": "Alcalde de Estación Central por norma que fomentaría «guetos verticales»: «No vamos a contar con carabineros para hacernos cargo»",
@@ -479,16 +729,6 @@
    "url": "https://www.ciperchile.cl/2026/12/02/alcalde-de-estacion-central-por-norma-que-fomentaria-guetos-verticales-no-vamos-a-contar-con-carabineros-para-hacernos-cargo/?utm_source=rss&utm_medium=rss&utm_campaign=alcalde-de-estacion-central-por-norma-que-fomentaria-guetos-verticales-no-vamos-a-contar-con-carabineros-para-hacernos-cargo",
    "date": "2026-12-02T22:07:57+00:00",
    "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "591adb26f6ba",
-   "source": "Ex-Ante",
-   "title": "La ruta de María Prieto con Kombuchacha, la firma de La Araucanía que conquistó a Kunstmann y prepara su arribo a México",
-   "description": "Fundada en 2018 en La Araucanía por el matrimonio de María Prieto y Antonio Sánchez, Kombuchacha dio un salto en su expansión tras la entrada…",
-   "url": "https://www.ex-ante.cl/negocios/historia-expansion-marca-kombuchacha/",
-   "date": "2026-12-02T22:01:49+00:00",
-   "category": "América Latina",
    "type": "Prensa"
   },
   {
@@ -655,7 +895,7 @@
    "id": "78a642f5cc42",
    "source": "Ex-Ante",
    "title": "Informe UNAB: El empleo formal pierde 101 mil puestos y se cierran las vías para encontrar trabajo",
-   "description": "El desempleo supera el millón de personas y suma 170 mil desocupados en doce meses. Un reporte de la UNAB revela que el mercado laboral…",
+   "description": "El desempleo supera el millón de personas y suma 170 mil desocupados en doce meses. Un reporte de la UNAB revela que el mercado laboral… Lee la nota completa en Ex-Ante | Las noticias que importan",
    "url": "https://www.ex-ante.cl/negocios/desempleo-informe-unab-chile-trabajo/",
    "date": "2026-12-02T20:47:39+00:00",
    "category": "Economía nacional",
@@ -682,36 +922,6 @@
    "type": "Prensa"
   },
   {
-   "id": "802703b981fc",
-   "source": "Al Jazeera",
-   "title": "Suspected arson attacks gut two mosques in Texas",
-   "description": "An official from one of the mosques estimated more than $1m in damage had been done.",
-   "url": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-   "date": "2026-12-02T20:25:21+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "192ae0ffc929",
-   "source": "Al Jazeera",
-   "title": "Trump administration clears Syria to receive military assistance",
-   "description": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
-   "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
-   "date": "2026-12-02T20:22:40+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "5ff084fe95df",
-   "source": "Al Jazeera",
-   "title": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
-   "description": "Kyiv Mayor Vitali Klitschko says Russia is trying to destroy Ukraine from within.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
-   "date": "2026-12-02T20:21:50+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "48a7d76c57ac",
    "source": "Estudios Públicos (CEP)",
    "title": "In Memoriam – Carla Cordua Sommer (1925-2026)",
@@ -732,16 +942,6 @@
    "type": "Prensa"
   },
   {
-   "id": "4e512468a336",
-   "source": "Al Jazeera",
-   "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
-   "description": "Nvidia's general counsel is being interviewed by US House committees overseeing foreign affairs and US-China issues.",
-   "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
-   "date": "2026-12-02T20:15:09+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "0a98f5f009ec",
    "source": "Deutsche Welle",
    "title": "Esta es la lección que nos brinda el pintor Claude Monet, a un siglo de su muerte",
@@ -749,16 +949,6 @@
    "url": "https://www.dw.com/es/esta-es-la-lección-que-nos-brinda-el-pintor-claude-monet-a-un-siglo-de-su-muerte/a-80123733?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-02T20:05:00+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "9b0f9bacfc10",
-   "source": "Al Jazeera",
-   "title": "The coffee culture bringing people together in eastern Sudan",
-   "description": "In eastern Sudan, ‘jabana’ coffee is a tradition that brings people together, including those displaced by war.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/the-coffee-culture-bringing-people-together-in-eastern-sudan?traffic_source=rss",
-   "date": "2026-12-02T20:01:47+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -782,23 +972,13 @@
    "type": "Prensa"
   },
   {
-   "id": "d2f6cad4f371",
-   "source": "Al Jazeera",
-   "title": "UNESCO recognises Jerusalem bread as Palestinian cultural heritage",
-   "description": "UNESCO has recognised Jerusalem's traditional sesame bread as part of Palestinian intangible cultural heritage",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/unesco-recognises-jerusalem-bread-as-palestinian-cultural-heritage?traffic_source=rss",
-   "date": "2026-12-02T19:35:59+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "789df12e4c08",
-   "source": "Al Jazeera",
-   "title": "Deadly unrest sweeps Indonesia’s Papua around independence day",
-   "description": "At least 17 killed in Indonesia’s Papua region amid tensions over independence anniversary.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226?traffic_source=rss",
-   "date": "2026-12-02T19:28:33+00:00",
-   "category": "Oriente Medio",
+   "id": "ae5bfd8fea50",
+   "source": "France 24",
+   "title": "Ex primera dama de Paraguay es imputada y queda en arresto domiciliario por el caso del banco Ueno",
+   "description": "Un juez especializado en crimen organizado dictó este miércoles 2 de diciembre el arresto domiciliario, con uso de tobillera electrónica, para la ex primera dama de Paraguay Leticia Ocampos, en medio de una causa relacionada con la construcción de una lujosa vivienda de verano qu",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-ex-primera-dama-de-paraguay-es-imputada-y-queda-en-arresto-domiciliario-por-el-caso-del-banco-ueno",
+   "date": "2026-12-02T19:19:27+00:00",
+   "category": "Sociedad",
    "type": "Prensa"
   },
   {
@@ -812,16 +992,6 @@
    "type": "Prensa"
   },
   {
-   "id": "d1d622e0df44",
-   "source": "The Guardian",
-   "title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
-   "description": "Matthieu Blazy’s playful tribute to Roman culture features farfalle -shaped tweed and cherubic putti frolicking on Italian silks To a soundtrack of high heels click-clacking across a cobbled piazza, Chanel’s show in Rome opened with a voluptuous model in 1950s flicked eyeliner sa",
-   "url": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
-   "date": "2026-12-02T19:10:08+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "2da18880107e",
    "source": "Deutsche Welle",
    "title": "Johan Wadephul tras ataque frente a la Embajada de Alemania en Kiev: \"No nos dejaremos intimidar\"",
@@ -829,16 +999,6 @@
    "url": "https://www.dw.com/es/johan-wadephul-tras-ataque-frente-a-la-embajada-de-alemania-en-kiev-no-nos-dejaremos-intimidar/a-80123750?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-02T19:06:00+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "0591871f326e",
-   "source": "The Guardian",
-   "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
-   "description": "Nonprofit buys Wooleen Station after biggest sum of money given by UK philanthropy for Australian conservation An area of Australian outback larger than Rome is to become a sanctuary for endangered wildlife after a multimillion dollar donation by a UK-based family. Wooleen Statio",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
-   "date": "2026-12-02T19:00:28+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -922,22 +1082,12 @@
    "type": "Prensa"
   },
   {
-   "id": "3e1d5cb92a6d",
+   "id": "fa8bec11871b",
    "source": "Radio Cooperativa",
-   "title": "San Marcos de Arica enfrenta a Antofagasta en la semifinal de la Liguilla del Ascenso",
+   "title": "Los resultados de la ida de semifinales de la Liguilla del Ascenso",
    "description": "La lucha por el segundo cupo a Primera División continúa con las semifinales de la Liguilla de Ascenso , instancia en la que Deportes Recoleta, San Luis de Quillota, San Marcos de Arica y Deportes Antofagasta animarán las llaves de ida. Sigue los partidos en Cooperativa.cl: Semif",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liguilla-de-promocion/san-marcos-de-arica-enfrenta-a-antofagasta-en-la-semifinal-de-la/2026-12-02/151630.html",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liguilla-de-promocion/los-resultados-de-la-ida-de-semifinales-de-la-liguilla-del-ascenso/2026-12-02/151630.html",
    "date": "2026-12-02T18:16:30+00:00",
-   "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "9add9c7eed54",
-   "source": "Radio Cooperativa",
-   "title": "Los resultados de la ida de semifinales de la Copa Chile",
-   "description": "Las semifinales de la Copa Chile entran en tierra derecha con la ronda de los cuatro mejores, donde Colo Colo, O'Higgins, Universidad de Chile y Coquimbo Unido disputan llaves de ida y vuelta en busca del paso a la gran final. Sigue los partidos en Cooperativa.cl: Semifinales - I",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/copa-chile/los-resultados-de-la-ida-de-semifinales-de-la-copa-chile/2026-12-02/151310.html",
-   "date": "2026-12-02T18:13:10+00:00",
    "category": "Partidos políticos",
    "type": "Prensa"
   },
@@ -972,16 +1122,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c3e47e68f42a",
-   "source": "France 24",
-   "title": "20 años de France 24: cubrir Israel y los territorios palestinos con Janira Gómez Muñoz",
-   "description": "El 7 de octubre de 2023, el ataque de Hamás en Israel dejó cientos de víctimas y desencadenó una guerra devastadora en la Franja de Gaza. Para los medios internacionales, cubrir este conflicto representa un desafío sin precedentes, con un acceso muy restringido al territorio. Con",
-   "url": "https://www.france24.com/es/video/20261202-20-a%C3%B1os-de-france-24-cubrir-la-guerra-en-gaza-con-janira-g%C3%B3mez-mu%C3%B1oz",
-   "date": "2026-12-02T18:04:31+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "809093fbe341",
    "source": "Deutsche Welle",
    "title": "Israel desmantela seis puestos avanzados de colonos tras ataques contra iglesias en Cisjordania",
@@ -989,66 +1129,6 @@
    "url": "https://www.dw.com/es/israel-desmantela-seis-puestos-avanzados-de-colonos-tras-ataques-contra-iglesias-en-cisjordania/a-80122793?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-02T17:48:00+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "1dc45251d49a",
-   "source": "France 24",
-   "title": "¿Qué implica para la gobernabilidad de Eisenkot en Israel su coalición con Bennett y Lapid?",
-   "description": "El líder opositor israelí Gadi Eisenkot está a las puertas de formar gobierno en Israel luego de que alcanzara un acuerdo con el partido de los exprimeros ministros Naftali Bennett y Yair Lapid, que se suma a otros pactos con fuerzas de derecha e izquierda. No obstante, aún le fa",
-   "url": "https://www.france24.com/es/video/20261202-qu%C3%A9-implica-para-la-gobernabilidad-de-eisenkot-en-israel-su-coalici%C3%B3n-con-bennett-y-lapid",
-   "date": "2026-12-02T17:42:29+00:00",
-   "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "613b3b6adbef",
-   "source": "France 24",
-   "title": "Gobierno de Líbano endurece su postura frente a Hezbolá pese a las protestas",
-   "description": "El Gobierno libanés remitió a una instancia judicial extraordinaria un caso por la incautación de explosivos de Hezbolá. El grupo, respaldado por Irán, condenó una \"decisión de discordia\" y sus simpatizantes bloquearon calles de Beirut. Un soldado murió atropellado durante los di",
-   "url": "https://www.france24.com/es/video/20261202-gobierno-de-l%C3%ADbano-endurece-su-postura-frente-a-hezbol%C3%A1-pese-a-las-protestas",
-   "date": "2026-12-02T17:40:37+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "9a42c30de83d",
-   "source": "France 24",
-   "title": "Directo Latam y la crisis económica en Chile y la desaprobación a Kast",
-   "description": "El Banco Central de Chile aseguró que la economía se contrajo en octubre de 2026 con un retroceso de 1,7%, lo que hace que sean cuatro meses con tendencia a la baja. La reducción de la actividad minera, la producción manufacturera y el comercio han agudizado la crisis. Por su par",
-   "url": "https://www.france24.com/es/video/20261202-directo-latam-y-la-crisis-econ%C3%B3mica-en-chile-y-la-desaprobaci%C3%B3n-a-kast",
-   "date": "2026-12-02T17:39:41+00:00",
-   "category": "Política monetaria",
-   "type": "Prensa"
-  },
-  {
-   "id": "ab0b06dc4f4d",
-   "source": "France 24",
-   "title": "Muere el magnate Warren Buffett, uno de los hombres más ricos del mundo, a los 96 años",
-   "description": "El inversionista Warren Buffett falleció el 1 de diciembre, a los 96 años. Construyó una de las mayores fortunas del planeta con una fórmula sencilla que compartía con cualquiera que se la pidiera: adquirir compañías sólidas a un precio razonable y conservarlas. Siguió viviendo e",
-   "url": "https://www.france24.com/es/video/20261202-muere-el-magnate-warren-buffett-uno-de-los-hombres-m%C3%A1s-ricos-del-mundo-a-los-96-a%C3%B1os",
-   "date": "2026-12-02T17:39:11+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "e0fb5bc61288",
-   "source": "Ex-Ante",
-   "title": "Corte Suprema abre nueva pugna con Rabat por negarse a zanjar rebaja de penas a narco y autor de robo",
-   "description": "En dos fallos sucesivos, la segunda sala de la Corte Suprema ordenó al Ministerio de Justicia resolver “a la brevedad” si reducirá las penas de…",
-   "url": "https://www.ex-ante.cl/nacional/suprema-abre-nueva-pugna-con-rabat/",
-   "date": "2026-12-02T17:36:54+00:00",
-   "category": "Jurisprudencia",
-   "type": "Prensa"
-  },
-  {
-   "id": "8bb0a3ed28b1",
-   "source": "The Guardian",
-   "title": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
-   "description": "Exclusive: Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on ‘special’, expert says Get our breaking news email , free app or daily news podcast Coles and Woolworths regularly offer thousands of “multi-bu",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off",
-   "date": "2026-12-02T17:24:44+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -1062,42 +1142,12 @@
    "type": "Prensa"
   },
   {
-   "id": "b46666fee565",
-   "source": "Ex-Ante",
-   "title": "Caso Firmas: Castro apunta contra Paulina Vodanovic en declaración ante Fiscalía",
-   "description": "Pese al acuerdo del PS para distanciar a la senadora Vodanovic del caso Firmas, Juan Luis Castro habría declarado ante la Fiscalía que fue la…",
-   "url": "https://www.ex-ante.cl/politica/firmas-castro-vodanovic-declaracion/",
-   "date": "2026-12-02T17:19:22+00:00",
-   "category": "Congreso Nacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "75fc464e6674",
-   "source": "Ex-Ante",
-   "title": "Panel Ciudadano UDD: Parisi, Kaiser, Matthei, Boric y Bachelet lideran carrera presidencial",
-   "description": "La encuesta Panel Ciudadano UDD muestra que, en una lista cerrada de candidatos, Parisi encabeza las preferencias con un 16%, seguido por Kaiser (15%), Matthei…",
-   "url": "https://www.ex-ante.cl/politica/parisi-kaiser-matthei-boric-bachelet/",
-   "date": "2026-12-02T17:06:13+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
    "id": "cf5c6a47a678",
    "source": "The Guardian",
    "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
    "description": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The ",
    "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
    "date": "2026-12-02T16:56:00+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "30323223903e",
-   "source": "Ex-Ante",
-   "title": "El trasfondo de las conversaciones (y afinidades) que sellaron la dupla Walker-Donoso para liderar la CPC",
-   "description": "El titular de la Sociedad Nacional de Agricultura (SNA), Antonio Walker, encabeza la candidatura de consenso junto al extimonel de la Cámara Chilena de la…",
-   "url": "https://www.ex-ante.cl/negocios/claves-dupla-walker-para-liderar-cpc/",
-   "date": "2026-12-02T16:53:23+00:00",
    "category": "Elecciones",
    "type": "Prensa"
   },
@@ -1242,16 +1292,6 @@
    "type": "Prensa"
   },
   {
-   "id": "cefe634f5af7",
-   "source": "The Guardian",
-   "title": "Olivia was raped by fellow soldiers. A new inquiry will examine why military sexual violence is ‘systemic’",
-   "description": "Use of technology to perpetrate violence in the defence force will feature in inquiry led by former senator Natasha Stott Despoja Get our breaking news email , free app or daily news podcast Olivia was at a work function at an army base on the night two fellow soldiers raped her ",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/olivia-was-raped-by-fellow-soldiers-a-new-inquiry-will-examine-why-military-sexual-violence-is-systemic-ntwnfb",
-   "date": "2026-12-02T14:00:34+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "46880896c988",
    "source": "The Guardian",
    "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
@@ -1259,16 +1299,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
    "date": "2026-12-02T12:30:34+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "8dd98a7fd3c1",
-   "source": "Deutsche Welle",
-   "title": "Feijóo visitará Ucrania en 2027, invitado por Zelenski",
-   "description": "\"He trasmitido al presidente Zelenski que creo en la causa ucraniana\", dijo el ganador de las elecciones en España, el conservador Alberto Núñez Feijóo, al confirmar que atenderá la invitación a visitar Ucrania.",
-   "url": "https://www.dw.com/es/feijóo-visitará-ucrania-en-2027-invitado-por-zelenski/a-80114994?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T12:11:00+00:00",
-   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -1289,16 +1319,6 @@
    "url": "https://www.bbc.com/mundo/articles/c6wy4p8v34ygo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-02T12:01:44+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "74aaae97a90e",
-   "source": "Deutsche Welle",
-   "title": "Pentágono afirma que China probó un arma espacial",
-   "description": "China probó recientemente una nueva arma en el espacio, un avance que podría amenazar la \"seguridad nacional de Estados Unidos\", según un responsable del Pentágono, sin dar más detalles. China no confirma ni desmiente.",
-   "url": "https://www.dw.com/es/pentágono-afirma-que-china-probó-un-arma-espacial/a-80115139?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T11:29:00+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -1389,6 +1409,16 @@
    "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
    "date": "2026-12-02T04:11:43+00:00",
    "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "fb79441a3c23",
+   "source": "Radio Cooperativa",
+   "title": "La oncena de la U para enfrentar a Coquimbo Unido en la ida de semis en la Copa Chile",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-oncena-de-la-u-para-enfrentar-a-coquimbo-unido-en-la-ida-de-semis-en/2026-12-01/215839.html",
+   "date": "2026-12-02T00:58:39+00:00",
+   "category": "",
    "type": "Prensa"
   },
   {
@@ -1509,16 +1539,6 @@
    "url": "https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-01T15:52:00+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "0c5eb6d90bc0",
-   "source": "The Guardian",
-   "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-   "description": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’ Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his ",
-   "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-   "date": "2026-12-01T14:50:35+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -1682,16 +1702,6 @@
    "type": "Prensa"
   },
   {
-   "id": "0c97631fe52a",
-   "source": "The Guardian",
-   "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
-   "description": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business envir",
-   "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
-   "date": "2026-11-30T21:23:57+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "7b1ebc1a64ab",
    "source": "The Guardian",
    "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
@@ -1739,16 +1749,6 @@
    "url": "https://www.ciperchile.cl/2026/11/30/espana-el-triunfo-de-las-derechas-y-la-clausura-del-futuro/?utm_source=rss&utm_medium=rss&utm_campaign=espana-el-triunfo-de-las-derechas-y-la-clausura-del-futuro",
    "date": "2026-11-30T17:22:13+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "02166fbf450c",
-   "source": "The Guardian",
-   "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-   "description": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed specu",
-   "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-   "date": "2026-11-30T15:10:33+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
