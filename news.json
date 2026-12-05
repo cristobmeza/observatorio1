@@ -1,13 +1,553 @@
 {
- "updated": "2026-12-04T22:22:58.000620+00:00",
+ "updated": "2026-12-05T04:08:26.519614+00:00",
  "items": [
   {
-   "id": "1d0bdae6a8c1",
+   "id": "936b31d3f403",
+   "source": "Deutsche Welle",
+   "title": "Incendio en un túnel vial causa 26 muertos en el este de China",
+   "description": "El incendio de un camión pesado, en el interior de un túnel de autopista, dejó atrapados a los vehículos y a las personas que circulaban por él.",
+   "url": "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-05T03:59:00+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "8262a3275330",
+   "source": "Al Jazeera",
+   "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+   "description": "Transcript shows Jensen Huang said 'I don't recall' and 'I don’t know' at least 200 times during closed-door testimony.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+   "date": "2026-12-05T03:48:59+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "c121ef9f0abf",
+   "source": "France 24",
+   "title": "\"Derroté a la extrema derecha\": Lula encara a Milei y advierte de la \"línea roja” que amenaza el Mercosur",
+   "description": "Lula advirtió este viernes 4 de diciembre que se está “cruzando una línea roja”, en una apasionada intervención en la cita del Mercosur, en la que el principal blanco fue Javier Milei. Tras denunciar que los recientes acuerdos económicos de Argentina \"violan el espíritu” del bloq",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-derrot%C3%A9-a-la-extrema-derecha-lula-encara-a-milei-y-advierte-de-la-l%C3%ADnea-roja-que-amenaza-el-mercosur",
+   "date": "2026-12-05T03:26:52+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "4413811c45bb",
    "source": "Radio Cooperativa",
-   "title": "Finlandia: Chile es importante para la IA no solo por sus minerales, sino también por su capital humano",
+   "title": "Descarados turistas franceses fueron sorprendidos fumando en Torres del Paine y rechazan pagar multa",
+   "description": "Dos ciudadanos franceses comparecieron este viernes ante la Justicia chilena tras ser sorprendidos fumando al interior de Parque Nacional Torres del Paine , en el sur del país, y se negaron a pagar la multa estipulada para salir en libertad. Los jóvenes fueron detenidos durante l",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/descarados-turistas-franceses-fueron-sorprendidos-fumando-en-torres-del/2026-12-05/001808.html",
+   "date": "2026-12-05T03:18:08+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "f6756993d325",
+   "source": "Al Jazeera",
+   "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+   "description": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+   "date": "2026-12-05T03:10:28+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "f5f420f97708",
+   "source": "Al Jazeera",
+   "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+   "description": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+   "date": "2026-12-05T03:04:37+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "b7f9da465651",
+   "source": "CIPER Chile",
+   "title": "Rabat se queda y Poduje se va",
+   "description": "La entrada Rabat se queda y Poduje se va se publicó primero en CIPER Chile .",
+   "url": "https://www.ciperchile.cl/2026/12/04/rabat-se-queda-y-poduje-se-va/?utm_source=rss&utm_medium=rss&utm_campaign=rabat-se-queda-y-poduje-se-va",
+   "date": "2026-12-05T02:49:47+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "283c149e109a",
+   "source": "France 24",
+   "title": "Sergio Ángel: 'Incursión aérea en Cuba podría presionar un cambio frente a lo que viven los cubanos'",
+   "description": "El Gobierno cubano denunció una incursión aérea sobre zonas urbanas de La Habana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavillas con mensajes a favor de las \"libertades civiles\" y de \"elecciones libres\". El presidente Miguel Díaz-Canel ",
+   "url": "https://www.france24.com/es/video/20261205-sergio-%C3%A1ngel-incursi%C3%B3n-a%C3%A9rea-en-cuba-podr%C3%ADa-presionar-un-cambio-frente-a-lo-que-viven-los-cubanos",
+   "date": "2026-12-05T02:48:22+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "afee0e10a655",
+   "source": "France 24",
+   "title": "Lula defiende la política comercial común y Milei desafía las reglas del Mercosur en tensa cumbre",
+   "description": "Al recibir de Uruguay la presidencia pro tempore del Mercosur, el presidente argentino, Javier Milei, criticó el funcionamiento del bloque y aseguró que trabajará para que sus miembros puedan cerrar acuerdos comerciales por su cuenta con terceros países. Por su parte, el presiden",
+   "url": "https://www.france24.com/es/video/20261205-lula-defiende-la-pol%C3%ADtica-comercial-com%C3%BAn-y-milei-desaf%C3%ADa-las-reglas-del-mercosur-en-tensa-cumbre",
+   "date": "2026-12-05T02:47:28+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "4e3e9823429f",
+   "source": "France 24",
+   "title": "Unesco incluye al zellige, un mosaico cerámico de Argelia, en su lista de patrimonio inmaterial",
+   "description": "El zellige, azulejo de cerámica esmaltada distintivo de cualquier ciudad en Argelia, fue inscrito en la Lista del Patrimonio Cultural Inmaterial de la Humanidad de la Unesco. El Gobierno argelino celebró la decisión, mientras que Marruecos, que se había opuesto a la candidatura, ",
+   "url": "https://www.france24.com/es/video/20261205-unesco-incluye-al-zellige-un-mosaico-cer%C3%A1mico-de-argelia-en-su-lista-de-patrimonio-inmaterial",
+   "date": "2026-12-05T02:44:56+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "2bbb1164f887",
+   "source": "France 24",
+   "title": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
+   "description": "Este 24 de diciembre se llevó a cabo un homenaje en la plaza de Los Inválidos en París a las víctimas del atentado racista ocurrido en Trappes y La Verrière, el pasado 23 de octubre, en el que Pengo Bossio Wangi, un joven de 26 años, perdió la vida. Su madre, Valérie Brouziza pro",
+   "url": "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
+   "date": "2026-12-05T02:44:04+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "163e4687a24a",
+   "source": "Radio Cooperativa",
+   "title": "Caso Estudiantes UC: PDI perita auto abandonado en Puente Alto para determinar posible vínculo",
+   "description": "La Policía de Investigaciones (PDI) inició los peritajes a un automóvil hallado abandonado en Puente Alto , con el objetivo de esclarecer si el vehículo está vinculado al presunto secuestro de los tres estudiantes de Derecho de la Universidad Católica . Las diligencias son realiz",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/casos-emblematicos/caso-estudiantes-uc-pdi-perita-auto-abandonado-en-puente-alto-para/2026-12-04/234012.html",
+   "date": "2026-12-05T02:40:12+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "5edee55e53bf",
+   "source": "Deutsche Welle",
+   "title": "Reino Unido, OTAN y UE urgen a Rusia negociaciones de paz con Ucrania",
+   "description": "\"Instamos a Rusia a acordar una fecha y a participar de forma constructiva en negociaciones sin más demora\", señalaron en un comunicado conjunto.",
+   "url": "https://www.dw.com/es/reino-unido-otan-y-ue-urgen-a-rusia-negociaciones-de-paz-con-ucrania/a-80147257?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-05T02:39:00+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "ce89fb6e26a4",
+   "source": "The Guardian",
+   "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+   "description": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideal",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+   "date": "2026-12-05T02:32:25+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "e40e6400ce57",
+   "source": "Al Jazeera",
+   "title": "ICC hears testimony linking ex-Philippines president to death squads",
+   "description": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+   "date": "2026-12-05T02:27:54+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "e9fb1e908b86",
+   "source": "Al Jazeera",
+   "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+   "description": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+   "date": "2026-12-05T02:14:48+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "3058804e0088",
+   "source": "Ex-Ante",
+   "title": "Trasfondo: Las implicancias de la caída de Poduje y lo que viene",
+   "description": "La decisión del presidente de exigirle la renuncia a Poduje fue recibida con sorpresa. Motivos para removerlo no faltaban, pero antes tampoco y siempre había… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/caida-poduje-vivienda-gobierno/",
+   "date": "2026-12-05T02:06:43+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "472003da7219",
+   "source": "France 24",
+   "title": "España: ¿\"el desconocimiento sobre la dictadura\" tiene algo que ver con el auge del ultraderechismo?",
+   "description": "La derecha conservadora venció en las elecciones legislativas del 29 de noviembre a los socialistas de Pedro Sánchez y se prepara para gobernar con el apoyo de la extrema derecha, algo inédito desde el fin del franquismo hace medio siglo. El partido Vox atrae a una parte cada vez",
+   "url": "https://www.france24.com/es/europa/20261205-espa%C3%B1a-el-desconocimiento-sobre-la-dictadura-tiene-algo-que-ver-con-el-auge-del-ultraderechismo",
+   "date": "2026-12-05T02:06:06+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "624daf961dbe",
+   "source": "Radio Cooperativa",
+   "title": "La solitaria y cabizbaja salida de Iván Poduje de La Moneda",
    "description": "",
-   "url": "https://www.cooperativa.cl/noticias/mundo/europa/finlandia/finlandia-chile-es-importante-para-la-ia-no-solo-por-sus-minerales/2026-12-04/190952.html",
-   "date": "2026-12-04T22:09:52+00:00",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/la-solitaria-y-cabizbaja-salida-de-ivan-poduje-de-la-moneda/2026-12-04/230009.html",
+   "date": "2026-12-05T02:00:09+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "37356e0d7fc8",
+   "source": "Ex-Ante",
+   "title": "Las últimas horas de Poduje en el gabinete y por qué agotó la paciencia de Kast",
+   "description": "No pasaron 24 horas desde que Poduje arremetió con la Dipres hasta que el Presidente Kast -en una reunión de 25 minutos- lo despidiera. Sus… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/poduje-ultimas-horas-gabinete-kast/",
+   "date": "2026-12-05T01:56:50+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "7c770d631d25",
+   "source": "France 24",
+   "title": "Bolton, exasesor de Trump, sentenciado a seis meses de prisión por retener información clasificada",
+   "description": "John Bolton, exasesor de Seguridad Nacional de Donald Trump antes de convertirse en crítico del presidente de EE. UU., fue sentenciado este viernes 4 de diciembre por un tribunal federal a seis meses de prisión tras llegar a un acuerdo con la Fiscalía y declararse culpable de ret",
+   "url": "https://www.france24.com/es/video/20261205-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prisi%C3%B3n-por-retener-informaci%C3%B3n-clasificada",
+   "date": "2026-12-05T01:53:05+00:00",
+   "category": "Jurisprudencia",
+   "type": "Prensa"
+  },
+  {
+   "id": "10dc6dee7fb6",
+   "source": "Deutsche Welle",
+   "title": "Mueren 23 migrantes africanos en naufragio frente a costas de Túnez",
+   "description": "Al menos 14 personas sobrevivieron al hundimiento de la embarcación que zarpó de la costa de Maloulch.",
+   "url": "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-05T01:53:00+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "23510e578aab",
+   "source": "France 24",
+   "title": "Cuba denuncia violación al espacio aéreo tras sobrevuelo de avión pequeño sobre La Habana",
+   "description": "El Gobierno cubano de Miguel Díaz-Canel denunció este 4 de diciembre una incursión aérea sobre zonas urbanas de La Habana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavilla con mensajes a favor de las \"libertades civiles\" y de \"elecciones l",
+   "url": "https://www.france24.com/es/video/20261205-cuba-denuncia-violaci%C3%B3n-al-espacio-a%C3%A9reo-tras-sobrevuelo-de-avi%C3%B3n-peque%C3%B1o-sobre-la-habana",
+   "date": "2026-12-05T01:52:10+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "37cf13cae960",
+   "source": "France 24",
+   "title": "¿Qué acciones han permitido verificar las denuncias de acoso del Gobierno de Colombia a la prensa?",
+   "description": "Un grupo de periodistas en Colombia, directores de medios de comunicación, profesores universitarios, líderes de opinión, escritores y políticos firmaron una carta denunciando una serie de medidas que atentan contra la libertad de prensa. Son en total 482 personajes que rechazan ",
+   "url": "https://www.france24.com/es/video/20261205-qu%C3%A9-acciones-han-permitido-verificar-las-denuncias-de-acoso-del-gobierno-de-colombia-a-la-prensa",
+   "date": "2026-12-05T01:52:05+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "e8930229f11f",
+   "source": "France 24",
+   "title": "Cuarto día de protestas en Líbano: partidarios de Hezbolá rechazan decomiso de explosivos",
+   "description": "En el cuarto día consecutivo de manifestaciones en Líbano, se registraron choques entre simpatizantes de Hezbolá y la Policía en Beirut. Los partidarios protestaron contra la decisión del Gobierno de remitir ante la Justicia un caso relacionado con explosivos pertenecientes al pa",
+   "url": "https://www.france24.com/es/video/20261205-cuarto-d%C3%ADa-de-protestas-en-l%C3%ADbano-partidarios-de-hezbol%C3%A1-rechazan-decomiso-de-explosivos",
+   "date": "2026-12-05T01:51:46+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "91d8e0a14a4d",
+   "source": "France 24",
+   "title": "20 años de France 24: Adrià Rocha y los hechos que han marcado la cobertura desde Turquía",
+   "description": "A lo largo de estos 20 años, los corresponsales de France 24 han cubierto desde episodios trágicos hasta momentos de celebración, todos de gran relevancia internacional y con un enfoque humano. Adrià Rocha, corresponsal en Turquía, nos cuenta cuáles han sido los acontecimientos q",
+   "url": "https://www.france24.com/es/video/20261205-20-a%C3%B1os-de-france-24-adri%C3%A0-rocha-y-los-hechos-que-han-marcado-la-cobertura-desde-turqu%C3%ADa",
+   "date": "2026-12-05T01:50:56+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "63eedc08b4f0",
+   "source": "Ex-Ante",
+   "title": "Certificado de defunción de estudiante de la UC refuerza hipótesis de que habría sido drogado",
+   "description": "“Edema pulmonar en estudio” es la causa de muerte consignada en el certificado de defunción emitido por el Registro Civil —en base a información del… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/nacional/causa-de-muerte-estudiante-de-derecho-uc/",
+   "date": "2026-12-05T01:50:21+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "d6d1db0b1ad0",
+   "source": "Ex-Ante",
+   "title": "Caso estudiantes UC: Las siete incógnitas que la investigación aún no despeja",
+   "description": "La Fiscalía Supraterritorial tiene por ahora el certificado de defunción de Maximiliano Rosas, un auto abandonado y el relato fragmentario de los dos estudiantes que… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/nacional/caso-estudiantes-uc-siete-incognitas/",
+   "date": "2026-12-05T01:49:04+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "0e6355601edc",
+   "source": "Ex-Ante",
+   "title": "De O’Higgins a Toronto: Cómo Agrosuper quintuplicó sus exportaciones de pollo a Canadá tras entrada en vigor del TPP11",
+   "description": "Agrosuper pasó de enviar 730 toneladas en 2023 a más de 4.900 en 2025, alcanzando ventas por US$21,9 millones. La entrada en vigencia del acuerdo… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/agrosuper-envios-canada-crecen-500-tpp11/",
+   "date": "2026-12-05T01:44:45+00:00",
+   "category": "Comercio internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "0842ea5a1835",
+   "source": "Deutsche Welle",
+   "title": "Supremo de EE.UU. autoriza fusilamiento de autor de masacre en 2009",
+   "description": "La ejecución está programada para este sábado en la misma base donde Nidal Hasan mató a 13 personas e hirió a más de 30.",
+   "url": "https://www.dw.com/es/supremo-de-ee-uu-autoriza-fusilamiento-de-autor-de-masacre-en-2009/a-80147233?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-05T01:24:00+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "533328225816",
+   "source": "Al Jazeera",
+   "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+   "description": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+   "date": "2026-12-05T01:21:19+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "b9341930a97f",
+   "source": "Ex-Ante",
+   "title": "ORGULLO Y PREJUICIO (la serie): grandes protagonistas y el rescate de matices",
+   "description": "La versión se enriquece con personajes que exhiben sus contradicciones y esas agudas reflexiones de la obra de Jane Austen. Ojo con: el estreno en… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/cine-y-series/orgullo-y-prejuicio-la-serie/",
+   "date": "2026-12-05T01:20:49+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "fb1982878fce",
+   "source": "France 24",
+   "title": "Engañados para ir al frente: México investigará señalamientos sobre reclutamiento por parte de Rusia",
+   "description": "La embajada de Ucrania en México felicitó a las autoridades de ese país luego de que la presidenta Claudia Sheinbaum reconociera en su habitual conferencia de prensa matutina la denuncia de que Rusia está captando a jóvenes mexicanos bajo engaño para llevarlos a combatir en sus f",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261205-enga%C3%B1ados-para-ir-al-frente-m%C3%A9xico-investigar%C3%A1-se%C3%B1alamientos-sobre-reclutamiento-por-parte-de-rusia",
+   "date": "2026-12-05T01:19:17+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "ef2a6c2966a6",
+   "source": "Radio Cooperativa",
+   "title": "\"Un tremendo error\": Chile Vamos y PDG cargan contra La Moneda por salida de Poduje",
+   "description": "El Gobierno concretó este viernes la salida de Iván Poduje como ministro de Vivienda y Urbanismo , medida que desató una ola de cuestionamientos y divisiones en el arco político, particularmente en las filas del oficialismo , en el que se acusa una falta de conducción gubernament",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/un-tremendo-error-chile-vamos-y-pdg-cargan-contra-la-moneda-por/2026-12-04/214425.html",
+   "date": "2026-12-05T00:44:25+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "c6c48a9f8494",
+   "source": "France 24",
+   "title": "Lula se enzarza con Milei en la cumbre del Mercosur y crece la tensión en el bloque",
+   "description": "🇦🇷🇧🇷 En la 69ª edición de la Cumbre de Jefes de Estado del Mercosur y Estados Asociados, Argentina y Brasil escenificaron su ruptura, con visiones encontradas de sus líderes sobre el destino del bloque.",
+   "url": "https://www.france24.com/es/video/20261205-lula-se-enzarza-con-milei-en-la-cumbre-del-mercosur-y-crece-la-tensi%C3%B3n-en-el-bloque",
+   "date": "2026-12-05T00:38:53+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "a8daffbd1ec2",
+   "source": "Radio Cooperativa",
+   "title": "¿Cuándo y dónde ver la visita del Betis de Pellegrini a Atlético de Madrid?",
+   "description": "Real Betis del técnico chileno Manuel Pellegrini afronta un duro desafío por la fecha 15 en la Liga de España, jornada en la que le tocará visitar a Atlético de Madrid este domingo 6 de diciembre con el objetivo de afirmarse en la zona de clasificación a la Champions League. El p",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-espanola/cuando-y-donde-ver-la-visita-del-betis-de-pellegrini-a-atletico-de/2026-12-04/212756.html",
+   "date": "2026-12-05T00:27:56+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "33790c95928a",
+   "source": "BBC Mundo",
+   "title": "Abby Choi, la joven millonaria asesinada por la familia de su exmarido en un caso que conmociona a Hong Kong",
+   "description": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
+   "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T00:17:02+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "632fad61ef38",
+   "source": "Deutsche Welle",
+   "title": "Putin no asistirá a la cumbre del G20 organizada por Trump en Florida",
+   "description": "La delegación rusa en la reunión de líderes de las 20 principales economías estará encabezada por el canciller Serguéi Lavrov.",
+   "url": "https://www.dw.com/es/putin-no-asistirá-a-la-cumbre-del-g20-organizada-por-trump-en-florida/a-80147207?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-05T00:12:00+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "a3f3412d9aa6",
+   "source": "The Guardian",
+   "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+   "description": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party The mayor of Hull and East Yorkshire, Luke Campbell, has quit Reform UK due to “relentless press intrusion” and “constant attacks” aimed at “undermi",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+   "date": "2026-12-05T00:11:21+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "b6b30f1483e5",
+   "source": "Radio Cooperativa",
+   "title": "Cuatro futbolistas peruanos fallecieron tras desbarrancarse una camioneta en Arequipa",
+   "description": "Cuatro futbolistas peruanos fallecieron y un quinto ocupante resultó herido luego de que la camioneta en la que se trasladaban cayera por un barranco de 600 metros en la región de Arequipa. El hecho ocurrió durante la noche de este jueves mientras los deportistas retornaban de pa",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/internacional/cuatro-futbolistas-peruanos-fallecieron-tras-desbarrancarse-una/2026-12-04/210100.html",
+   "date": "2026-12-05T00:01:00+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "edca18d78abf",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+   "description": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+   "date": "2026-12-05T00:00:00+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "dec0eaf761a5",
+   "source": "Al Jazeera",
+   "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+   "description": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+   "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+   "date": "2026-12-04T23:47:16+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "337579eabb7e",
+   "source": "Al Jazeera",
+   "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+   "description": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+   "date": "2026-12-04T23:45:38+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "82bf816df53f",
+   "source": "The Guardian",
+   "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+   "description": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’ Thousands of former miners will receive higher pensions after the government agreed to release £1.2bn to their scheme, marking the end of a “historic injustice” after decades of ",
+   "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+   "date": "2026-12-04T23:38:44+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "928321b8261b",
+   "source": "Radio Cooperativa",
+   "title": "Las claves para ver a Universidad de Chile vs. Unión La Calera por HBO Max",
+   "description": "Este domingo 6 de diciembre Universidad de Chile recibirá a Unión La Calera en Talca por la última de la Liga de Primera , jornada en la que el cuadro \"cementero\" se jugará la permanencia en la división de honor. Debido a la transmisión en simultáneo de los encuentros que definen",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/las-claves-para-ver-a-universidad-de-chile-vs-union-la-calera-por-hbo-max/2026-12-04/203639.html",
+   "date": "2026-12-04T23:36:39+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "0f02f1dfb5b1",
+   "source": "France 24",
+   "title": "Claves del caso de Nidal Hasan, el exmilitar de EE. UU. que será fusilado este 5 de diciembre",
+   "description": "El Ejército estadounidense prepara su primera ejecución por fusilamiento desde 1945: la de Nidal Hasan, el exmayor del Ejército que protagonizó un tiroteo en la base militar Fort Hood de Texas en 2009, en el que murieron 13 personas y 30 resultaron heridas. La condena fue ratific",
+   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261204-claves-del-caso-de-nidal-hasan-el-exmilitar-de-ee-uu-que-ser%C3%A1-fusilado-este-5-de-diciembre",
+   "date": "2026-12-04T23:31:23+00:00",
+   "category": "Conflictos armados y seguridad internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "6cd758ef3020",
+   "source": "Ex-Ante",
+   "title": "Kast pierde la paciencia con Poduje y le exige la renuncia",
+   "description": "El Presidente Kast removió al ministro Iván Poduje, el mejor evaluado del gabinete, tras destapar públicamente sus discrepancias con la gestión del director de la… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/kast-pierde-paciencia-poduje-renuncia/",
+   "date": "2026-12-04T23:25:56+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "9fece30e0f0c",
+   "source": "Radio Cooperativa",
+   "title": "\"Operación Alcatraz\": Cayó el último gendarme prófugo por red de corrupción",
+   "description": "Un total de 50 personas permanecen privadas de libertad -entre ellas 33 funcionarios de Gendarmería- luego de concretarse este viernes el arresto del último gendarme que se mantenía prófugo en el marco de la denominada \"Operación Alcatraz\" , indagatoria que desarticuló una presun",
+   "url": "https://www.cooperativa.cl/noticias/pais/judicial/gendarmeria/operacion-alcatraz-cayo-el-ultimo-gendarme-profugo-por-red-de/2026-12-04/201549.html",
+   "date": "2026-12-04T23:15:49+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "a25fad90c252",
+   "source": "Radio Cooperativa",
+   "title": "Matías Soto fue eliminado en cuartos de final del Challenger de Temuco",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El tenista chileno Matías Soto (259° del ranking ATP) quedó eliminado este viernes en los cuartos de final del Challenger 75 de Temuco, tras caer por parciales de 6-2, 3-6 y 6-7(3) frente al argentino Nicolás Kicker (364°).",
+   "url": "https://www.cooperativa.cl/noticias/deportes/tenis/challengers/matias-soto-fue-eliminado-en-cuartos-de-final-del-challenger-de-temuco/2026-12-04/201030.html",
+   "date": "2026-12-04T23:10:30+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "00deb8e97731",
+   "source": "Al Jazeera",
+   "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+   "description": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+   "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+   "date": "2026-12-04T23:02:12+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "a11ae024c5a9",
+   "source": "Radio Cooperativa",
+   "title": "Rector Duoc UC: Dolorosamente, tenemos que reducir el presupuesto en 8% el próximo año",
+   "description": "El rector de Duoc UC, Juan José Ugarte, señaló que la institución \"dolorosamente\" tendrá que reducir su presupuesto en 8% para el próximo año, producto de una merma en los aranceles de la gratuidad y su reajuste de acuerdo con el IPC. En conversación con Lo que Queda del Día, la ",
+   "url": "https://www.cooperativa.cl/noticias/pais/educacion/rector-duoc-uc-dolorosamente-tenemos-que-reducir-el-presupuesto-en-8/2026-12-04/195502.html",
+   "date": "2026-12-04T22:55:02+00:00",
+   "category": "Economía nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "4bcd113e8843",
+   "source": "Radio Cooperativa",
+   "title": "No va más: Presidente Kast removió al ministro Iván Poduje",
+   "description": "El Presidente José Antonio Kast resolvió remover de su cargo este viernes al ministro de Vivienda y Urbanismo, Iván Poduje , luego de la controversia que protagonizó con la Dirección de Presupuestos (Dipres) y que abrió un nuevo flanco político para el Gobierno. La decisión se pr",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/no-va-mas-presidente-kast-removio-al-ministro-ivan-poduje/2026-12-04/195427.html",
+   "date": "2026-12-04T22:54:27+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "f986ea4b07ea",
+   "source": "BBC Mundo",
+   "title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
+   "description": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo.",
+   "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T22:40:11+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "824dc91a01cb",
+   "source": "France 24",
+   "title": "Del fútbol a las crisis: el cubrimiento de France 24 en Argentina",
+   "description": "🇦🇷 Con motivo de su 20.º aniversario, France 24 repasa los grandes acontecimientos que han marcado las últimas décadas. Con su red de 200 corresponsales en todo el mundo, el canal ha cubierto la actualidad desde el terreno..📍 Desde Buenos Aires, nuestro corresponsal Natalio Cosoy",
+   "url": "https://www.france24.com/es/video/20261204-del-f%C3%BAtbol-a-las-crisis-el-cubrimiento-de-france-24-en-argentina",
+   "date": "2026-12-04T22:37:39+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "1f9bdbf72ffe",
+   "source": "Radio Cooperativa",
+   "title": "Servicio Médico Legal estableció la causa de muerte de estudiante de la UC",
+   "description": "El Servicio Médico Legal (SML) determinó este viernes que la causa de muerte de Maximiliano Rosas , estudiante de 22 años de Derecho de la Pontificia Universidad Católica , corresponde a un edema pulmonar que permanece bajo estudio toxicológico y pericial. El cuerpo del universit",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/servicio-medico-legal-establecio-la-causa-de-muerte-de-estudiante-de-la/2026-12-04/190913.html",
+   "date": "2026-12-04T22:09:13+00:00",
    "category": "",
    "type": "Prensa"
   },
@@ -22,13 +562,13 @@
    "type": "Prensa"
   },
   {
-   "id": "89b91bb7ebac",
+   "id": "6b285c06f617",
    "source": "Radio Cooperativa",
-   "title": "Babymetal en Chile, enérgico y arrollador encanto",
-   "description": "Este jueves 3 de diciembre fue una noche histórica para los fans chilenos de la música japonesa con tres shows, en simultáneo, de tres grandes bandas niponas y de estilos muy diferentes . El caos armónico de Atarashii Gakko! y el visual kei de Versailles, además de quien nos conv",
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/babymetal-en-chile-energico-y-arrollador-encanto/2026-12-04/190711.html",
-   "date": "2026-12-04T22:07:11+00:00",
-   "category": "",
+   "title": "Kast y Poduje se reunieron en La Moneda tras críticas del ministro a la Dipres",
+   "description": "El Presidente José Antonio Kast concretó este viernes por la tarde la reunión con el ministro de Vivienda y Urbanismo, Iván Poduje , a quien había citado durante la mañana a raíz de la controversia con la Dirección de Presupuestos (Dipres) . Según fuentes de La Moneda, el encuent",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-y-poduje-se-reunieron-en-la-moneda-tras-criticas-del-ministro-a-la/2026-12-04/190602.html",
+   "date": "2026-12-04T22:06:02+00:00",
+   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -39,16 +579,6 @@
    "url": "https://www.ex-ante.cl/internacional/memorias-ex-corresponsal-de-guerra/",
    "date": "2026-12-04T22:05:28+00:00",
    "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "04b3c999aae9",
-   "source": "Radio Cooperativa",
-   "title": "PSG doblegó a Toulouse y llegó a 10 triunfos consecutivos en Ligue 1",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-francesa/psg-doblego-a-toulouse-y-llego-a-10-triunfos-consecutivos-en-ligue-1/2026-12-04/190018.html",
-   "date": "2026-12-04T22:00:18+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -69,16 +599,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
    "date": "2026-12-04T21:50:58+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "79c79460c909",
-   "source": "Radio Cooperativa",
-   "title": "Avioneta voló sobre La Habana, lanzó panfletos y aterrizó de emergencia en Florida",
-   "description": "La avioneta que este viernes sobrevoló La Habana lanzando panfletos a favor de elecciones libres terminó aterrizando de emergencia en el sur del estado de Florida, informó la Oficina del Sheriff del Condado de Monroe, el punto más al sur de EE.UU. continental. Imágenes difundidas",
-   "url": "https://www.cooperativa.cl/noticias/mundo/cuba/avioneta-volo-sobre-la-habana-lanzo-panfletos-y-aterrizo-de-emergencia/2026-12-04/184613.html",
-   "date": "2026-12-04T21:46:13+00:00",
-   "category": "Elecciones",
    "type": "Prensa"
   },
   {
@@ -162,16 +682,6 @@
    "type": "Prensa"
   },
   {
-   "id": "81c61ff18eff",
-   "source": "Radio Cooperativa",
-   "title": "El motivo que provocó el retiro de Nicolás Jarry en el Challenger de Bogotá II",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El tenista nacional Nicolás Jarry (746° ATP) se retiró del Challenger de Bogotá II , debido a un inesperado inconveniente justo antes de los cuartos de final ante el brasileño Felipe Meligeni Alves (235°). Aunque en primera",
-   "url": "https://www.cooperativa.cl/noticias/deportes/tenis/nicolas-jarry/el-motivo-que-provoco-el-retiro-de-nicolas-jarry-en-el-challenger-de/2026-12-04/180950.html",
-   "date": "2026-12-04T21:09:50+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "9b6c1367cda2",
    "source": "Ex-Ante",
    "title": "La profecía autocumplida de Kast: el costo de la arrogancia y la exageración",
@@ -232,13 +742,13 @@
    "type": "Prensa"
   },
   {
-   "id": "0e6355601edc",
-   "source": "Ex-Ante",
-   "title": "De O’Higgins a Toronto: Cómo Agrosuper quintuplicó sus exportaciones de pollo a Canadá tras entrada en vigor del TPP11",
-   "description": "Agrosuper pasó de enviar 730 toneladas en 2023 a más de 4.900 en 2025, alcanzando ventas por US$21,9 millones. La entrada en vigencia del acuerdo… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/negocios/agrosuper-envios-canada-crecen-500-tpp11/",
-   "date": "2026-12-04T20:57:45+00:00",
-   "category": "Comercio internacional",
+   "id": "c6859dc814ef",
+   "source": "Radio Cooperativa",
+   "title": "Los pasajes para Sudamericana se definen a cuatro bandas en la última fecha de la Liga",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Este sábado 5 de diciembre arranca la última fecha de la Liga de Primera 2026 , con cuatro partidos en simultáneo a las 18:00 horas que definirán las clasificaciones a copas internacionales . Sacando a Coquimbo Unido, que t",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/los-pasajes-para-sudamericana-se-definen-a-cuatro-bandas-en-la-ultima/2026-12-04/175457.html",
+   "date": "2026-12-04T20:54:57+00:00",
+   "category": "Partidos políticos",
    "type": "Prensa"
   },
   {
@@ -249,36 +759,6 @@
    "url": "https://www.dw.com/es/platini-reclama-a-la-fifa-más-de-54-millones-de-dólares-por-perjuicios/a-80146976?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-04T20:48:00+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "4ef883271a59",
-   "source": "Radio Cooperativa",
-   "title": "Meteorología prevé lloviznas matinales en la zona central este fin de semana",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/pais/tiempo/meteorologia-preve-lloviznas-matinales-en-la-zona-central-este-fin-de/2026-12-04/174341.html",
-   "date": "2026-12-04T20:43:41+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "1fe02c5a246a",
-   "source": "Radio Cooperativa",
-   "title": "Pedro Pascal hizo saltar a Robert Downey Jr. en plena entrevista",
-   "description": "El chileno Pedro Pascal hizo saltar del sillón a Robert Downey Jr. en plena entrevista sobre la esperada película \" Avengers: Doomsday \" -que se estrena en cines el próximo 17 de noviembre- , donde interpretan a \"Reed Richard\" y \"Doctor Doom\", respectivamente. Durante una conexió",
-   "url": "https://www.cooperativa.cl/noticias/magazine/cine/pedro-pascal-hizo-saltar-a-robert-downey-jr-en-plena-entrevista/2026-12-04/174259.html",
-   "date": "2026-12-04T20:42:59+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "124fde23aa36",
-   "source": "Radio Cooperativa",
-   "title": "París inauguró su tradicional mercado navideño frente al Ayuntamiento",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/mundo/francia/paris-inauguro-su-tradicional-mercado-navideno-frente-al-ayuntamiento/2026-12-04/174229.html",
-   "date": "2026-12-04T20:42:29+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -312,16 +792,6 @@
    "type": "Prensa"
   },
   {
-   "id": "1186d97c201e",
-   "source": "Ex-Ante",
-   "title": "Patricio Rojas: “Juan Andrés Fontaine hace tiempo debió haber llegado a la presidencia del Banco Central”",
-   "description": "El economista Patricio Rojas aborda las cartas para la presidencia del Banco Central, el desempleo que se sitúa en el 10% y cuestiona la lectura… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/entrevista/banco-central-fontaine-presidencia/",
-   "date": "2026-12-04T20:33:11+00:00",
-   "category": "Economía nacional",
-   "type": "Prensa"
-  },
-  {
    "id": "9c5be190f107",
    "source": "Al Jazeera",
    "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
@@ -339,16 +809,6 @@
    "url": "https://www.dw.com/es/¿es-el-gas-lacrimógeno-especialmente-peligroso-para-las-mujeres/a-80146804?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-04T20:29:00+00:00",
    "category": "Sociedad",
-   "type": "Prensa"
-  },
-  {
-   "id": "23a7f50e099e",
-   "source": "Radio Cooperativa",
-   "title": "Nicolás Jarry se retiró del Challenger de Bogotá II antes del duelo de cuartos de final",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Nicolás Jarry (746° ATP) hizo un inesperado abandono del Challenger de Bogotá II en el club Los Lagartos, restándose de los cuartos de final luego de dos sólidos triunfos en las fases previas. El \"Príncipe\" debía disputar e",
-   "url": "https://www.cooperativa.cl/noticias/deportes/tenis/nicolas-jarry/nicolas-jarry-se-retiro-del-challenger-de-bogota-ii-antes-del-duelo-de/2026-12-04/172825.html",
-   "date": "2026-12-04T20:28:25+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -372,42 +832,12 @@
    "type": "Prensa"
   },
   {
-   "id": "f5f777b425cf",
-   "source": "Radio Cooperativa",
-   "title": "John Bolton, exasesor de Trump, irá a la cárcel por almacenar información clasificada",
-   "description": "John Bolton , exasesor de Seguridad Nacional de Donald Trump antes de convertirse en crítico del presidente de EE.UU., fue sentenciado este viernes por un tribunal federal a seis meses de prisión , tras llegar a un acuerdo con la Fiscalía y declararse culpable de retener informac",
-   "url": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/john-bolton-exasesor-de-trump-ira-a-la-carcel-por-almacenar/2026-12-04/172210.html",
-   "date": "2026-12-04T20:22:10+00:00",
-   "category": "Jurisprudencia",
-   "type": "Prensa"
-  },
-  {
    "id": "ccbfc50274b2",
    "source": "Al Jazeera",
    "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
    "description": "Intense negotiations to form a coalition government continue.",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
    "date": "2026-12-04T20:21:51+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "cbd05f1602e9",
-   "source": "Radio Cooperativa",
-   "title": "Francis Durán de Los Bunkers anunció su segundo álbum solista",
-   "description": "En pleno descanso de Los Bunkers para enfocarse en sus proyectos personajes, el músico Francis Durán confirmó su segundo disco solista con el lanzamiento de su primer sencillo, \"Huracán\" . Tras su primer trabajo en solitario con \"Lunar\", de 2022, el compositor e intérprete nacion",
-   "url": "https://www.cooperativa.cl/noticias/magazine/musica/musica-chilena/francis-duran-de-los-bunkers-anuncio-su-segundo-album-solista/2026-12-04/172118.html",
-   "date": "2026-12-04T20:21:18+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "67de67d9d8b8",
-   "source": "Al Jazeera",
-   "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-   "description": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
-   "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
-   "date": "2026-12-04T20:19:52+00:00",
    "category": "Oriente Medio",
    "type": "Prensa"
   },
@@ -432,26 +862,6 @@
    "type": "Prensa"
   },
   {
-   "id": "8ab821327f42",
-   "source": "Radio Cooperativa",
-   "title": "La Casa de Cristal de \"Gran Hermano\" ya tiene fecha: Esto es lo que deben saber",
-   "description": "La tercera temporada de \"Gran Hermano Chile\" está cada vez más cerca por las pantallas de Chilevisión , comenzando todo con una de las grandes novedades del ciclo, la Casa de Cristal , que estará ubicada en Arauco Maipú . Cuatro aspirantes deberán vivir durante una semana en una ",
-   "url": "https://www.cooperativa.cl/noticias/magazine/television/reality-show/la-casa-de-cristal-de-gran-hermano-ya-tiene-fecha-esto-es-lo-que/2026-12-04/171631.html",
-   "date": "2026-12-04T20:16:31+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "9341f9588db4",
-   "source": "Al Jazeera",
-   "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-   "description": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-   "date": "2026-12-04T20:05:19+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "a2a6864ced09",
    "source": "Estudios Públicos (CEP)",
    "title": "Boletín Encuesta CEP N° 97: El fin del optimismo",
@@ -460,16 +870,6 @@
    "date": "2026-12-04T20:01:34+00:00",
    "category": "Políticas públicas",
    "type": "Académica"
-  },
-  {
-   "id": "56792a0bf843",
-   "source": "Radio Cooperativa",
-   "title": "Mercosur: Milei y Lula profundizan su quiebre por negociaciones comerciales bilaterales",
-   "description": "La sexagésima novena Cumbre de Jefes de Estado del Mercosur y Estados Asociados alejó este viernes aún más al presidente de Argentina, Javier Milei , y a su homólogo brasileño, Luis Inácio Lula da Silva . Sus diferencias sobre la forma en que los integrantes del bloque deben nego",
-   "url": "https://www.cooperativa.cl/noticias/mundo/organismos-internacionales/mercosur-milei-y-lula-profundizan-su-quiebre-por-negociaciones/2026-12-04/164437.html",
-   "date": "2026-12-04T19:44:37+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
   },
   {
    "id": "117b7870910c",
@@ -489,26 +889,6 @@
    "url": "https://www.france24.com/es/video/20261204-oim-pide-tomar-medidas-para-facilitar-la-migraci%C3%B3n-tras-naufragio-que-dej%C3%B3-al-menos-200-muertos",
    "date": "2026-12-04T19:35:53+00:00",
    "category": "Sociedad",
-   "type": "Prensa"
-  },
-  {
-   "id": "f29033ed4e56",
-   "source": "Al Jazeera",
-   "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
-   "description": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
-   "date": "2026-12-04T19:34:49+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "166547892e93",
-   "source": "Al Jazeera",
-   "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-   "description": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
-   "date": "2026-12-04T19:28:06+00:00",
-   "category": "Estados Unidos y Canadá",
    "type": "Prensa"
   },
   {
@@ -562,16 +942,6 @@
    "type": "Prensa"
   },
   {
-   "id": "3c15b7f34f6f",
-   "source": "Al Jazeera",
-   "title": "US judge says Kennedy Center can close in bump for Trump",
-   "description": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
-   "date": "2026-12-04T18:53:21+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
    "id": "4fae3ce3fadb",
    "source": "The Guardian",
    "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
@@ -582,52 +952,12 @@
    "type": "Prensa"
   },
   {
-   "id": "f986ea4b07ea",
-   "source": "BBC Mundo",
-   "title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
-   "description": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo.",
-   "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T18:49:08+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "2946bbe747b3",
-   "source": "Al Jazeera",
-   "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-   "description": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-   "date": "2026-12-04T18:47:22+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "2b741c36d6ef",
    "source": "France 24",
    "title": "Último intento de Netanyahu: acepta investigar el 7 de octubre a cambio de \"unidad\" con Eisenkot",
    "description": "Con la cuenta atrás para su salida a punto de agotarse, el primer ministro Benjamin Netanyahu volvió a lanzar este viernes un nuevo llamado a la creación de un gobierno de unidad nacional, pero solo con partidos judíos, luego de que las negociaciones entre los partidos Yashar y e",
    "url": "https://www.france24.com/es/video/20261204-%C3%BAltimo-intento-de-netanyahu-acepta-investigar-el-7-de-octubre-a-cambio-de-unidad-con-eisenkot",
    "date": "2026-12-04T18:46:25+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "c9ed491d02b7",
-   "source": "Al Jazeera",
-   "title": "Democrats secure 260 seats in US House – the most in more than 30 years",
-   "description": "The win in a rural district in Minnesota will help set up a contentious final two years of Trump’s presidency.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
-   "date": "2026-12-04T18:46:21+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "00f2465665c8",
-   "source": "France 24",
-   "title": "Eisenkot se reúne con Herzog: ¿concluirán a tiempo las negociaciones para formar Gobierno en Israel?",
-   "description": "",
-   "url": "https://www.france24.com/es/medio-oriente/20261204-eisenkot-se-re%C3%BAne-con-herzog-concluir%C3%A1-a-tiempo-las-negociaciones-para-formar-gobierno-en-israel",
-   "date": "2026-12-04T18:42:57+00:00",
    "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
@@ -652,36 +982,6 @@
    "type": "Prensa"
   },
   {
-   "id": "1b8e2882e0b8",
-   "source": "France 24",
-   "title": "La vicepresidenta de Filipinas niega ante el Senado los cargos por enriquecimiento ilícito",
-   "description": "Sara Duterte sostiene ante el Legislativo que el caso en su contra por un patrimonio injustificado de 11,8 millones de euros, según la Fiscalía, constituye una persecución política orquestada por el presidente Ferdinand Marcos Jr. El juicio político televisado podría frustrar su ",
-   "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261204-la-vicepresidenta-de-filipinas-niega-ante-el-senado-los-cargos-por-enriquecimiento-il%C3%ADcito",
-   "date": "2026-12-04T18:35:14+00:00",
-   "category": "Congreso Nacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "1ad3cf674c4b",
-   "source": "Al Jazeera",
-   "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-   "description": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-   "date": "2026-12-04T18:31:20+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "9460f2319c24",
-   "source": "France 24",
-   "title": "Directo España y las negociaciones entre el PP y Vox para formar Gobierno",
-   "description": "El líder del Partido Popular (PP), Alberto Núñez Feijóo, y el presidente de Vox, Santiago Abascal, iniciaron las conversaciones para definir las condiciones de un nuevo Gobierno en España, después de que ambas formaciones sumaran una mayoría absoluta en las elecciones generales d",
-   "url": "https://www.france24.com/es/video/20261204-directo-espa%C3%B1a-y-las-negociaciones-entre-el-pp-y-vox-para-formar-gobierno",
-   "date": "2026-12-04T18:19:20+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
    "id": "0bdb1e11f099",
    "source": "The Guardian",
    "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
@@ -689,16 +989,6 @@
    "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
    "date": "2026-12-04T18:16:11+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "64791c971391",
-   "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
-   "description": "A newborn dies from the cold in a Gaza tent as the international stabilisation force prepares to deploy.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
-   "date": "2026-12-04T18:12:02+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -742,16 +1032,6 @@
    "type": "Prensa"
   },
   {
-   "id": "5986e172bf5e",
-   "source": "Al Jazeera",
-   "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-   "description": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
-   "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
-   "date": "2026-12-04T18:00:30+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "a0454c9de343",
    "source": "The Guardian",
    "title": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
@@ -769,16 +1049,6 @@
    "url": "https://www.dw.com/es/los-trabajos-que-desaparecerán-y-los-que-crecerán-con-la-ia/a-80145497?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-04T17:52:00+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "cf98c1aadab8",
-   "source": "France 24",
-   "title": "Directo París y el homenaje a las víctimas del atentado racista en Trappes y La Verrière",
-   "description": "El primer ministro francés, Sébastien Lecornu, lideró un sentido homenaje a las víctimas del atentado racista en Trappes y La Verrière. Valérie Brouziza, madre de Pengo Bossio Wangi, único fallecido en el ataque, aseguró que \"la tierra no es de nadie\" e insistió en que nadie elig",
-   "url": "https://www.france24.com/es/video/20261204-directo-par%C3%ADs-y-el-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-en-trappes-y-la-verri%C3%A8re",
-   "date": "2026-12-04T17:45:47+00:00",
-   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -812,76 +1082,6 @@
    "type": "Prensa"
   },
   {
-   "id": "63eedc08b4f0",
-   "source": "Ex-Ante",
-   "title": "Certificado de defunción de estudiante de la UC refuerza hipótesis de que habría sido drogado",
-   "description": "“Edema pulmonar en estudio” es la causa de muerte consignada en el certificado de defunción emitido por el Registro Civil —en base a información del… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/nacional/causa-de-muerte-estudiante-de-derecho-uc/",
-   "date": "2026-12-04T17:28:21+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "b725cb1f82da",
-   "source": "Ex-Ante",
-   "title": "El caso de dos jóvenes asaltados con el mismo modus operandi de los estudiantes de la UC hace 45 días",
-   "description": "Un mes y medio antes de que el estudiante de la UC Maximiliano Rosas fuera encontrado muerto en La Pintana, dos jóvenes interceptados al salir… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/nacional/caso-estudiante-uc-jovenes-la-pintana/",
-   "date": "2026-12-04T17:27:24+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "b9341930a97f",
-   "source": "Ex-Ante",
-   "title": "ORGULLO Y PREJUICIO (la serie): grandes protagonistas y el rescate de matices",
-   "description": "La versión se enriquece con personajes que exhiben sus contradicciones y esas agudas reflexiones de la obra de Jane Austen. Ojo con: el estreno en… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/cine-y-series/orgullo-y-prejuicio-la-serie/",
-   "date": "2026-12-04T17:26:49+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "fcc44a7415db",
-   "source": "Ex-Ante",
-   "title": "La Moneda pierde la paciencia con Poduje por ácidas críticas al director de la Dipres",
-   "description": "Durante la mañana, el ministro Alvarado —que previamente se había reunido con Quiroz— se contactó con Poduje para manifestarle su molestia por destapar públicamente sus… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/politica/la-moneda-pierda-paciencia-poduje-dipres/",
-   "date": "2026-12-04T17:25:15+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "dc7932c0e957",
-   "source": "Ex-Ante",
-   "title": "Presidente de la UDI apunta a “mano negra” detrás del buque Danstar y lo acusa de tensionar las relaciones entre Chile y Argentina",
-   "description": "Guillermo Ramírez calificó de insensata la negativa de la embarcación chilena a solicitar autorización a Argentina para recalar en las Malvinas y pidió investigar quién… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/politica/presidente-udi-buque-danstar-chile/",
-   "date": "2026-12-04T17:13:17+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "3f46a3b80a64",
-   "source": "The Guardian",
-   "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-   "description": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister ",
-   "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-   "date": "2026-12-04T17:12:59+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "db937248c4ad",
-   "source": "The Guardian",
-   "title": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
-   "description": "Exclusive: De facto deputy PM, who represents Brexit-voting constituency, backs Burnham to pursue renewed links with Europe ‘We need to be far more innovative’: Louise Haigh outlines plans to reshape British state Labour must pursue closer ties with Europe regardless of “fraught”",
-   "url": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-labour-must-seek-closer-ties-eu-despite-fraught-debates",
-   "date": "2026-12-04T17:12:27+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "72a07f7e4897",
    "source": "The Guardian",
    "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
@@ -892,26 +1092,6 @@
    "type": "Prensa"
   },
   {
-   "id": "93e9868011ba",
-   "source": "France 24",
-   "title": "Cuba denuncia una violación de su espacio aéreo tras el sobrevuelo de una avioneta sobre La Habana",
-   "description": "",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-cuba-denuncia-una-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-una-avioneta-sobre-la-habana",
-   "date": "2026-12-04T17:07:51+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "de5a4b5357dc",
-   "source": "France 24",
-   "title": "Corrupción en Perú: Gastón Medina, la voz iqueña que sabía demasiado",
-   "description": "En enero de 2025, el periodista peruano Gastón Medina fue asesinado en Ica. Dedicó su carrera entera a enfrentar la corrupción que corroe su departamento. Casi dos años después de su brutal muerte, los casos que denunciaba ya no reciben atención. Los presuntos autores del crimen ",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-corrupci%C3%B3n-en-per%C3%BA-gast%C3%B3n-medina-la-voz-ique%C3%B1a-que-sab%C3%ADa-demasiado",
-   "date": "2026-12-04T16:59:12+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "bf8f07200b62",
    "source": "BBC Mundo",
    "title": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
@@ -919,46 +1099,6 @@
    "url": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-04T16:56:14+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "3408c5ba4e3c",
-   "source": "France 24",
-   "title": "Un estudio identifica alteraciones cerebrales asociadas al maltrato infantil",
-   "description": "La violencia contra los niños deja huellas físicas en el cerebro: un estudio del Instituto Nacional de la Salud y de la Investigación Médica de Francia (INSERM) halló alteraciones persistentes en regiones clave para las emociones, el aprendizaje y la motivación en adolescentes qu",
-   "url": "https://www.france24.com/es/programas/escala-en-par%C3%ADs/20261204-un-estudio-identifica-alteraciones-cerebrales-asociadas-al-maltrato-infantil",
-   "date": "2026-12-04T16:50:42+00:00",
-   "category": "Sociedad",
-   "type": "Prensa"
-  },
-  {
-   "id": "df3a04c50dd1",
-   "source": "France 24",
-   "title": "Mercosur realiza en Montevideo una cumbre marcada por las diferencias entre sus líderes",
-   "description": "",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
-   "date": "2026-12-04T16:40:17+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "cb188d087b24",
-   "source": "France 24",
-   "title": "Perú: 10 toneladas de droga incineradas en un programa de destrucción de estupefacientes",
-   "description": "Se trata de la última operación del año en la que la Policía Nacional de Perú ha incautado más de 10,7 toneladas de sustancias ilícitas. Las drogas son incineradas en el marco del séptimo y último proceso de destrucción de estupefacientes de 2026.",
-   "url": "https://www.france24.com/es/video/20261204-per%C3%BA-10-toneladas-de-droga-incineradas-en-un-programa-de-destrucci%C3%B3n-de-estupefacientes",
-   "date": "2026-12-04T16:35:53+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "a14a6dded056",
-   "source": "France 24",
-   "title": "Más calor, más malaria: el cambio climático amenaza Ruanda",
-   "description": "El aumento de las temperaturas y las lluvias prolongadas favorecen la reproducción de mosquitos y la propagación de la malaria en Ruanda. Según un estudio de [fuente], el riesgo de infección podría aumentar hasta un 20% de aquí a 2100 en la región del Rift Albertino. ¿Cómo influy",
-   "url": "https://www.france24.com/es/programas/en-foco/20261204-m%C3%A1s-calor-m%C3%A1s-malaria-el-cambio-clim%C3%A1tico-amenaza-ruanda",
-   "date": "2026-12-04T16:21:54+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -992,26 +1132,6 @@
    "type": "Prensa"
   },
   {
-   "id": "9742a9c3ff0f",
-   "source": "France 24",
-   "title": "EE. UU.: Tribunal anula aplazamiento de fusilamiento de Hasan y fija la fecha para el 5 de diciembre",
-   "description": "La ejecución por fusilamiento de Nidal Hasan, el exmayor del Ejército estadounidense condenado por matar a 13 personas en 2009 en Fort Hood, Texas, está prevista para el sábado 5 de diciembre. Sería la primera llevada a cabo por las Fuerzas Armadas estadounidenses tras una conden",
-   "url": "https://www.france24.com/es/video/20261204-ee-uu-tribunal-anula-aplazamiento-de-fusilamiento-de-hasan-y-fija-la-fecha-para-el-5-de-diciembre",
-   "date": "2026-12-04T15:33:40+00:00",
-   "category": "Jurisprudencia",
-   "type": "Prensa"
-  },
-  {
-   "id": "b9509918d1ac",
-   "source": "France 24",
-   "title": "Bad Bunny, el más escuchado del mundo en Spotify por quinta vez",
-   "description": "Bad Bunny vuelve a ser el artista más escuchado del mundo en Spotify, con más de 19.500 millones de reproducciones en 2026. Es la quinta vez que lo logra, un récord, tras 2020, 2021, 2022 y 2025. Su disco 'DeBÍ TiRAR MáS FOToS' fue de nuevo el álbum más escuchado del planeta, y c",
-   "url": "https://www.france24.com/es/programas/cultura/20261204-bad-bunny-el-m%C3%A1s-escuchado-del-mundo-en-spotify-por-quinta-vez",
-   "date": "2026-12-04T15:21:01+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "181f7d4fdb39",
    "source": "The Guardian",
    "title": "Israel’s Eisenkot races to form government before Sunday deadline",
@@ -1029,26 +1149,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
    "date": "2026-12-04T14:46:45+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "c4e3c7dd5299",
-   "source": "Deutsche Welle",
-   "title": "\"Falsa\" filtración pone a Rusia contra UE en negociación sobre Ucrania",
-   "description": "El Kremlin cuestionó la inclusión europea en conversaciones sobre Ucrania, tras la difusión de una supuesta conversación entre el presidente francés y el primer ministro británico que París y Londres califican de falsa.",
-   "url": "https://www.dw.com/es/falsa-filtración-pone-a-rusia-contra-ue-en-negociación-sobre-ucrania/a-80141276?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-04T14:44:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "49f56550d5ea",
-   "source": "Deutsche Welle",
-   "title": "China limita \"acompañamiento emocional excesivo\" de robots humanoides",
-   "description": "China legisla contra la dependencia afectiva humana de robots humanoides, ante el paso de estas máquinas desde laboratorios y fábricas a hogares, hospitales o residencias de personas mayores.",
-   "url": "https://www.dw.com/es/china-limita-acompañamiento-emocional-excesivo-de-robots-humanoides/a-80140596?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-04T14:17:00+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
@@ -1128,16 +1228,6 @@
    "description": "Tras encajar ocho goles ante el Paderborn, el Schalke intenta recomponer su vestuario. El Dortmund, líder de la Bundesliga, tampoco llega en su mejor momento. El derbi del Ruhr regresa en el momento más incómodo.",
    "url": "https://www.dw.com/es/schalke-y-dortmund-dos-realidades-opuestas-y-una-misma-urgencia/a-80139725?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-04T12:56:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "5275b2a0fb81",
-   "source": "Deutsche Welle",
-   "title": "Huang pudo acceder a secretos nucleares de EE. UU., según CNN",
-   "description": "En 2019, el Departamento de Energía de EE. UU. concedió al director ejecutivo de Nvidia, Jensen Huang, una autorización de seguridad de acceso altamente restringido, que le dio acceso a secretos nucleares, según CNN.",
-   "url": "https://www.dw.com/es/huang-pudo-acceder-a-secretos-nucleares-de-ee-uu-según-cnn/a-80139883?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-04T12:46:00+00:00",
    "category": "Europa",
    "type": "Prensa"
   },
@@ -1242,16 +1332,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c78fc6b99d94",
-   "source": "Deutsche Welle",
-   "title": "Centro Nuclear ruso informa de emergencia con \"consecuencias graves\"",
-   "description": "El Centro Nuclear Federal ruso, en la ciudad cerrada de Sarov, informó de una explosión accidental durante labores de mantenimiento en una de sus plantas, que dejó cinco víctimas mortales entre los empleados.",
-   "url": "https://www.dw.com/es/centro-nuclear-ruso-informa-de-emergencia-con-consecuencias-graves/a-80138278?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-04T08:16:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "dbffa8478880",
    "source": "The Guardian",
    "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
@@ -1332,16 +1412,6 @@
    "type": "Prensa"
   },
   {
-   "id": "2a178b5006d3",
-   "source": "The Guardian",
-   "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-   "description": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email , free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-   "date": "2026-12-04T04:11:09+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "7efe63a0023e",
    "source": "BBC Mundo",
    "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
@@ -1349,16 +1419,6 @@
    "url": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-04T02:41:27+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "59f939f0b3fa",
-   "source": "Radio Cooperativa",
-   "title": "Así se transmitirá la fecha final de la Liga de Primera 2026",
-   "description": "Este fin de semana termina la Liga de Primera 2026 con la última fecha, que se disputará entre este sábado 5 y domingo 6 de diciembre, con partidos que definirán los cupos de la Copa Sudamericana y el equipo que bajará a la Primera B junto a Universidad de Concepción. Varios de e",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/asi-se-transmitira-la-fecha-final-de-la-liga-de-primera-2026/2026-12-03/222351.html",
-   "date": "2026-12-04T01:23:51+00:00",
-   "category": "Partidos políticos",
    "type": "Prensa"
   },
   {
@@ -1379,16 +1439,6 @@
    "url": "https://www.ciperchile.cl/2026/12/03/detienen-a-32-gendarmes-de-colina-ii-por-corrupcion-ministra-chomali-promete-cambios-al-programa-de-identidad-de-genero-y-la-sma-formula-cargos-graves-a-minera-de-bhp/?utm_source=rss&utm_medium=rss&utm_campaign=detienen-a-32-gendarmes-de-colina-ii-por-corrupcion-ministra-chomali-promete-cambios-al-programa-de-identidad-de-genero-y-la-sma-formula-cargos-graves-a-minera-de-bhp",
    "date": "2026-12-03T23:24:23+00:00",
    "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "68524af416ed",
-   "source": "Radio Cooperativa",
-   "title": "Cuatro equipos en riesgo: La calculadora del descenso para la última fecha",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La última fecha de la Liga de Primera 2026 tendrá a cuatro equipos involucrados en la lucha por evitar el descenso , pues Unión La Calera, Cobresal, O'Higgins y Audax Italiano mantienen posibilidades matemáticas de acompaña",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/cuatro-equipos-en-riesgo-la-calculadora-del-descenso-para-la-ultima-fecha/2026-12-03/183440.html",
-   "date": "2026-12-03T21:34:40+00:00",
-   "category": "Economía nacional",
    "type": "Prensa"
   },
   {
@@ -1732,6 +1782,16 @@
    "type": "Prensa"
   },
   {
+   "id": "3a3b8999aa0a",
+   "source": "Radio Cooperativa",
+   "title": "[ESTADISTICAS] La tabla de posiciones de la Liga de Primera en la última fecha",
+   "description": "Revisa en vivo la tabla de posiciones de la Liga de Primera 2026: Pos. Club PJ Pts. Dif. Zona 1 Colo Colo (CAMPEÓN) 29 65 +32 Libertadores 2 U. de Chile 29 57 +29 Libertadores 3 Universidad Católica 29 52 +17 Duelo Chile 4 4 Coquimbo Unido 29 44 +38 Libertadores (*) 5 Everton 29 ",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/estadisticas-la-tabla-de-posiciones-de-la-liga-de-primera-en-la-ultima/2026-12-02/200859.html",
+   "date": "2026-12-02T23:08:59+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
    "id": "e004258d83cd",
    "source": "BBC Mundo",
    "title": "Por qué aprobaron quitarle el nombre del actor John Wayne a un aeropuerto en California (y cuál fue la reacción de Trump)",
@@ -1792,46 +1852,6 @@
    "type": "Académica"
   },
   {
-   "id": "0a98f5f009ec",
-   "source": "Deutsche Welle",
-   "title": "Esta es la lección que nos brinda el pintor Claude Monet, a un siglo de su muerte",
-   "description": "Un siglo después de la muerte del \"padre del impresionismo\", la obra de Monet todavía tiene mucho que enseñarnos. El pintor también vivió en una época de cambios tecnológicos y sociales.",
-   "url": "https://www.dw.com/es/esta-es-la-lección-que-nos-brinda-el-pintor-claude-monet-a-un-siglo-de-su-muerte/a-80123733?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T20:05:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "2da18880107e",
-   "source": "Deutsche Welle",
-   "title": "Johan Wadephul tras ataque frente a la Embajada de Alemania en Kiev: \"No nos dejaremos intimidar\"",
-   "description": "El ministro alemán de Exteriores dejó claro que seguirá apoyando a Ucrania, después del ataque ruso que ha alcanzado parcialmente a la Embajada de Alemania en Ucrania y aseguró que todo el personal está sano y salvo.",
-   "url": "https://www.dw.com/es/johan-wadephul-tras-ataque-frente-a-la-embajada-de-alemania-en-kiev-no-nos-dejaremos-intimidar/a-80123750?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T19:06:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "fb22bf40882e",
-   "source": "Deutsche Welle",
-   "title": "Vaca Muerta y el gran desafío argentino: ¿puede una megainversión transformar la economía?",
-   "description": "El megaproyecto liderado por YPF promete impulsar las exportaciones de gas y el ingreso de divisas a Argentina. Especialistas consultados por DW señalan que aún persisten dudas sobre su viabilidad y su impacto económico.",
-   "url": "https://www.dw.com/es/vaca-muerta-y-el-gran-desafío-argentino-¿puede-una-megainversión-transformar-la-economía/a-80122574?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T18:50:00+00:00",
-   "category": "Comercio internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "d7d73c993cdd",
-   "source": "Deutsche Welle",
-   "title": "Alemania: más críticas por planes de centro de deportación en Ruanda",
-   "description": "El centro de retorno es un proyecto piloto dentro del \"giro en la política migratoria\" del Gobierno alemán, que está generando una fuerte resistencia por parte de diversas organizaciones y del ámbito político.",
-   "url": "https://www.dw.com/es/alemania-más-críticas-por-planes-de-centro-de-deportación-en-ruanda/a-80122016?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T18:31:00+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
    "id": "d07a8fc3cbfc",
    "source": "BBC Mundo",
    "title": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
@@ -1839,16 +1859,6 @@
    "url": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-02T18:24:02+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "ca4c01ef136f",
-   "source": "Deutsche Welle",
-   "title": "Spotify Wrapped: ¿Qué fue lo que escucharon los alemanes este 2026?",
-   "description": "El resumen anual de Spotify revela lo más escuchado de 2026: Linkin Park y \"Mr. Brightside\" se llevan el primer lugar en Alemania, mientras Bad Bunny repite como el artista y álbum más reproducido a nivel mundial.",
-   "url": "https://www.dw.com/es/spotify-wrapped-¿qué-fue-lo-que-escucharon-los-alemanes-este-2026/a-80122687?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T18:09:00+00:00",
-   "category": "Europa",
    "type": "Prensa"
   },
   {
@@ -1862,16 +1872,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c61cf798ffad",
-   "source": "Deutsche Welle",
-   "title": "Se celebra en Punta del Este, Uruguay, el primer foro empresarial del Mercosur y la Unión Europea",
-   "description": "El evento, que reúne a casi un millar de empresarios, busca \"hacer realidad\" el acuerdo comercial y sirve de antesala a la cumbre semestral del grupo, que se celebra a partir de mañana en Montevideo.",
-   "url": "https://www.dw.com/es/se-celebra-en-punta-del-este-uruguay-el-primer-foro-empresarial-del-mercosur-y-la-unión-europea/a-80121904?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T16:43:00+00:00",
-   "category": "Regiones (Los Ríos)",
-   "type": "Prensa"
-  },
-  {
    "id": "6f0bc5dd841d",
    "source": "BBC Mundo",
    "title": "La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México",
@@ -1879,26 +1879,6 @@
    "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-02T16:31:44+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "75cf353c82b4",
-   "source": "Deutsche Welle",
-   "title": "El legado de Warren Buffett, el \"oráculo de Omaha\"",
-   "description": "Warren Buffett fue el inversor más exitoso de todos los tiempos. Sus admiradores lo apodaron \"el oráculo de Omaha\" por sus frases sencillas y sabias. La leyenda de Wall Street ha muerto a los 96 años.",
-   "url": "https://www.dw.com/es/el-legado-de-warren-buffett-el-oráculo-de-omaha/a-80121470?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T16:21:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "ec361aef4082",
-   "source": "Deutsche Welle",
-   "title": "En Colonia cierra Ford, algo más que una fábrica de automóviles",
-   "description": "Durante casi cien años, el grupo estadounidense Ford ha fabricado automóviles en Colonia, pero finaliza actividades a partir de 2028. Esto supone el fin de una era y una advertencia para la industria automotriz alemana.",
-   "url": "https://www.dw.com/es/en-colonia-cierra-ford-algo-más-que-una-fábrica-de-automóviles/a-80120209?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T15:43:00+00:00",
-   "category": "Europa",
    "type": "Prensa"
   },
   {
@@ -1920,16 +1900,6 @@
    "date": "2026-12-02T15:19:23+00:00",
    "category": "Políticas públicas",
    "type": "Académica"
-  },
-  {
-   "id": "281b3e7d5ffa",
-   "source": "BBC Mundo",
-   "title": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\"",
-   "description": "El filántropo estadounidense apodado el \"Sabio de Omaha\", por su perspicacia en las inversiones, instó a sus colegas multimillonarios a donar gran parte de su fortuna.",
-   "url": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T14:49:39+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
   },
   {
    "id": "ab60dc443521",
@@ -2029,16 +1999,6 @@
    "url": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-02T10:45:52+00:00",
    "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "7bfc451156b5",
-   "source": "Deutsche Welle",
-   "title": "Fotógrafa mexicana Cristina Mittermeier, premio Campeones de la Tierra 2026 de la ONU por su apoyo a la conservación marina",
-   "description": "La fotógrafa mexicana Cristina Mittermeier gana el premio Campeones de la Tierra 2026, el galardón ambiental más importante de la ONU, otorgado por el Programa de Naciones Unidas para el Medio Ambiente (PNUMA).",
-   "url": "https://www.dw.com/es/fotógrafa-mexicana-cristina-mittermeier-premio-campeones-de-la-tierra-2026-de-la-onu-por-su-apoyo-a-la-conservación-marina/a-80113943?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-02T10:40:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -2209,16 +2169,6 @@
    "url": "https://www.ciperchile.cl/2026/11/30/despues-del-triunfo-amargo-la-esperanza/?utm_source=rss&utm_medium=rss&utm_campaign=despues-del-triunfo-amargo-la-esperanza",
    "date": "2026-11-30T17:28:04+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "90b889b7cab8",
-   "source": "CIPER Chile",
-   "title": "España: el triunfo de las derechas y la clausura del futuro",
-   "description": "La entrada España: el triunfo de las derechas y la clausura del futuro se publicó primero en CIPER Chile .",
-   "url": "https://www.ciperchile.cl/2026/11/30/espana-el-triunfo-de-las-derechas-y-la-clausura-del-futuro/?utm_source=rss&utm_medium=rss&utm_campaign=espana-el-triunfo-de-las-derechas-y-la-clausura-del-futuro",
-   "date": "2026-11-30T17:22:13+00:00",
-   "category": "Europa",
    "type": "Prensa"
   },
   {
