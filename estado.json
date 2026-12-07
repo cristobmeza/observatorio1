@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:10:19.258207+00:00",
+ "updated": "2026-12-07T03:03:54.233961+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -49,7 +49,7 @@
   },
   "Deutsche Welle": {
    "ok": true,
-   "n": 22,
+   "n": 12,
    "url": "https://rss.dw.com/xml/rss-sp-all"
   },
   "France 24": {
@@ -94,7 +94,7 @@
   },
   "Banco Central de Chile": {
    "ok": false,
-   "err": "HTTP Error 404: "
+   "err": "mismatched tag: line 7, column 9"
   },
   "Instituto Nacional de Estadísticas": {
    "ok": false,
