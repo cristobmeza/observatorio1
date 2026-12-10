@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:35:26.736599+00:00",
+ "updated": "2026-12-10T23:47:58.585471+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -44,12 +44,12 @@
   },
   "BBC Mundo": {
    "ok": true,
-   "n": 34,
+   "n": 33,
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml"
   },
   "Deutsche Welle": {
    "ok": true,
-   "n": 25,
+   "n": 27,
    "url": "https://rss.dw.com/xml/rss-sp-all"
   },
   "France 24": {
@@ -136,7 +136,7 @@
   },
   "Organización Mundial del Comercio": {
    "ok": true,
-   "n": 8,
+   "n": 7,
    "url": "https://www.wto.org/library/rss/latest_news_s.xml"
   },
   "Organización Mundial de la Salud": {
