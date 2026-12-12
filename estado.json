@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:12.965310+00:00",
+ "updated": "2026-12-12T23:02:04.789301+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -44,17 +44,18 @@
   },
   "BBC Mundo": {
    "ok": true,
-   "n": 34,
+   "n": 35,
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml"
   },
   "Deutsche Welle": {
    "ok": true,
-   "n": 24,
+   "n": 26,
    "url": "https://rss.dw.com/xml/rss-sp-all"
   },
   "France 24": {
-   "ok": false,
-   "err": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "n": 24,
+   "url": "https://www.france24.com/es/rss"
   },
   "Al Jazeera": {
    "ok": true,
