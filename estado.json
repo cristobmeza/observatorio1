@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:30:24.258177+00:00",
+ "updated": "2026-12-15T15:18:46.236407+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -94,7 +94,7 @@
   },
   "Banco Central de Chile": {
    "ok": false,
-   "err": "HTTP Error 404: "
+   "err": "mismatched tag: line 7, column 9"
   },
   "Instituto Nacional de Estadísticas": {
    "ok": false,
@@ -136,7 +136,7 @@
   },
   "Organización Mundial del Comercio": {
    "ok": true,
-   "n": 7,
+   "n": 5,
    "url": "https://www.wto.org/library/rss/latest_news_s.xml"
   },
   "Organización Mundial de la Salud": {
@@ -163,7 +163,7 @@
   },
   "Revista de Ciencia Política (UC)": {
    "ok": false,
-   "err": "HTTP Error 521: <none>"
+   "err": "HTTP Error 404: Not Found"
   },
   "Chatham House": {
    "ok": false,
