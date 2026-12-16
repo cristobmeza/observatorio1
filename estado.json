@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:18:46.236407+00:00",
+ "updated": "2026-12-16T07:39:17.648363+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -94,7 +94,7 @@
   },
   "Banco Central de Chile": {
    "ok": false,
-   "err": "mismatched tag: line 7, column 9"
+   "err": "HTTP Error 404: "
   },
   "Instituto Nacional de Estadísticas": {
    "ok": false,
@@ -136,7 +136,7 @@
   },
   "Organización Mundial del Comercio": {
    "ok": true,
-   "n": 5,
+   "n": 6,
    "url": "https://www.wto.org/library/rss/latest_news_s.xml"
   },
   "Organización Mundial de la Salud": {
