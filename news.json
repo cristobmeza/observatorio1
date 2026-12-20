@@ -1,24 +1,644 @@
 {
- "updated": "2026-12-20T14:08:47.143259+00:00",
+ "updated": "2026-12-20T19:07:17.752596+00:00",
  "items": [
   {
-   "id": "382a6252055b",
+   "id": "61a044f330c4",
+   "source": "CIPER Chile",
+   "title": "Joselo Osses: “Creo que nuestra música también es resistencia a lo que estamos viviendo”",
+   "description": "La entrada Joselo Osses: “Creo que nuestra música también es resistencia a lo que estamos viviendo” se publicó primero en CIPER Chile .",
+   "url": "https://www.ciperchile.cl/2026/12/20/joselo-osses-creo-que-nuestra-musica-tambien-es-resistencia-a-lo-que-estamos-viviendo/?utm_source=rss&utm_medium=rss&utm_campaign=joselo-osses-creo-que-nuestra-musica-tambien-es-resistencia-a-lo-que-estamos-viviendo",
+   "date": "2026-12-20T19:04:44+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "cc841287b4a0",
+   "source": "Radio Cooperativa",
+   "title": "[VIDEO] Director de la Orquesta Sinfónica Nacional cerró concierto con la camiseta de la U",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La Orquesta Sinfónica Nacional de Chile realizó su tercer Gran concierto el sábado recién pasado en el Estadio Nacional, con el director finlandés Ari Rasilainen luciendo la camiseta del club Universidad de Chile el cierre ",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/video-director-de-la-orquesta-sinfonica-nacional-cerro-concierto-con/2026-12-20/154500.html",
+   "date": "2026-12-20T18:45:00+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "46812456626d",
+   "source": "Radio Cooperativa",
+   "title": "Conductor ebrio causó accidente y llevó a un consultorio a su copiloto muerto",
+   "description": "Un conductor fue detenido en la comuna de Alto Hospicio (Región de Tarapacá) luego de protagonizar un violento accidente de tránsito en estado de ebriedad durante la madrugada, y llegar hasta un centro de salud con su acompañante fallecido. El hecho ocurrió en la Ruta A-504, que ",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/accidentes-de-transito/conductor-ebrio-causo-accidente-y-llevo-a-un-consultorio-a-su-copiloto/2026-12-20/154145.html",
+   "date": "2026-12-20T18:41:45+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "04d4e2b42cd1",
+   "source": "Al Jazeera",
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "description": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+   "date": "2026-12-20T18:37:44+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "45fead71935e",
+   "source": "Radio Cooperativa",
+   "title": "Manchester United perdió ante Arsenal y quedó como colista de la Premier League",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Manchester United sufrió una nueva derrota este domingo al caer por 3-2 ante Arsenal en el Estadio Emirates de Londres, por la fecha 16 de la Premier League, y quedó como colista del campeonato inglés. El equipo dirigido po",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/manchester-united-perdio-ante-arsenal-y-quedo-como-colista-de-la-premier/2026-12-20/153609.html",
+   "date": "2026-12-20T18:36:09+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "12bf33d2ed21",
+   "source": "Al Jazeera",
+   "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+   "description": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+   "date": "2026-12-20T18:33:17+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "6b7b2dcb4323",
+   "source": "Radio Cooperativa",
+   "title": "La prensa inglesa destacó el frenético primer tiempo de Darío Osorio ante Sunderland",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La prensa inglesa destacó la actuación del futbolista chileno Darío Osorio , quien anotó sus primeros dos goles en la Premier League durante el empate 2-2 de Crystal Palace ante Sunderland, por la decimosexta fecha del camp",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/la-prensa-inglesa-destaco-el-frenetico-primer-tiempo-de-dario-osorio/2026-12-20/152810.html",
+   "date": "2026-12-20T18:28:10+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "72ca7bc7a936",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+   "description": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+   "date": "2026-12-20T18:25:29+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "b516821e1d1a",
+   "source": "Radio Cooperativa",
+   "title": "[VIDEOS] Los dos goles de Darío Osorio ante Sunderland por la Premier League",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El futbolista chileno Darío Osorio firmó un doblete en el empate 2-2 de Crystal Palace ante Sunderland , en el Stadium of Light, por la decimosexta fecha de la Premier League. El seleccionado nacional abrió la cuenta con un",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/videos-los-dos-goles-de-dario-osorio-ante-sunderland-por-la-premier/2026-12-20/152248.html",
+   "date": "2026-12-20T18:22:48+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "3d71d56914d5",
+   "source": "Radio Cooperativa",
+   "title": "Supercopa saudí: Cristiano dio asistencia y tuvo un gol anulado en el paso de Al Nassr a la final",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Al Nassr tuvo a Cristiano Ronaldo como protagonista en su clasificación a la final de la Supercopa de Arabia Saudita , gracias a un triunfo sobre Al Kholood este domingo. Joao Félix abrió la cuenta a los 35'. Apenas tres mi",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-saudi/supercopa-saudi-cristiano-dio-asistencia-y-tuvo-un-gol-anulado-en-el/2026-12-20/151434.html",
+   "date": "2026-12-20T18:14:34+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "203f1ea1160d",
+   "source": "Radio Cooperativa",
+   "title": "El fútbol chileno tuvo a tres de los cinco jugadores más veteranos de Sudamérica en 2026",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El fútbol chileno tuvo a tres de los cinco jugadores más veteranos de Sudamérica durante la temporada 2026 , según un ranking elaborado por el Observatorio del Fútbol del Centro Internacional de Estudios del Deporte (CIES),",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/el-futbol-chileno-tuvo-a-tres-de-los-cinco-jugadores-mas-veteranos-de/2026-12-20/151431.html",
+   "date": "2026-12-20T18:14:31+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "f0a2f325b638",
+   "source": "The Guardian",
+   "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+   "description": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lords, with some worried about the timetable and a lack of detail in the p",
+   "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+   "date": "2026-12-20T18:13:58+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "c119fcdb8724",
+   "source": "Al Jazeera",
+   "title": "Chile suspends Anglo American copper mine after toxic river spill",
+   "description": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+   "date": "2026-12-20T18:09:55+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "18ff602765cc",
+   "source": "Deutsche Welle",
+   "title": "Ataque a tiros contra simpatizantes de Hezbolá deja al menos un muerto",
+   "description": "El Ejército del Líbano informó que el autor de los disparos fue detenido, aunque no se revelò su identidad ni a qué grupo político o religioso pertenece.",
+   "url": "https://www.dw.com/es/ataque-a-tiros-contra-simpatizantes-de-hezbolá-deja-al-menos-un-muerto/a-80268340?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-20T18:06:00+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "994cb8569c94",
+   "source": "Al Jazeera",
+   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "description": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+   "date": "2026-12-20T17:55:17+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "6bc0f4a70b83",
+   "source": "Radio Cooperativa",
+   "title": "La Corfuch dio un nuevo paso con la asunción de su directiva: Venimos a servir a la U",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La Corporación de Fútbol Profesional de la Universidad de Chile (Corfuch) avanzó en la consolidación de su reactivación con la proclamación oficial de su presidente, Reinardo Gajewski, y el Consejo tras las elecciones reali",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-corfuch-dio-un-nuevo-paso-con-la-asuncion-de-su-directiva-venimos-a/2026-12-20/145400.html",
+   "date": "2026-12-20T17:54:00+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "2abb09acd14c",
+   "source": "Al Jazeera",
+   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "description": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+   "date": "2026-12-20T17:46:07+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "30b7ecf9590c",
+   "source": "Radio Cooperativa",
+   "title": "Dos nuevos trenes refuerzan servicio Llanquihue-Puerto Montt",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/pais/transportes/ferrocarriles/dos-nuevos-trenes-refuerzan-servicio-llanquihue-puerto-montt/2026-12-20/144341.html",
+   "date": "2026-12-20T17:43:41+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "28f5186bc68a",
+   "source": "Al Jazeera",
+   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+   "description": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+   "date": "2026-12-20T17:39:17+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "36c1dd2f8f6b",
+   "source": "Radio Cooperativa",
+   "title": "La Reina: Guardia de seguridad fue detenida por robo de caja fuerte y de documentos municipales",
+   "description": "Una guardia de seguridad municipal de La Reina fue detenida por su presunta participación en el robo de una caja fuerte y documentación desde el interior de dependencias edilicias. La mayor de Carabineros Carolina Constanzo, de la 16 Comisaría de La Reina , informó que la mujer -",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/la-reina-guardia-de-seguridad-fue-detenida-por-robo-de-caja-fuerte-y-de/2026-12-20/143336.html",
+   "date": "2026-12-20T17:33:36+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "c0c358dcaa54",
+   "source": "Radio Cooperativa",
+   "title": "Con su \"revisar las 40 horas\", Schalper ya partió mal, opina Solari",
+   "description": "El exministro del Trabajo Ricardo Solari (PS) catalogó este domingo como \"un mal punto de partida\" que el actuar titular Diego Schalper (RN) quiera, entre sus primeras medidas, evaluar la aplicación de la Ley 40 Horas para atender el crítico desempleo de 10% en el país. El exdipu",
+   "url": "https://www.cooperativa.cl/noticias/pais/trabajo/con-su-revisar-las-40-horas-schalper-ya-partio-mal-opina-solari/2026-12-20/143051.html",
+   "date": "2026-12-20T17:30:51+00:00",
+   "category": "Economía nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "70e07153f667",
+   "source": "The Guardian",
+   "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+   "description": "Singer says she is not expecting to top chart after joining forces with young choir for charity version of Xmas Kylie Minogue has said she is not expecting another Christmas No 1 hit after recording a charity choral version of her previous seasonal chart-topping hit Xmas. A year ",
+   "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+   "date": "2026-12-20T17:27:50+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "f6b06da70dd3",
+   "source": "Radio Cooperativa",
+   "title": "\"The Bronx in Maipú\": Banda narco trabajaba con un sistema de turnos",
+   "description": "La Policía de Investigaciones (PDI) desarticuló una banda criminal dedicada al tráfico de drogas en la comuna de Maipú, en el marco de la operación denominada \"The Bronx\", que culminó con nueve personas detenidas. La indagatoria estableció que el grupo delictual comercializaba su",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/drogas/the-bronx-in-maipu-banda-narco-trabajaba-con-un-sistema-de-turnos/2026-12-20/142349.html",
+   "date": "2026-12-20T17:23:49+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "2a6d48c43cec",
    "source": "France 24",
-   "title": "En directo: ataques rusos dejan cuatro muertos en Zaporizhia y Moscú reporta otros tres en ataques atribuidos a Ucrania",
-   "description": "El presidente ucraniano, Volodímir Zelenski, denunció cuatro muertos y 65 heridos en Zaporizhia en las últimas 24 horas. Kiev también informó sobre un ataque nocturno con 311 drones rusos. Mientras autoridades rusas reportaron tres fallecidos en ataques con drones atribuidos a Uc",
-   "url": "https://www.france24.com/es/europa/20261220-en-directo-ataques-rusos-dejan-cuatro-muertos-en-zaporizhia-y-mosc%C3%BA-reporta-otros-tres-en-ataques-atribuidos-a-ucrania",
-   "date": "2026-12-20T13:48:27+00:00",
-   "category": "Rusia y espacio postsoviético",
+   "title": "Líbano: Hezbolá convocó en Beirut su mayor protesta contra el Gobierno de las últimas tres semanas",
+   "description": "Más de 150.000 simpatizantes de Hezbolá se manifestaron este domingo en el centro de la capital libanesa, cerca de la oficina del primer ministro, afirmó una fuente de seguridad libanesa, tras casi tres semanas de protestas y bloqueos de carreteras. El grupo armado, respaldado po",
+   "url": "https://www.france24.com/es/medio-oriente/20261220-l%C3%ADbano-hezbol%C3%A1-convoca-en-beirut-su-mayor-protesta-contra-el-gobierno-en-tres-semanas",
+   "date": "2026-12-20T17:03:28+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "0657317403ee",
+   "source": "Ex-Ante",
+   "title": "[Valor Agregado] Quién está detrás de la compra de los 94 locales de Burger King en Chile. Por Ignacia Munita",
+   "description": "El fondo de inversión argentino Lucens Capital adquirió el 100% de la sociedad que opera Burger King en Chile. Con esta operación, el grupo -que… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/valor-agregado/quien-compro-burger-king-en-chile/",
+   "date": "2026-12-20T16:58:49+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "5892e5ab84d6",
+   "source": "Al Jazeera",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "description": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "date": "2026-12-20T16:46:28+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "211509d6e770",
+   "source": "Al Jazeera",
+   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+   "description": "Jordan has executed nine people convicted of terrorism-related crimes.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+   "date": "2026-12-20T16:39:47+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "911df9785105",
+   "source": "Río en Línea",
+   "title": "Valdivia: Conductor ebrio ingresó con su auto a la plaza, chocó un farol, huyó y fue detenido",
+   "description": "Un conductor en estado de ebriedad fue detenido luego de ser sorprendido protagonizando un accidente de tránsito en plena plaza de la República, en el centro de Valdivia. Cerca de la 01:00 de la madrugada de este domingo, el conductor de un vehículo ingresó a la plaza de la Repúb",
+   "url": "https://www.rioenlinea.cl/valdivia-conductor-ebrio-ingreso-con-su-auto-a-la-plaza-choco-un-farol-huyo-y-fue-detenido/",
+   "date": "2026-12-20T16:20:58+00:00",
+   "category": "Regiones (Los Ríos)",
+   "type": "Prensa"
+  },
+  {
+   "id": "c793bde51de5",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+   "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+   "date": "2026-12-20T16:17:54+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "520b23bf37b9",
+   "source": "Ex-Ante",
+   "title": "Diego Schalper, el invitado de piedra. Por Beatriz Veneta",
+   "description": "A Schalper lo criaron para Presidente, lo retaron por incómodo y ahora lo premiaron con un ministerio dos días después de haber azuzado una rebelión… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/opinion/diego-schalper-el-invitado-de-piedra-veneta/",
+   "date": "2026-12-20T16:14:53+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "ffaae4f805cc",
+   "source": "Al Jazeera",
+   "title": "Fourth baby dies from severe cold in Gaza",
+   "description": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+   "date": "2026-12-20T16:02:09+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "46af2f15b7a3",
+   "source": "Al Jazeera",
+   "title": "Hidden In Plain Sight | True Crime Reports",
+   "description": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+   "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+   "date": "2026-12-20T15:58:26+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "116fd4b7c936",
+   "source": "The Guardian",
+   "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+   "description": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney (LPA) over the 82-yea",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+   "date": "2026-12-20T15:57:53+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "d20b1b9e2988",
+   "source": "Al Jazeera",
+   "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+   "description": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+   "date": "2026-12-20T15:57:23+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "276bf742b02a",
+   "source": "Al Jazeera",
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "description": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+   "date": "2026-12-20T15:55:49+00:00",
+   "category": "Estados Unidos y Canadá",
    "type": "Prensa"
   },
   {
    "id": "e654d83b300e",
    "source": "The Guardian",
-   "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-   "description": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers an",
+   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+   "description": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stu",
    "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "date": "2026-12-20T13:42:38+00:00",
+   "date": "2026-12-20T15:52:00+00:00",
    "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "e79689f18bc0",
+   "source": "Radio Cooperativa",
+   "title": "Congreso Futuro: La dimensión artística y social de la cultura chinchorro",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/sociedad/ciencia/congreso-futuro/congreso-futuro-la-dimension-artistica-y-social-de-la-cultura-chinchorro/2026-12-20/124128.html",
+   "date": "2026-12-20T15:41:28+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "ddf413e64f95",
+   "source": "Al Jazeera",
+   "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+   "description": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+   "date": "2026-12-20T15:40:39+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "ddf765783fe2",
+   "source": "Radio Cooperativa",
+   "title": "\"Ofensiva frontal\" del presidente de Colombia desata una de las olas más violentas en años",
+   "description": "La \"ofensiva frontal\" del presidente Abelardo de la Espriella contra los grupos armados ilegales -uno de los ejes de su campaña y una de sus prioridades en el Gobierno- ha desatado una de las olas de violencia más graves de la última década en Colombia . El ultraderechista llegó ",
+   "url": "https://www.cooperativa.cl/noticias/mundo/colombia/guerrilla/ofensiva-frontal-del-presidente-de-colombia-desata-una-de-las-olas-mas/2026-12-20/124018.html",
+   "date": "2026-12-20T15:40:18+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "614346e2bb1a",
+   "source": "Al Jazeera",
+   "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+   "description": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+   "date": "2026-12-20T15:38:12+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "aabcca82a6fe",
+   "source": "Ex-Ante",
+   "title": "Quién es la directora ejecutiva del Citi, la primera mujer al mando de un gran banco de Wall Street, que se reunió con Kast en La Moneda",
+   "description": "Jane Fraser, directora ejecutiva de Citigroup, marcó un hito en 2021 al convertirse en la primera mujer en liderar uno de los grandes bancos de… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/jane-fraser-citi-banco-kast-estados-unidos/",
+   "date": "2026-12-20T15:33:59+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "075052bca596",
+   "source": "The Guardian",
+   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+   "description": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch fire. Owners of some type",
+   "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+   "date": "2026-12-20T15:33:54+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "94d0e4adb6b8",
+   "source": "Deutsche Welle",
+   "title": "Sudafricanos refugiados en EE.UU.: esperanza y arrepentimiento",
+   "description": "El Programa de Admisión de Refugiados de Estados Unidos generó gran controversia debido a su decisión de recibir a afrikáneres procedentes de Sudáfrica. Las experiencias de estos han sido disímiles.",
+   "url": "https://www.dw.com/es/sudafricanos-refugiados-en-ee-uu-esperanza-y-arrepentimiento/a-80267826?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-20T15:32:00+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "6da56059f996",
+   "source": "Al Jazeera",
+   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "description": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+   "date": "2026-12-20T15:29:28+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "e4b99c4b8831",
+   "source": "The Guardian",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "description": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Eur",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "date": "2026-12-20T15:28:15+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "1661f81bddf5",
+   "source": "France 24",
+   "title": "Veinticinco años después del 'Argentinazo': movilizaciones contra las políticas económicas de Milei",
+   "description": "El 1 de diciembre de 2001, el Gobierno de Argentina ordenó restringir la extracción del dinero de los bancos en un evento conocido posteriormente como 'corralito'. El 19 y 20 de diciembre ocurrió el ' Argentinazo', una movilización masiva de manifestantes que salió a las calles a",
+   "url": "https://www.france24.com/es/video/20261220-25-a%C3%B1os-despu%C3%A9s-del-argentinazo-movilizaciones-contra-las-pol%C3%ADticas-econ%C3%B3micas-de-milei",
+   "date": "2026-12-20T15:19:59+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "66ac78bdd620",
+   "source": "Al Jazeera",
+   "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+   "description": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "date": "2026-12-20T15:16:10+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "ebe5e27d9b08",
+   "source": "France 24",
+   "title": "Daniel Lutzky: \"Las promesas de Milei de que íbamos a estar mejor no se están cumpliendo\"",
+   "description": "El 1 de diciembre de 2001, el Gobierno de Fernando de la Rua le prohibió a los argentinos retirar sus ahorros de los bancos, desencadenando una violenta crisis bancaria y económica que acabó con la confianza de los ciudadanos en los bancos, un recelo que es evidente al día de hoy",
+   "url": "https://www.france24.com/es/video/20261220-daniel-lutzky-las-promesas-de-milei-de-que-%C3%ADbamos-a-estar-mejor-no-se-est%C3%A1n-cumpliendo",
+   "date": "2026-12-20T15:14:05+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "6794d9005c8c",
+   "source": "France 24",
+   "title": "Inteligencia de EE. UU. apunta a Rusia por la explosión en una fábrica de Serbia, según el NYT",
+   "description": "El sábado 12 de diciembre, al menos 13 personas murieron tras una serie de explosiones en una fábrica de explosivos en Serbia. Mientras vecinos, voluntarios y autoridades trabajan para atender a los afectados por la catástrofe, los servicios de inteligencia estadounidenses señala",
+   "url": "https://www.france24.com/es/video/20261220-inteligencia-de-ee-uu-apunta-a-rusia-como-responsable-de-explosi%C3%B3n-en-f%C3%A1brica-de-serbia",
+   "date": "2026-12-20T15:12:18+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "310e57bd51d0",
+   "source": "France 24",
+   "title": "Eisenkot condena violencia de protestas en su contra convocadas por Netanyahu",
+   "description": "Las violentas protestas en Tel Aviv se extendieron durante la noche y desencadenaron en fuertes respuestas de las Fuerzas del Orden. El ex primer ministro Benjamin Netanyahu se dirigió a sus seguidores en un mensaje grabado, luego de haber prometido a los manifestantes que asisti",
+   "url": "https://www.france24.com/es/video/20261220-eisenkot-condena-violencia-de-protestas-en-su-contra-convocadas-por-netanyahu",
+   "date": "2026-12-20T15:09:54+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "d17c35e2639d",
+   "source": "Al Jazeera",
+   "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+   "description": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+   "date": "2026-12-20T15:03:17+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "959f15e9b1a6",
+   "source": "Al Jazeera",
+   "title": "Explosion near Tehran kills two in suspected assassination",
+   "description": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+   "date": "2026-12-20T14:58:40+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "5e3b0bc43fc0",
+   "source": "Al Jazeera",
+   "title": "Nine Months of Lies",
+   "description": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+   "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+   "date": "2026-12-20T14:51:39+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "6b32b6b37b6d",
+   "source": "France 24",
+   "title": "El canciller francés visita Israel para intentar relanzar las relaciones bilaterales",
+   "description": "El ministro francés de Exteriores, Jean-Noël Barrot, se reunió el domingo en Jerusalén con su homólogo israelí, Yair Lapid. París busca retomar los vínculos con Israel tras la llegada al poder de Gadi Eisenkot, pese a las persistentes diferencias sobre la colonización en Cisjorda",
+   "url": "https://www.france24.com/es/medio-oriente/20261220-el-canciller-franc%C3%A9s-visita-israel-para-intentar-relanzar-las-relaciones-bilaterales",
+   "date": "2026-12-20T14:50:29+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "08d0d79942b9",
+   "source": "The Guardian",
+   "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
+   "description": "Forecasters rule out white Christmas as they predict one of the warmest on record Britain is on track for one of its warmest Christmas Days on record, with the Met Office predicting that temperatures could reach 15C. A white Christmas has been ruled out by forecasters, who said c",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+   "date": "2026-12-20T14:49:43+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "8530097ce55a",
+   "source": "Deutsche Welle",
+   "title": "Explosión de vehículo deja dos muertos en las afueras de Teherán",
+   "description": "En la acción perdieron la vida el director de una empresa no identificada y su chofer. Fuentes aseguraron que el incidente fue un asesinato con implicaciones en la seguridad del país.",
+   "url": "https://www.dw.com/es/explosión-de-vehículo-deja-dos-muertos-en-las-afueras-de-teherán/a-80268096?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-20T14:45:00+00:00",
+   "category": "Empresas y mercados",
+   "type": "Prensa"
+  },
+  {
+   "id": "84153bba3225",
+   "source": "Ex-Ante",
+   "title": "Criteria: Falta de empleo y alza del costo de la vida son percibidos como los principales problemas del país (Lea aquí la encuesta)",
+   "description": "Tres de los cuatro problemas más mencionados son económicos, seguidos por la seguridad. La aprobación del Presidente Kast se mantuvo en 19% por segunda semana… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/criteria-falta-empleo-costo-vida-problemas/",
+   "date": "2026-12-20T14:42:27+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "0a40966e186c",
+   "source": "The Guardian",
+   "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+   "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his gover",
+   "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+   "date": "2026-12-20T14:31:02+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "ec6ee4f469e8",
+   "source": "The Guardian",
+   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+   "description": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly s",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "date": "2026-12-20T14:09:17+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "9629574137d0",
+   "source": "Al Jazeera",
+   "title": "Fire kills furniture factory workers in India",
+   "description": "Fire kills furniture factory workers in India",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+   "date": "2026-12-20T14:04:24+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "88bc8392f295",
+   "source": "BBC Mundo",
+   "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
+   "description": "La crisis financiera de 1907, principal antecedente de lo que ocurriría luego en 1929, cambió para siempre el mundo de las finanzas de EE.UU.",
+   "url": "https://www.bbc.com/mundo/articles/c99d475nmvko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T14:04:08+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "70f5685124bd",
+   "source": "The Guardian",
+   "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+   "description": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email , free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on-the-nose with voters",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+   "date": "2026-12-20T14:00:10+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "c97987f15935",
+   "source": "France 24",
+   "title": "Australia investiga un incidente cibernético que afecta a servicios del Departamento del Interior",
+   "description": "El Departamento del Interior de Australia anunció el domingo que investiga un incidente cibernético que afectó a algunos servicios no esenciales y lo llevó a desconectar preventivamente formularios y portales en línea. El caso se suma a una ola de ataques que ha golpeado a más de",
+   "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261220-australia-investiga-un-incidente-cibern%C3%A9tico-que-afecta-a-servicios-del-departamento-del-interior",
+   "date": "2026-12-20T13:57:39+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "382a6252055b",
+   "source": "France 24",
+   "title": "En directo | Ucrania: cinco muertos en Zaporizhia por ataques rusos a cuatro días de la tregua navideña",
+   "description": "Los ataques rusos contra la ciudad ucraniana de Zaporizhia dejaron este domingo 20 de diciembre al menos cinco muertos y diez heridos, según el último balance de las autoridades locales. Por su parte, Ucrania lanzó más de 200 drones y misiles contra el puente de Crimea, lo que ob",
+   "url": "https://www.france24.com/es/europa/20261220-en-directo-ataques-rusos-dejan-cuatro-muertos-en-zaporizhia-y-mosc%C3%BA-reporta-otros-tres-en-ataques-atribuidos-a-ucrania",
+   "date": "2026-12-20T13:48:27+00:00",
+   "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
@@ -32,43 +652,13 @@
    "type": "Prensa"
   },
   {
-   "id": "e4b99c4b8831",
-   "source": "The Guardian",
-   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-   "description": "Series of incidents in Europe signal an apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched a fresh attack on the Kerch bridge connecting annexed Crimea to Russia on Sunday for the second time in three days, as a series of incidents elsewher",
-   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-   "date": "2026-12-20T13:30:12+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "c6c5c5092602",
    "source": "Al Jazeera",
-   "title": "Arsenal vs Manchester United LIVE: Premier League",
-   "description": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
+   "title": "Arsenal defeat Manchester United 3-2 LIVE: Premier League",
+   "description": "All our updates as Arsenal beat Man United 3-2 to sink Pochettino's side to the bottom of the Premier League table.",
    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
    "date": "2026-12-20T13:24:25+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "1c907d8e4b7d",
-   "source": "Radio Cooperativa",
-   "title": "Rolando: El número de construcción de viviendas está bajito, en años anteriores era más alto",
-   "description": "El ministro de Vivienda y Urbanismo, Guillermo Rolando, admitió que el número de construcción de viviendas en este año \"está bajito\" respecto a otros anteriores, pero aún ve \"viable\" la meta del Gobierno de entregar 400 mil soluciones habitacionales pese a la crisis económica act",
-   "url": "https://www.cooperativa.cl/noticias/pais/vivienda/rolando-el-numero-de-construccion-de-viviendas-esta-bajito-en-anos/2026-12-20/102308.html",
-   "date": "2026-12-20T13:23:08+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "3b11a905b901",
-   "source": "Radio Cooperativa",
-   "title": "Justicia peruana ratificó pena de 14 años de cárcel contra expresidente Vizcarra por recibir sobornos",
-   "description": "Un tribunal de Perú confirmó la condena de 14 años de cárcel contra el expresidente peruano Martín Vizcarra (2018-2020) por recibir sobornos cuando fue gobernador regional de Moquegua (2011-2014), antes de llegar a ser jefe de Estado, tras desestimar la apelación que presentó la ",
-   "url": "https://www.cooperativa.cl/noticias/mundo/peru/justicia-peruana-ratifico-pena-de-14-anos-de-carcel-contra-expresidente/2026-12-20/102002.html",
-   "date": "2026-12-20T13:20:02+00:00",
-   "category": "Jurisprudencia",
    "type": "Prensa"
   },
   {
@@ -82,46 +672,6 @@
    "type": "Prensa"
   },
   {
-   "id": "de48190f98d5",
-   "source": "Radio Cooperativa",
-   "title": "El mensaje de Gedeón Díaz: \"No saben una mierda, pero todos opinan\"",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El delantero Gedeón Díaz respondió a la repercusión que tuvo su elección por Venezuela en lugar de La Roja para disputar el Sudamericano sub 20 , compartiendo un potente mensaje contra las críticas. \"No saben una mierda, pe",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/seleccion-venezolana/el-mensaje-de-gedeon-diaz-no-saben-una-mierda-pero-todos-opinan/2026-12-20/101324.html",
-   "date": "2026-12-20T13:13:24+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "bd3b03869a08",
-   "source": "Al Jazeera",
-   "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-   "description": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-   "date": "2026-12-20T13:05:44+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "6be7746d7fa1",
-   "source": "Al Jazeera",
-   "title": "India cricket board says funds recovered after bank cyberattack",
-   "description": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-   "date": "2026-12-20T13:01:20+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "ec6ee4f469e8",
-   "source": "The Guardian",
-   "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
-   "description": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly s",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "date": "2026-12-20T13:00:06+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "675bc0044468",
    "source": "Deutsche Welle",
    "title": "Papa acoge con “esperanza” las treguas acordadas por Ucrania y Rusia",
@@ -129,16 +679,6 @@
    "url": "https://www.dw.com/es/papa-acoge-con-esperanza-las-treguas-acordadas-por-ucrania-y-rusia/a-80267914?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-20T12:57:00+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "c378f67485de",
-   "source": "Al Jazeera",
-   "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-   "description": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-   "date": "2026-12-20T12:46:41+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -152,26 +692,6 @@
    "type": "Prensa"
   },
   {
-   "id": "8abb5063c542",
-   "source": "Radio Cooperativa",
-   "title": "Thomas Müller criticó la MLS tras salir campeón: Con más entrega, varios no jugarían aquí",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Vancouver Whitecaps conquistó por primera vez la MLS tras vencer a New England Revolution por 1-0 en la final, y el delantero alemán Thomas Müller sinceró su opinión sobre el torneo luego de alzar la copa . The Vancouver Wh",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/mls/thomas-muller-critico-la-mls-tras-salir-campeon-con-mas-entrega-varios/2026-12-20/093645.html",
-   "date": "2026-12-20T12:36:45+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "d1250e6b0d15",
-   "source": "Al Jazeera",
-   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-   "description": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-   "date": "2026-12-20T12:33:11+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "5e7066fd82fe",
    "source": "CIPER Chile",
    "title": "Antes de postular a estudiar pedagogía: una carrera que el Estado no financia",
@@ -179,66 +699,6 @@
    "url": "https://www.ciperchile.cl/2026/12/20/antes-de-postular-a-estudiar-pedagogia-una-carrera-que-el-estado-no-financia/?utm_source=rss&utm_medium=rss&utm_campaign=antes-de-postular-a-estudiar-pedagogia-una-carrera-que-el-estado-no-financia",
    "date": "2026-12-20T12:32:12+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "feba09cf3867",
-   "source": "Al Jazeera",
-   "title": "Algerian goalkeeper praised for helping collapsed opponent",
-   "description": "Algerian goalkeeper praised for helping collapsed opponent",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
-   "date": "2026-12-20T12:31:29+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "70298a0fc7bd",
-   "source": "Radio Cooperativa",
-   "title": "Ministro Schalper: \"Tenemos que revisar las 40 horas\"",
-   "description": "El nuevo ministro del Trabajo, Diego Schalper (RN), adelantó las directrices de lo que será su gestión al mando de la cartera en medio del crítico desempleo del 10% que aqueja al país y, entre otras medidas, consideró que \"hay que revisar\" la Ley de 40 Horas laborales. En una ent",
-   "url": "https://www.cooperativa.cl/noticias/pais/trabajo/ministro-schalper-tenemos-que-revisar-las-40-horas/2026-12-20/091538.html",
-   "date": "2026-12-20T12:15:38+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "95ee512cfc47",
-   "source": "Radio Cooperativa",
-   "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
-   "description": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \" el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\" . Entrevistado por La Tercera , el exmilitante DC afirmó que el Gobierno de José Antonio Kast \"es el responsab",
-   "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
-   "date": "2026-12-20T12:08:58+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "c81a0e99b1e5",
-   "source": "Al Jazeera",
-   "title": "How severe is Iran’s energy crisis as winter sets in?",
-   "description": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-   "date": "2026-12-20T12:08:06+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "f3a1afa2f8e7",
-   "source": "The Guardian",
-   "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
-   "description": "Janette Rosing amassed large collection that chronicles familiar townscapes before a wave of technological change The images are haunting and lovely: fishing harbours crammed with sailing boats, beaches being explored by the first of the British seaside visitors, characterful tow",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
-   "date": "2026-12-20T12:00:10+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "72e2254a4a09",
-   "source": "The Guardian",
-   "title": "How long can organisations keep your data, and should you be concerned?",
-   "description": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to d",
-   "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-   "date": "2026-12-20T12:00:05+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -262,16 +722,6 @@
    "type": "Prensa"
   },
   {
-   "id": "520b23bf37b9",
-   "source": "Ex-Ante",
-   "title": "Diego Schalper, el invitado de piedra. Por Beatriz Veneta",
-   "description": "A Schalper lo criaron para Presidente, lo retaron por incómodo y ahora lo premiaron con un ministerio dos días después de haber azuzado una rebelión… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/opinion/diego-schalper-el-invitado-de-piedra-veneta/",
-   "date": "2026-12-20T11:44:53+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "88d0fd54d058",
    "source": "Ex-Ante",
    "title": "Pepe Auth: “El poder de Quiroz se ha debilitado básicamente porque sus pronósticos no han resultado hasta ahora”",
@@ -292,36 +742,6 @@
    "type": "Prensa"
   },
   {
-   "id": "11b441719c7a",
-   "source": "Al Jazeera",
-   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "description": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-   "date": "2026-12-20T11:22:57+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "efd92987aad6",
-   "source": "Al Jazeera",
-   "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-   "description": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-   "date": "2026-12-20T11:22:43+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "864f2199cd92",
-   "source": "Radio Cooperativa",
-   "title": "EE.UU. reconoció inmunidad judicial de Delcy Rodríguez \"mientras permanezca en el cargo\"",
-   "description": "El gobierno del presidente Donald Trump reconoció la inmunidad de la presidenta encargada de Venezuela, Delcy Rodríguez, en \"todas\" las demandas ante los tribunales estadounidenses y \"mientras permanezca en el cargo\", según documentos de un caso por torturas presentado ante un tr",
-   "url": "https://www.cooperativa.cl/noticias/mundo/ee-uu/ee-uu-reconocio-inmunidad-judicial-de-delcy-rodriguez-mientras/2026-12-20/081824.html",
-   "date": "2026-12-20T11:18:24+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
    "id": "0d4656c041a0",
    "source": "Ex-Ante",
    "title": "Diego Schalper: “Creo que las 40 horas las tenemos que revisar”",
@@ -332,23 +752,23 @@
    "type": "Prensa"
   },
   {
-   "id": "1d48dbb539b3",
+   "id": "98d9e4abb5ca",
    "source": "Ex-Ante",
-   "title": "¿Será invadida Cuba?",
-   "description": "La necesidad de cambios en Cuba es absoluta. Pero, ese cambio no puede concebirse como si los cubanos ya no contaran, y solo pudieran ser… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/opinion/munoz-riveros-sera-invadida-cuba/",
-   "date": "2026-12-20T11:08:37+00:00",
-   "category": "América Latina",
+   "title": "Kast prepara segunda ronda del cambio de gabinete: Saldría Lincolao y el MOP tendrá ministro propio",
+   "description": "En el Gobierno afirman que el próximo ajuste será en enero, con dos movimientos prácticamente definidos: la salida de la ministra de Ciencia y un… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/politica/kast-nuevo-cambio-gabinete-lincolao-mop/",
+   "date": "2026-12-20T11:17:31+00:00",
+   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
-   "id": "0ac1d362a975",
-   "source": "The Guardian",
-   "title": "No 10 tries to find source of briefing against king in House of Lords row",
-   "description": "Anonymous government sources were quoted as saying concerns apparently raised by ‘unelected monarch’ might not be ‘the best look’ Downing Street is working to find the source of an anonymous briefing about the king as an “unelected monarch” defending “unelected peers”, after a ro",
-   "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
-   "date": "2026-12-20T11:07:07+00:00",
-   "category": "Relaciones internacionales y geopolítica",
+   "id": "f07e28fbf2f6",
+   "source": "Ex-Ante",
+   "title": "El correo de la testigo clave que alertó de la trama que tiene como imputado a Iván Poduje",
+   "description": "El 14 de abril, una supervisora de obras del Serviu -quien hoy es testigo clave en la causa contra el exministro Poduje- envió un correo… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/nacional/el-correo-de-la-testigo-clave-trama-poduje/",
+   "date": "2026-12-20T11:15:23+00:00",
+   "category": "",
    "type": "Prensa"
   },
   {
@@ -362,56 +782,6 @@
    "type": "Prensa"
   },
   {
-   "id": "dfcbe1c10015",
-   "source": "The Guardian",
-   "title": "Animal health regulator refused to visit salmon farms where 2.6m fish died",
-   "description": "Disease deaths at Highlands facilities were repeatedly ruled ‘not welfare’ issue by Animal and Plant Health Agency Animal welfare campaigners have criticised a regulator for repeatedly ruling that inspections were unnecessary at two Scottish salmon farms where more than 2.6 milli",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died",
-   "date": "2026-12-20T11:00:04+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "bc8d0d22a1e3",
-   "source": "The Guardian",
-   "title": "Health experts issue Christmas warning after early start to UK flu season",
-   "description": "People urged to get vaccinated to protect those at most risk and to reduce severity of disease When Nick Brown agreed to be Santa at a local UK primary school, he expected to be the one handing out gifts. But it seems he received something in return: three days later he had sympt",
-   "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
-   "date": "2026-12-20T11:00:03+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "8dd4f7a29ef9",
-   "source": "Al Jazeera",
-   "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-   "description": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-   "date": "2026-12-20T10:59:25+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "b9e52a79926a",
-   "source": "Al Jazeera",
-   "title": "Pakistan and India summon diplomats over border incident",
-   "description": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-   "date": "2026-12-20T10:38:22+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "57a3d70b9db5",
-   "source": "Al Jazeera",
-   "title": "JD Vance booed and heckled at conservative conference in Arizona",
-   "description": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-   "date": "2026-12-20T10:34:46+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "c158cfad5086",
    "source": "Deutsche Welle",
    "title": "Cómo Viktor Orbán logró crear una red de vigilancia estatal en Hungría",
@@ -419,26 +789,6 @@
    "url": "https://www.dw.com/es/cómo-viktor-orbán-logró-crear-una-red-de-vigilancia-estatal-en-hungría/a-80267116?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-20T10:07:00+00:00",
    "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "d52d39c50272",
-   "source": "Al Jazeera",
-   "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-   "description": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-   "date": "2026-12-20T10:05:09+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "13826222802c",
-   "source": "Al Jazeera",
-   "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-   "description": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
-   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-   "date": "2026-12-20T10:01:03+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -462,76 +812,6 @@
    "type": "Prensa"
   },
   {
-   "id": "5eda899d409d",
-   "source": "Al Jazeera",
-   "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-   "description": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-   "date": "2026-12-20T09:38:58+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "f415fff0729b",
-   "source": "Al Jazeera",
-   "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "description": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "date": "2026-12-20T09:24:33+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "fdba21dc354d",
-   "source": "Al Jazeera",
-   "title": "Belgian students protest police brutality and tuition fees",
-   "description": "Belgian students protest police brutality and tuition fees",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-   "date": "2026-12-20T09:20:18+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "1c643b5e762a",
-   "source": "Al Jazeera",
-   "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-   "description": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-   "date": "2026-12-20T09:18:24+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "754238262b38",
-   "source": "Al Jazeera",
-   "title": "Rhetoric vs reality: Israel’s new PR offensive",
-   "description": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
-   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
-   "date": "2026-12-20T09:08:59+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "6aaee9f9f685",
-   "source": "Al Jazeera",
-   "title": "Cyberattack hits Australia’s Home Affairs Department",
-   "description": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-   "date": "2026-12-20T09:04:55+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "0a40966e186c",
-   "source": "The Guardian",
-   "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-   "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturda",
-   "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-   "date": "2026-12-20T08:58:49+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "12ab84c6270c",
    "source": "Deutsche Welle",
    "title": "Ucrania lanza ataque con drones y misiles contra el puente de Kerch",
@@ -539,36 +819,6 @@
    "url": "https://www.dw.com/es/ucrania-lanza-ataque-con-drones-y-misiles-contra-el-puente-de-kerch/a-80267414?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-20T07:59:00+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "d1865c492d05",
-   "source": "Al Jazeera",
-   "title": "British universities can no longer take international students for granted",
-   "description": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-   "date": "2026-12-20T07:47:06+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "05f0aeb402c8",
-   "source": "Al Jazeera",
-   "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
-   "description": "Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history.",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
-   "date": "2026-12-20T07:43:34+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "9d80c8242ef5",
-   "source": "Al Jazeera",
-   "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
-   "description": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
-   "date": "2026-12-20T06:59:54+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -622,16 +872,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c6b49f57fc13",
-   "source": "Radio Cooperativa",
-   "title": "PDI de Temuco incautó fuegos artificiales desde un bus interprovincial en la Ruta 5 Sur",
-   "description": "La Brigada Antinarcóticos de la Policía de Investigaciones (PDI) de Temuco incautó diversos elementos pirotécnicos desde un bus interprovincial que transitaba por la Ruta 5 Sur, a la altura del peaje Púa, en la Región de La Araucanía. El procedimiento permitió detectar una infrac",
-   "url": "https://www.cooperativa.cl/noticias/pais/region-de-la-araucania/pdi-de-temuco-incauto-fuegos-artificiales-desde-un-bus-interprovincial/2026-12-20/003801.html",
-   "date": "2026-12-20T03:38:01+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "b0675bd3b9cb",
    "source": "The Guardian",
    "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
@@ -649,26 +889,6 @@
    "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
    "date": "2026-12-20T03:07:36+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "d472cfbc57de",
-   "source": "Río en Línea",
-   "title": "Prisión preventiva para imputado por violar a su suegra en Futrono",
-   "description": "Un hombre quedó en prisión preventiva, imputado por la violación de la madre de su pareja, en Futrono. De acuerdo con los antecedentes expuestos por la Fiscalía durante la audiencia de formalización de la investigación, el ataque sexual ocurrió al interior del domicilio de la víc",
-   "url": "https://www.rioenlinea.cl/prision-preventiva-para-imputado-por-violar-a-su-suegra-en-futrono/",
-   "date": "2026-12-20T02:51:09+00:00",
-   "category": "Regiones (Los Ríos)",
-   "type": "Prensa"
-  },
-  {
-   "id": "bdecbddf8767",
-   "source": "Radio Cooperativa",
-   "title": "Gobierno decretó emergencia agrícola en la Región Metropolitana por contaminación del río Mapocho",
-   "description": "El Gobierno decretó este sábado emergencia agrícola y alerta sanitaria en la totalidad de las comunas de la Región Metropolitana debido a un nuevo evento de contaminación en el río Mapocho , originado por desechos y descargas vinculadas a la situación ocurrida en Los Bronces . El",
-   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por/2026-12-19/233842.html",
-   "date": "2026-12-20T02:38:42+00:00",
-   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -692,16 +912,6 @@
    "type": "Prensa"
   },
   {
-   "id": "4a4d01a5abff",
-   "source": "Radio Cooperativa",
-   "title": "Sujeto fue baleado, apuñalado y arrojado desde un auto en Pedro Aguirre Cerda: murió",
-   "description": "Un hombre de 29 años fue asesinado tras ser baleado y apuñalado este sábado en la capitalina comuna de Pedro Aguirre Cerda. De acuerdo con la información preliminar entregada por Carabineros, la víctima fue trasladada en un vehículo hasta ese sector y arrojada maniatada cuando ya",
-   "url": "https://www.cooperativa.cl/noticias/pais/policial/homicidios/sujeto-fue-baleado-apunalado-y-arrojado-desde-un-auto-en-pedro-aguirre/2026-12-19/231457.html",
-   "date": "2026-12-20T02:14:57+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "9c5b5558d167",
    "source": "France 24",
    "title": "China cancela proyección de la tercera película de 'Dune' por vestuario inspirado en el Dalai Lama",
@@ -709,16 +919,6 @@
    "url": "https://www.france24.com/es/video/20261220-china-cancela-proyecci%C3%B3n-de-la-tercera-pel%C3%ADcula-de-dune-por-vestuario-inspirado-en-el-dalai-lama",
    "date": "2026-12-20T02:09:35+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "5c620b6e2207",
-   "source": "Radio Cooperativa",
-   "title": "China rechazó sanciones de EE.UU. contra empresas que importan paneles solares a Cuba",
-   "description": "El embajador de China en Cuba , Hua Xin , afirmó este sábado que su país \"se opone firmemente\" a las sanciones de Estados Unidos a empresas de la nación asiática vinculadas con Cuba y \"adoptará todas las medidas necesarias para proteger los derechos e intereses legítimos\". \" ¡La ",
-   "url": "https://www.cooperativa.cl/noticias/mundo/cuba/relaciones-exteriores/china-rechazo-sanciones-de-ee-uu-contra-empresas-que-importan-paneles/2026-12-19/225100.html",
-   "date": "2026-12-20T01:51:00+00:00",
-   "category": "Empresas y mercados",
    "type": "Prensa"
   },
   {
@@ -755,20 +955,10 @@
    "id": "0d8db83ce3c4",
    "source": "France 24",
    "title": "Netanyahu pide derrocar a Eisenkot, mientras siguen los ataques israelíes en Gaza",
-   "description": "Miles de personas protestaron este sábado 19 de diciembre en Tel Aviv contra el nuevo gobierno israelí de Gadi Eisenkot, en medio de incitaciones de su predecesor a poner fin a una administración a la que ha calificado de \"partidaria del terrorismo\". En Gaza, sin embargo, poco ha",
+   "description": "Miles de personas protestaron el sábado 19 de diciembre en Tel Aviv contra el nuevo gobierno israelí de Gadi Eisenkot, en medio de incitaciones de su predecesor a poner fin a una administración a la que ha calificado de \"partidaria del terrorismo\". En Gaza, sin embargo, poco ha c",
    "url": "https://www.france24.com/es/medio-oriente/20261220-netanyahu-pide-derrocar-a-eisenkot-mientras-siguen-los-ataques-israel%C3%ADes-en-gaza",
    "date": "2026-12-20T01:17:07+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "ce6200903ae7",
-   "source": "Radio Cooperativa",
-   "title": "Melania Trump negó tener vínculos comprometedores en los archivos de Jeffrey Epstein",
-   "description": "La primera dama de Estados Unidos , Melania Trump , negó este sábado que los archivos del pederasta Jeffrey Epstein contengan información \"vergonzosa\" sobre ella y que esa sea la razón por la que el presidente Donald Trump buscaba vetar la ley que obliga a revelarlos , como alega",
-   "url": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/melania-trump-nego-tener-vinculos-comprometedores-en-los-archivos-de/2026-12-19/220833.html",
-   "date": "2026-12-20T01:08:33+00:00",
-   "category": "Estados Unidos y Canadá",
    "type": "Prensa"
   },
   {
@@ -778,16 +968,6 @@
    "description": "El ex primer ministro israelí advirtió que seguirá luchando \"en la Knéset (Parlamento), en las calles y en todas partes\".",
    "url": "https://www.dw.com/es/enfrentamientos-en-marcha-pro-netanyahu-dejan-29-policías-heridos/a-80267211?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-20T00:58:00+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "1be4cdbed02b",
-   "source": "Radio Cooperativa",
-   "title": "Viña del Mar alcanzó los 55 vehículos de seguridad pública y consolidó su plan de televigilancia",
-   "description": "El Municipio de Viña del Mar alcanzó un total de 55 vehículos destinados a labores de prevención , fiscalización y recuperación del espacio público , tras sumar casi 40 nuevas camionetas de última generación a la flota que opera de manera permanente en la comuna. La alcaldesa Mac",
-   "url": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/vina-del-mar-alcanzo-los-55-vehiculos-de-seguridad-publica-y-consolido/2026-12-19/214950.html",
-   "date": "2026-12-20T00:49:50+00:00",
    "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
@@ -809,46 +989,6 @@
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-qu%C3%A9-se-sabe-sobre-el-ataque-estadounidense-contra-una-lancha-en-el-pac%C3%ADfico-que-dej%C3%B3-tres-sobrevivientes",
    "date": "2026-12-20T00:36:46+00:00",
    "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "f954ab688115",
-   "source": "Ex-Ante",
-   "title": "Los Bronces: Quién es quién en la crisis por las descargas de Anglo American que contaminaron el río Mapocho",
-   "description": "La contaminación del río Mapocho por las descargas de Los Bronces abrió una crisis para Anglo American, que enfrenta la paralización de las faenas mineras… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/negocios/minero-mapocho-los-bronces-anglo-american/",
-   "date": "2026-12-20T00:15:42+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "6ab3cc7ad09e",
-   "source": "Ex-Ante",
-   "title": "Danstar: las gestiones reservadas de Cancillería y su plan B ante el próximo zarpe del buque a las Malvinas",
-   "description": "Tras una serie de conversaciones entre los cancilleres Francisco Pérez Mackenna y Pablo Quirno, en el gobierno chileno confían en que Argentina se limitará a… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/politica/danstar-plan-b-zarpe-malvinas/",
-   "date": "2026-12-20T00:10:44+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "f07e28fbf2f6",
-   "source": "Ex-Ante",
-   "title": "El correo de la testigo clave que alertó de la trama que tiene como imputado a Iván Poduje",
-   "description": "El 14 de abril, una supervisora de obras del Serviu -quien hoy es testigo clave en la causa contra el exministro Poduje- envió un correo… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/nacional/el-correo-de-la-testigo-clave-trama-poduje/",
-   "date": "2026-12-20T00:05:23+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "d8f862229f29",
-   "source": "The Guardian",
-   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-   "description": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even ",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-   "date": "2026-12-19T23:43:01+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -912,16 +1052,6 @@
    "type": "Prensa"
   },
   {
-   "id": "73270fd5abcc",
-   "source": "Deutsche Welle",
-   "title": "Medios: EE.UU. apunta a agentes rusos por explosiones en Serbia",
-   "description": "Se desconocen las causas del incidente en una fábrica de explosivos que arrasó la localidad de Baric. Los investigadores no descartan ninguna hipótesis, incluido el sabotaje.",
-   "url": "https://www.dw.com/es/medios-ee-uu-apunta-a-agentes-rusos-por-explosiones-en-serbia/a-80267163?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-19T22:32:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "9722f9bc21d2",
    "source": "France 24",
    "title": "Juan Miguel Pérez: \"Cuba se encuentra en una vulnerabilidad inédita por los bloqueos de EE. UU.\"",
@@ -942,16 +1072,6 @@
    "type": "Prensa"
   },
   {
-   "id": "7c131395de2a",
-   "source": "Deutsche Welle",
-   "title": "Francia: autoridades cifran en 73.000 los participantes en protesta",
-   "description": "La última manifestación convocada en el país galo se desarrollo con incidentes aislados y con una concurrencia mucho menor a la que se vio desde que comenzaron las concentraciones.",
-   "url": "https://www.dw.com/es/francia-autoridades-cifran-en-73-000-los-participantes-en-protesta/a-80267056?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-19T21:33:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "8559f5357602",
    "source": "France 24",
    "title": "Hutíes de Yemen apuntan a “todos los puertos sauditas del Mar Rojo” en respuesta a un ataque en Ras Isa",
@@ -959,16 +1079,6 @@
    "url": "https://www.france24.com/es/medio-oriente/20261219-hut%C3%ADes-de-yemen-apuntan-a-todos-los-puertos-sauditas-del-mar-rojo-en-respuesta-a-un-ataque-en-ras-isa",
    "date": "2026-12-19T21:16:02+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "98d9e4abb5ca",
-   "source": "Ex-Ante",
-   "title": "Kast prepara segunda ronda del cambio de gabinete: Saldría Lincolao y el MOP tendrá ministro propio",
-   "description": "En el Gobierno afirman que el próximo ajuste será en enero, con dos movimientos prácticamente definidos: la salida de la ministra de Ciencia y un… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/politica/kast-nuevo-cambio-gabinete-lincolao-mop/",
-   "date": "2026-12-19T21:03:31+00:00",
-   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -1022,66 +1132,6 @@
    "type": "Prensa"
   },
   {
-   "id": "b592479b630b",
-   "source": "Deutsche Welle",
-   "title": "Rumania derriba dron que violó su espacio aéreo sobre el mar Negro",
-   "description": "F-16 rumanos y turcos fueron movilizados para neutralizar amenazas de aeronaves no tripuladas cerca de la frontera con Ucrania.",
-   "url": "https://www.dw.com/es/rumania-derriba-dron-que-violó-su-espacio-aéreo-sobre-el-mar-negro/a-80266988?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-19T18:19:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "edc07660162e",
-   "source": "France 24",
-   "title": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
-   "description": "",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-argentina-a-25-a%C3%B1os-del-corralito-la-desconfianza-bancaria-sigue-siendo-una-de-las-secuelas-de-la-crisis-de-2001",
-   "date": "2026-12-19T18:18:11+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "5ed7d6460eaf",
-   "source": "France 24",
-   "title": "Reino Unido: el rey Carlos III se pronuncia en el debate sobre la Cámara de los Lores",
-   "description": "El primer ministro británico, Andy Burnham, propone abolir la histórica Cámara de los Lores y sustituirla por un Senado electo que represente a las naciones y regiones del Reino Unido. La reforma, incluida en su plan de gobierno a diez años, enfrenta una fuerte oposición política",
-   "url": "https://www.france24.com/es/video/20261219-reino-unido-el-rey-carlos-iii-se-pronuncia-en-el-debate-sobre-la-c%C3%A1mara-de-los-lores",
-   "date": "2026-12-19T18:09:07+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "b52146b93e65",
-   "source": "France 24",
-   "title": "De Colombia a Ucrania: mujeres se entrenan para combatir contra Rusia",
-   "description": "Un grupo de mujeres latinoamericanas se prepara para combatir en las filas del Ejército ucraniano. Entre ellas hay colombianas que llegaron al país por motivos económicos o con la intención de apoyar a Ucrania frente a la invasión rusa. Las reclutas reciben entrenamiento en prime",
-   "url": "https://www.france24.com/es/video/20261219-de-colombia-a-ucrania-mujeres-se-entrenan-para-combatir-en-ucrania",
-   "date": "2026-12-19T16:53:44+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "e1f48ad99f2d",
-   "source": "France 24",
-   "title": "Haití: despiden a dos soldados salvadoreños mientras continúan los combates en Puerto Príncipe",
-   "description": "El Salvador continúa su ofensiva contra las pandillas en Carrefour, al suroeste de Puerto Príncipe, Haití. Mientras las familias despiden a los soldados fallecidos durante los combates, miles de civiles huyen de la violencia. El presidente Nayib Bukele asegura que la operación co",
-   "url": "https://www.france24.com/es/video/20261219-hait%C3%AD-despiden-a-dos-soldados-salvadore%C3%B1os-mientras-contin%C3%BAan-los-combates-en-puerto-pr%C3%ADncipe",
-   "date": "2026-12-19T16:51:56+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "d8aa3a9c1fd5",
-   "source": "France 24",
-   "title": "Estados Unidos: protestas en Los Ángeles contra la presencia del ICE en aeropuertos",
-   "description": "Cientos de manifestantes se concentraron en el aeropuerto de Los Ángeles para exigir la salida del Servicio de Inmigración y Control de Aduanas (ICE) de las terminales aéreas. En plena temporada de viajes por las fiestas de fin de año, organizaciones defensoras de los migrantes d",
-   "url": "https://www.france24.com/es/video/20261219-estados-unidos-protestas-en-los-%C3%A1ngeles-contra-la-presencia-del-ice-en-aeropuertos",
-   "date": "2026-12-19T16:49:29+00:00",
-   "category": "Sociedad",
-   "type": "Prensa"
-  },
-  {
    "id": "d533d0cb2501",
    "source": "Deutsche Welle",
    "title": "BUNDESLIGA: escuche el partido RB Leipzig vs. Borussia Dortmund",
@@ -1089,16 +1139,6 @@
    "url": "https://www.dw.com/es/bundesliga-escuche-el-partido-rb-leipzig-vs-borussia-dortmund/a-80266780?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-19T16:17:00+00:00",
    "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "51e9d2af8f92",
-   "source": "France 24",
-   "title": "Francia afronta una nueva jornada de protestas, entre temores por los desmanes del 17 de octubre",
-   "description": "",
-   "url": "https://www.france24.com/es/francia/20261219-francia-afronta-una-nueva-jornada-de-protestas-entre-temores-por-los-desmanes-del-17-de-octubre",
-   "date": "2026-12-19T16:07:06+00:00",
-   "category": "Europa",
    "type": "Prensa"
   },
   {
@@ -1232,16 +1272,6 @@
    "type": "Prensa"
   },
   {
-   "id": "5c8cacd90cc0",
-   "source": "Radio Cooperativa",
-   "title": "¿Cuándo y dónde ver a Arturo Vidal en la despedida de Carlos Tevez?",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Este domingo 20 de diciembre el exfutbolista argentino Carlos Tevez realizará su partido de despedida en La Bombonera, con el chileno Arturo Vidal presente en una velada llena de otras figuras mundiales. El evento \"Adiós Ap",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/internacional/cuando-y-donde-ver-a-arturo-vidal-en-la-despedida-de-carlos-tevez/2026-12-18/220541.html",
-   "date": "2026-12-19T01:05:41+00:00",
-   "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
    "id": "0e489ca79de2",
    "source": "BBC Mundo",
    "title": "Sentencian a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -1259,16 +1289,6 @@
    "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-18T22:39:19+00:00",
    "category": "Sociedad",
-   "type": "Prensa"
-  },
-  {
-   "id": "6f841b288a41",
-   "source": "Radio Cooperativa",
-   "title": "¿Cuándo y dónde ver la visita de Crystal Palace de Osorio a Sunderland por la Premier?",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Este domingo 20 de diciembre, el Crystal Palace del chileno Darío Osorio tendrá una importante visita a Sunderland por la fecha 16 de la Premier League Inglesa. El duelo en el Stadium of Light arrancará a las 11:00 horas de",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/cuando-y-donde-ver-la-visita-de-crystal-palace-de-osorio-a-sunderland/2026-12-18/182102.html",
-   "date": "2026-12-18T21:21:02+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -1712,16 +1732,6 @@
    "type": "Prensa"
   },
   {
-   "id": "3eca0b52029e",
-   "source": "BBC Mundo",
-   "title": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
-   "description": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio.",
-   "url": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-16T17:32:16+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
    "id": "b00605ac88da",
    "source": "The Guardian",
    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -1799,16 +1809,6 @@
    "url": "https://www.bbc.com/mundo/articles/cmrlgywpr3rxo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-16T11:54:40+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "d5e752d5a912",
-   "source": "CIPER Chile",
-   "title": "Codelco según Fontaine y Quiroz, o de la ignorancia de lo público",
-   "description": "La entrada Codelco según Fontaine y Quiroz, o de la ignorancia de lo público se publicó primero en CIPER Chile .",
-   "url": "https://www.ciperchile.cl/2026/12/16/codelco-segun-fontaine-y-quiroz-o-de-la-ignorancia-de-lo-publico/?utm_source=rss&utm_medium=rss&utm_campaign=codelco-segun-fontaine-y-quiroz-o-de-la-ignorancia-de-lo-publico",
-   "date": "2026-12-16T08:00:30+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -2230,6 +2230,16 @@
    "date": "2026-10-10T07:49:45+00:00",
    "category": "",
    "type": "Oficial"
+  },
+  {
+   "id": "dbbc4dc71f68",
+   "source": "Radio Cooperativa",
+   "title": "Cartelera de conciertos 2026 en Chile",
+   "description": "CONCIERTOS 2026 EN CHILE CONCIERTOS DICIEMBRE 2026 1 de diciembre - Dying Fetus - Club Blondie - Entradas 1 de diciembre - María Becerra - Santander Arena - Entradas 1 de diciembre - This Is Lorelei - Club Chocolate - Entradas 1 de diciembre - Cuarteto Austral & Amig@s - Teatro C",
+   "url": "https://www.cooperativa.cl/noticias/magazine/musica/shows-en-vivo/cartelera-de-conciertos-2026-en-chile/2025-12-01/082152.html",
+   "date": "2025-12-01T11:21:52+00:00",
+   "category": "",
+   "type": "Prensa"
   },
   {
    "id": "9745c15368a2",
