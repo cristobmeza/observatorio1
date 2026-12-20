@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:44:12.665138+00:00",
+ "updated": "2026-12-20T07:42:02.456990+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -69,7 +69,7 @@
   },
   "Agencia EFE": {
    "ok": false,
-   "err": "HTTP Error 500: Internal Server Error"
+   "err": "HTTP Error 403: Forbidden"
   },
   "Biblioteca del Congreso Nacional": {
    "ok": false,
@@ -94,7 +94,7 @@
   },
   "Banco Central de Chile": {
    "ok": false,
-   "err": "HTTP Error 404: "
+   "err": "mismatched tag: line 7, column 9"
   },
   "Instituto Nacional de Estadísticas": {
    "ok": false,
@@ -163,7 +163,7 @@
   },
   "Revista de Ciencia Política (UC)": {
    "ok": false,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 403: Forbidden"
   },
   "Chatham House": {
    "ok": false,
