@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:14:53.994455+00:00",
+ "updated": "2026-12-23T19:50:03.040686+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -157,9 +157,8 @@
    "err": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
   },
   "Estudios Públicos (CEP)": {
-   "ok": true,
-   "n": 10,
-   "url": "https://www.cepchile.cl/feed/"
+   "ok": false,
+   "err": "The read operation timed out"
   },
   "Revista de Ciencia Política (UC)": {
    "ok": false,
