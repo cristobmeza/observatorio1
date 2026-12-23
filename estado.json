@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:42:33.611404+00:00",
+ "updated": "2026-12-23T05:02:00.252649+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -12,8 +12,9 @@
    "url": "https://feeds.feedburner.com/radiobiobio/NNeJ"
   },
   "Radio Cooperativa": {
-   "ok": false,
-   "err": "not well-formed (invalid token): line 569, column 40"
+   "ok": true,
+   "n": 15,
+   "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml"
   },
   "El Mostrador": {
    "ok": false,
@@ -113,9 +114,8 @@
    "err": "HTTP Error 404: Not Found"
   },
   "Naciones Unidas": {
-   "ok": true,
-   "n": 30,
-   "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml"
+   "ok": false,
+   "err": "not well-formed (invalid token): line 1, column 0"
   },
   "Fondo Monetario Internacional": {
    "ok": false,
@@ -140,7 +140,7 @@
   },
   "Organización Mundial de la Salud": {
    "ok": false,
-   "err": "HTTP Error 500: Internal Server Error"
+   "err": "not well-formed (invalid token): line 3, column 347"
   },
   "Organismo Internacional de Energía Atómica": {
    "ok": false,
