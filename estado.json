@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:24:16.243860+00:00",
+ "updated": "2026-12-24T19:50:03.201020+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -44,12 +44,12 @@
   },
   "BBC Mundo": {
    "ok": true,
-   "n": 34,
+   "n": 35,
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml"
   },
   "Deutsche Welle": {
    "ok": true,
-   "n": 19,
+   "n": 20,
    "url": "https://rss.dw.com/xml/rss-sp-all"
   },
   "France 24": {
