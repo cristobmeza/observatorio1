@@ -1,6 +1,366 @@
 {
- "updated": "2026-12-26T17:26:43.675009+00:00",
+ "updated": "2026-12-26T21:29:21.359347+00:00",
  "items": [
+  {
+   "id": "e0381cccb8cb",
+   "source": "Deutsche Welle",
+   "title": "Nigeria: 20 muertos en estampida durante reparto navideño de alimentos",
+   "description": "La tragedia ocurrió en el estado de Bauchi, un día después de que otra estampida dejara 19 muertos en el sur del país. Las autoridades suspendieron el evento y abrieron una investigación.",
+   "url": "https://www.dw.com/es/nigeria-20-muertos-en-estampida-durante-reparto-navideño-de-alimentos/a-80299363?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-26T21:18:00+00:00",
+   "category": "África",
+   "type": "Prensa"
+  },
+  {
+   "id": "db934ff788de",
+   "source": "France 24",
+   "title": "Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut",
+   "description": "",
+   "url": "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut",
+   "date": "2026-12-26T20:56:40+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "8ab80202d32d",
+   "source": "Radio Cooperativa",
+   "title": "EE.UU.: Hombre asesinó a puñaladas a su esposa y tres de sus hijos",
+   "description": "Un hombre presuntamente asesinó este sábado a puñaladas a su esposa y tres de sus hijos en Florida (Estados Unidos) y después intentó suicidarse , según informó la policía. El sospechoso y otros dos menores que sobrevivieron al ataque fueron hospitalizados con heridas graves, en ",
+   "url": "https://www.cooperativa.cl/noticias/mundo/ee-uu/sucesos/ee-uu-hombre-asesino-a-punaladas-a-su-esposa-y-tres-de-sus-hijos/2026-12-26/175300.html",
+   "date": "2026-12-26T20:53:00+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "94fc72387f5e",
+   "source": "Al Jazeera",
+   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "description": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+   "date": "2026-12-26T20:47:28+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "2d5ea4db4413",
+   "source": "Ex-Ante",
+   "title": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
+   "description": "La minera nacida en Sudáfrica Anglo American llegó a Chile en 1980, y desde entonces amplió su presencia con adquisiciones, participaciones en grandes yacimientos y… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
+   "date": "2026-12-26T20:40:45+00:00",
+   "category": "Economía nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "a9ba82e500e7",
+   "source": "Ex-Ante",
+   "title": "Héctor Soto sobre Clint Eastwood: “Su gran legado es el rescate del cine clásico”",
+   "description": "El crítico de cine Héctor Soto analiza la trayectoria del actor y director estadounidense Clint Eastwood, que murió el martes, su relación con el western,… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/cultura/hector-soto-clint-eastwood-legado-cine/",
+   "date": "2026-12-26T20:39:37+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "247baec5c73f",
+   "source": "Radio Cooperativa",
+   "title": "\"Todo Menos Fantasmas\": Director de \"Obsesión\" presentó su nueva película",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/magazine/cine/todo-menos-fantasmas-director-de-obsesion-presento-su-nueva/2026-12-26/172301.html",
+   "date": "2026-12-26T20:23:01+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "2498e42da72d",
+   "source": "Al Jazeera",
+   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "description": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "date": "2026-12-26T20:22:46+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "9d0e76eee423",
+   "source": "France 24",
+   "title": "Cuba, bajo presión: ¿qué significan los movimientos militares de EE. UU.?",
+   "description": "Cuba sigue en la mira de la región y del mundo ante la creciente incertidumbre por movimientos y declaraciones que apuntan a una eventual operación militar de Estados Unidos contra la isla y sus líderes. ¿Qué significan los despliegues por mar y aire? Lo analizamos con Alex Crowt",
+   "url": "https://www.france24.com/es/video/20261226-cuba-bajo-presi%C3%B3n-qu%C3%A9-significan-los-movimientos-militares-de-ee-uu",
+   "date": "2026-12-26T20:20:31+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "fcb2dd6d5c49",
+   "source": "France 24",
+   "title": "El fenómeno de El Niño golpea a Paraguay y Ecuador con fuertes lluvias",
+   "description": "Las fuertes tormentas siguen afectando a América Latina. En Paraguay, las lluvias no solo generaron inundaciones, sino que también provocaron el desbordamiento de ríos y arroyos. Ante el riesgo de nuevas inundaciones, el Gobierno de Pedro Alliana instó a los habitantes de Alberdi",
+   "url": "https://www.france24.com/es/video/20261226-el-fen%C3%B3meno-de-el-ni%C3%B1o-golpea-a-paraguay-y-ecuador-con-fuertes-lluvias",
+   "date": "2026-12-26T20:19:47+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "eabc00bc0617",
+   "source": "Radio Cooperativa",
+   "title": "Representante de Falcón confirmó fichaje en Everton: Ya firmó, él va donde tenga trabajo",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Gerardo Arias, representante del zaguero Maximiliano Falcón, confirmó a Cooperativa Deportes que está sellado su regreso a Chile como nuevo refuerzo de Everton , tras algún sondeo desde Colo Colo buscando al uruguayo. El ag",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/representante-de-falcon-confirmo-fichaje-en-everton-ya-firmo-el-va/2026-12-26/171358.html",
+   "date": "2026-12-26T20:13:58+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "de833e5a14e6",
+   "source": "Radio Cooperativa",
+   "title": "\"El tiempo pasa y Chile acecha\": Prensa española alertó a Betis por demora en renovar a Pellegrini",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La incertidumbre respecto al futuro de Manuel Pellegrini en Real Betis sigue escalando en España, donde la prensa especializada advirtió que la Roja —que por estos días mantuvo una reunión con el entrenador mediante su gere",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/manuel-pellegrini/el-tiempo-pasa-y-chile-acecha-prensa-espanola-alerto-a-betis-por/2026-12-26/171325.html",
+   "date": "2026-12-26T20:13:25+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "de1d78676f34",
+   "source": "France 24",
+   "title": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
+   "description": "El espacio aéreo polaco fue violado por un dron ruso el sábado, según informó el Ejército polaco en una publicación en X.",
+   "url": "https://www.france24.com/es/europa/20261226-polonia-afirma-que-un-dron-ruso-viol%C3%B3-su-espacio-a%C3%A9reo",
+   "date": "2026-12-26T19:56:06+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "7ac65d1580b4",
+   "source": "Radio Cooperativa",
+   "title": "Revelan que Daniela Nicolás se querelló contra su exesposo por violencia intrafamiliar",
+   "description": "Tras confirmarse el término del matrimonio de Daniela Nicolás y Matías Keeffe Delgado , se reveló que la exMiss Chile interpuso esta semana una querella en contra de su exesposo por \"maltrato habitual y lesiones menos graves en contexto de violencia intrafamiliar\" . De acuerdo co",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/revelan-que-daniela-nicolas-se-querello-contra-su-exesposo-por-violencia/2026-12-26/165517.html",
+   "date": "2026-12-26T19:55:17+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "1aa20ced9801",
+   "source": "Radio Cooperativa",
+   "title": "Senapred declaró alerta roja en Marchigüe por incendio forestal",
+   "description": "El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) declaró este sábado alerta roja en la comuna de Marchigüe (Región de O'Higgins) por un incendio forestal . El siniestro afecta preliminarmente ocho hectáreas y se desarrolla en el sector Cancha Los Olivos, i",
+   "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/incendios-forestales/senapred-declaro-alerta-roja-en-marchigue-por-incendio-forestal/2026-12-26/164345.html",
+   "date": "2026-12-26T19:43:45+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "e6bb0d0af622",
+   "source": "Radio Cooperativa",
+   "title": "Incendio destruyó vivienda en el cerro Alegre de Valparaíso",
+   "description": "Una vivienda de construcción liviana sufrió pérdida total tras un incendio registrado este sábado en la calle William Lyon , en el cerro Alegre de Valparaíso . Pese al riesgo de que el fuego alcanzara propiedades vecinas, la respuesta de Bomberos evitó que otras edificaciones res",
+   "url": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/incendio-destruyo-vivienda-en-el-cerro-alegre-de-valparaiso/2026-12-26/163755.html",
+   "date": "2026-12-26T19:37:55+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "ca500e261950",
+   "source": "Al Jazeera",
+   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "description": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "date": "2026-12-26T19:31:34+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "27f5a4ffbb64",
+   "source": "Radio Cooperativa",
+   "title": "Liverpool se enredó frente a Hull City en el \"Boxing Day\" y se alejó de la pelea por el liderato",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/liverpool-se-enredo-frente-a-hull-city-en-el-boxing-day-y-se-alejo-de/2026-12-26/162951.html",
+   "date": "2026-12-26T19:29:51+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "7865f0194cc7",
+   "source": "Radio Cooperativa",
+   "title": "Hilary Swank se convirtió en madre por tercera vez a sus 52 años",
+   "description": "La actriz estadounidense Hilary Swank, de 52 años, anunció en Instagram el nacimiento de su tercer hijo , al que calificó como el \"mejor regalo de Navidad\" . \"Por fin en casa\" , escribió la intérprete junto a una fotografía en blanco y negro en la que aparece tumbada en una cama ",
+   "url": "https://www.cooperativa.cl/noticias/magazine/cine/hilary-swank-se-convirtio-en-madre-por-tercera-vez-a-sus-52-anos/2026-12-26/162537.html",
+   "date": "2026-12-26T19:25:37+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "4c1a0a4816ff",
+   "source": "France 24",
+   "title": "Guerra en Ucrania: Rusia ataca Kiev una hora después de que terminara la tregua navideña",
+   "description": "Menos de una hora después de que finalizara la tregua de Navidad entre Ucrania y Rusia, el viernes por la noche, la capital ucraniana fue alcanzada por misiles que, según las autoridades, causaron daños en centrales eléctricas, la red eléctrica y una estación de bombeo. Según el ",
+   "url": "https://www.france24.com/es/video/20261226-guerra-en-ucrania-rusia-ataca-kiev-una-hora-despu%C3%A9s-de-que-terminara-la-tregua-navide%C3%B1a",
+   "date": "2026-12-26T19:24:56+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "726e6db27129",
+   "source": "France 24",
+   "title": "Tensión en Bangladesh por el posible regreso de Sheikh Hasina",
+   "description": "La tensión en Bangladesh crece por el posible regreso de la ex primera ministra Sheikh Hasina el próximo 27 de diciembre. Sus partidarios han protagonizados fuertes protestas en la frontera con India, reavivando el temor de que vuelva la violencia de las protestas que derrocaron ",
+   "url": "https://www.france24.com/es/video/20261226-tensi%C3%B3n-en-bangladesh-por-el-posible-regreso-de-sheikh-hasina",
+   "date": "2026-12-26T19:22:35+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "0e1dd6442b0b",
+   "source": "Radio Cooperativa",
+   "title": "Cocaína y ketamina incautadas: PDI desbarató punto de venta de drogas en Padre Hurtado",
+   "description": "La Policía de Investigaciones (PDI) desbarató un punto de venta de drogas en la capitalina comuna de Padre Hurtado; procedimiento que implicó la detención de dos sujetos y el decomiso de al menos 132 dosis de cocaína base , 15,58 gramos de ketamina y 160 mil pesos en efectivo. El",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/drogas/cocaina-y-ketamina-incautadas-pdi-desbarato-punto-de-venta-de-drogas-en/2026-12-26/161912.html",
+   "date": "2026-12-26T19:19:12+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "de29cb674453",
+   "source": "Radio Cooperativa",
+   "title": "\"Detrás del muro\" se ríe del incómodo punto de prensa sobre crisis en el Mapocho",
+   "description": "El programa de humor \"Detrás del Muro\" de Mega sacó aplausos con su parodia del incómodo silencio del Gobierno en un punto de prensa sobre la catástrofe ambiental que afecta al río Mapocho por los sucesivos derrames de material contaminado por parte de la mina Los Bronces. Aquel ",
+   "url": "https://www.cooperativa.cl/noticias/magazine/humor/detras-del-muro-se-rie-del-incomodo-punto-de-prensa-sobre-crisis-en-el/2026-12-26/161704.html",
+   "date": "2026-12-26T19:17:04+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "26b7b5840277",
+   "source": "Radio Cooperativa",
+   "title": "Gobierno inspeccionó tranque Pérez Caldera durante pruebas clave por emergencia ambiental",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-inspecciono-tranque-perez-caldera-durante-pruebas-clave-por/2026-12-26/161509.html",
+   "date": "2026-12-26T19:15:09+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "3874fc0ee170",
+   "source": "Radio Cooperativa",
+   "title": "Líder de la barra de Independiente vinculado a incidentes ante la U fue detenido en Argentina",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Mario Alberto Nadalich , líder de la barra brava de Independiente de Avellaneda, fue detenido este viernes en Argentina junto a otros cinco integrantes de la agrupación tras una serie de allanamientos vinculados a una causa",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/barras-bravas/lider-de-la-barra-de-independiente-vinculado-a-incidentes-ante-la-u-fue/2026-12-26/161114.html",
+   "date": "2026-12-26T19:11:14+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "c456d33a3149",
+   "source": "Radio Cooperativa",
+   "title": "La UC cerró un acuerdo para el préstamo de Vicente Reyes desde Norwich City",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes En un nuevo movimiento de cara al 2027, Universidad Católica dejó todo listo para sumar al arquero Vicente Reyes como refuerzo, directamente desde el fútbol inglés . Como informamos en Cooperativa Deportes , durante las últ",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/la-uc-cerro-un-acuerdo-para-el-prestamo-de-vicente-reyes-desde-norwich/2026-12-26/160953.html",
+   "date": "2026-12-26T19:09:53+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "648c95b8ff7f",
+   "source": "Al Jazeera",
+   "title": "Can the US block China’s access to AI chips?",
+   "description": "Trump says he will sign a bill tightening export controls.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "date": "2026-12-26T19:04:00+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "05e48d85319a",
+   "source": "France 24",
+   "title": "Emergencia en Paraguay: miles de afectados en Asunción por la crecida histórica del río Paraguay",
+   "description": "Las lluvias por El Niño han sido mortales en Paraguay y han afectado a miles de personas. El pasado 25 de diciembre las autoridades registraron una crecida histórica del río Paraguay, que pasa por el puerto de Asunción, al alcanzar los 9,03 metros, superando la marca de 9,01 de 1",
+   "url": "https://www.france24.com/es/video/20261226-emergencia-en-paraguay-miles-de-afectados-en-asunci%C3%B3n-por-la-crecida-hist%C3%B3rica-del-r%C3%ADo-paraguay",
+   "date": "2026-12-26T19:01:28+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "bb4621dcdb25",
+   "source": "France 24",
+   "title": "Luto en Brasil: 14 adultos mayores fallecidos tras un incendio en una casa de retiro",
+   "description": "",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-luto-en-brasil-14-adultos-mayores-fallecidos-tras-un-incendio-en-una-casa-de-retiro",
+   "date": "2026-12-26T18:50:12+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "46658c542105",
+   "source": "Ex-Ante",
+   "title": "Cómo la prensa británica ha abordado la crisis de Los Bronces y Anglo American",
+   "description": "Los medios ingleses han seguido de cerca la crisis desatada tras las descargas efectuadas por la mina al río Mapocho. La cobertura ha mencionado tanto… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/internacional/prensa-inglesa-crisis-anglo-american/",
+   "date": "2026-12-26T18:44:19+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "805d3e43817b",
+   "source": "Al Jazeera",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "date": "2026-12-26T18:44:12+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "fc52b082a878",
+   "source": "BBC Mundo",
+   "title": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
+   "description": "Lo que hoy es un clásico navideño tuvo una recepción decepcionante en la taquilla y hasta estuvo en la mira de las autoridades por su supuesto mensaje \"antiamericano\" y \"comunista\".",
+   "url": "https://www.bbc.com/mundo/articles/cqy0e6z64ln6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T18:41:51+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "7b8f9b7af49f",
+   "source": "Radio Cooperativa",
+   "title": "\"Mal año para Chile y el Gobierno\": El balance de expertos y de la oposición al 2026 de Kast",
+   "description": "\"Un mal año para el Gobierno y también para Chile\" . Esa frase resume el diagnóstico que tanto expertos como la oposición realizaron a los nueve meses y medio de mandato del Gobierno del Presidente José Antonio Kast , cuyo 2026 cerrará con baja popularidad en las encuestas y desc",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/mal-ano-para-chile-y-el-gobierno-el-balance-de-expertos-y-de-la/2026-12-26/150130.html",
+   "date": "2026-12-26T18:01:30+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
+   "id": "ead73c526d10",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "description": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "date": "2026-12-26T17:54:47+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "55c0c324ff11",
+   "source": "France 24",
+   "title": "'Emily in Paris': ¿qué repercusiones económicas y culturales ha tenido para Francia?",
+   "description": "Emily, la parisina más americana, vuelve con una sexta y última temporada. Desde su estreno en 2020, la serie se ha convertido en un éxito mundial. Con sus clichés y sus coloridos atuendos, Emily ha transformado el V distrito de París y ha impulsado el comercio local. La serie ta",
+   "url": "https://www.france24.com/es/programas/francia-en-foco/20261226-emily-in-paris-qu%C3%A9-repercusiones-econ%C3%B3micas-y-culturales-ha-tenido-para-francia",
+   "date": "2026-12-26T17:46:00+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "4d2487df3d52",
+   "source": "Al Jazeera",
+   "title": "Peruvians fight on Christmas Day to settle disputes",
+   "description": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+   "date": "2026-12-26T17:24:30+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
   {
    "id": "c1e7458ee335",
    "source": "Deutsche Welle",
@@ -12,23 +372,23 @@
    "type": "Prensa"
   },
   {
-   "id": "985db66e64eb",
-   "source": "Radio Cooperativa",
-   "title": "Zampedri descartó el retiro en la UC: \"Mientras el físico me dé, voy a seguir jugando\"",
-   "description": "Fernando Zampedri , capitán y goleador histórico de Universidad Católica, descartó de plano la opción de retirarse de la actividad tras consagrarse heptagoleador del torneo local con 30 anotaciones en la Liga de Primera y otros 10 en otras competiciones, y remarcó sus intenciones",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/zampedri-descarto-el-retiro-en-la-uc-mientras-el-fisico-me-de-voy-a/2026-12-26/141239.html",
-   "date": "2026-12-26T17:12:39+00:00",
-   "category": "",
+   "id": "044ffc70fbf1",
+   "source": "France 24",
+   "title": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
+   "description": "",
+   "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
+   "date": "2026-12-26T17:10:49+00:00",
+   "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
-   "id": "719cd20a1edd",
-   "source": "Radio Cooperativa",
-   "title": "Universidad Católica avanza con fuerza por el fichaje de chileno que milita en la MLS",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Universidad Católica continúa estructurando su plantel tras una discreta temporada sin títulos ni clasificación a la Copa Libertadores —debiendo disputar la fase previa de la Copa Sudamericana— y estaría encaminado a reforz",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-catolica/universidad-catolica-avanza-con-fuerza-por-el-fichaje-de-chileno-que/2026-12-26/140905.html",
-   "date": "2026-12-26T17:09:05+00:00",
-   "category": "",
+   "id": "e7f0eefffdc7",
+   "source": "France 24",
+   "title": "Rumania frente a la 'guerra híbrida' rusa: Bucarest en primera línea",
+   "description": "Rumania es especialmente vulnerable ante las amenazas rusas de 'guerra híbrida'. El país ocupa una posición estratégica en el flanco oriental de la OTAN: comparte 600 kilómetros de frontera con Ucrania y acoge a 3.500 soldados de la alianza. Además, se está construyendo la mayor ",
+   "url": "https://www.france24.com/es/programas/en-foco/20261226-rumania-frente-a-la-guerra-h%C3%ADbrida-rusa-bucarest-en-primera-l%C3%ADnea",
+   "date": "2026-12-26T17:05:22+00:00",
+   "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
@@ -49,16 +409,6 @@
    "url": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-26T17:01:53+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "044ffc70fbf1",
-   "source": "France 24",
-   "title": "Ucrania: un muerto y miles de edificios sin calefacción en Kiev tras nuevos ataques rusos",
-   "description": "Miles de edificios residenciales de Kiev se han quedado sin calefacción este sábado tras la reanudación de los ataques rusos contra Ucrania nada más finalizar el alto el fuego de Navidad, que había permitido una clara reducción de las hostilidades durante 48 horas, a pesar de las",
-   "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
-   "date": "2026-12-26T16:59:23+00:00",
-   "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
@@ -122,26 +472,6 @@
    "type": "Prensa"
   },
   {
-   "id": "91c6101a699c",
-   "source": "Radio Cooperativa",
-   "title": "\"El Gobierno no ha sido muy claro\": La desconfianza de los consumidores tras recomercialización de lechugas",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/pais/consumidores/el-gobierno-no-ha-sido-muy-claro-la-desconfianza-de-los-consumidores/2026-12-26/133507.html",
-   "date": "2026-12-26T16:35:07+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "9e07dcee4549",
-   "source": "Radio Cooperativa",
-   "title": "Sabalenka y Andreeva animarán la final de la exhibición The Six",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes La bielorrusa Aryna Sabalenka (3ª de la WTA) y la rusa Mirra Andreeva (2a) disputarán este domingo la final de la primera edición de The Six, torneo de exhibición disputado en Incheon, Corea del Sur , que reunió a seis de l",
-   "url": "https://www.cooperativa.cl/noticias/deportes/tenis/wta/sabalenka-y-andreeva-animaran-la-final-de-la-exhibicion-the-six/2026-12-26/133408.html",
-   "date": "2026-12-26T16:34:08+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "6b603f552cd8",
    "source": "The Guardian",
    "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
@@ -149,16 +479,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
    "date": "2026-12-26T16:23:08+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "52e590a43317",
-   "source": "Radio Cooperativa",
-   "title": "Detuvieron a sujeto por sustracción y eventual abuso de una niña de 8 años en Iquique",
-   "description": "Carabineros detuvo a un hombre acusado de sustraer y presuntamente abusar de una niña de 8 años en Iquique , Región de Tarapacá. El incidente se registró durante la noche de este viernes, cerca de las 20:00 horas, en calle Arturo Fernández . Según la información preliminar, la me",
-   "url": "https://www.cooperativa.cl/noticias/pais/region-de-tarapaca/detuvieron-a-sujeto-por-sustraccion-y-eventual-abuso-de-una-nina-de-8/2026-12-26/130201.html",
-   "date": "2026-12-26T16:02:01+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -232,16 +552,6 @@
    "type": "Prensa"
   },
   {
-   "id": "ce8a877660b1",
-   "source": "Radio Cooperativa",
-   "title": "\"Después de años de dolor...\": Jani Dueñas se sometió a reemplazo de cadera",
-   "description": "La comediante Jani Dueñas anunció que se sometió a un reemplazo de cadera , destacando que finalmente puso término a \"años de dolor\" gracias a una operación que \"ya empieza a cambiar mi vida\". \"Después de años de dolor y de chutear esta decisión, por fin tengo una cadera nueva\" ,",
-   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/despues-de-anos-de-dolor-jani-duenas-se-sometio-a-reemplazo-de/2026-12-26/124211.html",
-   "date": "2026-12-26T15:42:11+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "a1e8c2d34a35",
    "source": "Al Jazeera",
    "title": "Hezbollah supporters block Beirut airport road as protests resume",
@@ -259,36 +569,6 @@
    "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
    "date": "2026-12-26T15:41:59+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "a56bd5169de7",
-   "source": "Radio Cooperativa",
-   "title": "Dos menores de 14 años detenidos tras perpetrar serie de robos en Macul, entre ellos el de un auto",
-   "description": "Dos adolescentes de 14 años fueron detenidos en la comuna de Macul tras ser denunciados por perpetrar una serie de robos, incluido el de un vehículo. Los hechos fueron conocidos por Carabineros después de que \"diferentes víctimas llegaran hasta la Comisaría N°46 de la comuna a de",
-   "url": "https://www.cooperativa.cl/noticias/pais/policial/robo-de-vehiculos/dos-menores-de-14-anos-detenidos-tras-perpetrar-serie-de-robos-en-macul/2026-12-26/124111.html",
-   "date": "2026-12-26T15:41:11+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "a0b1267e2fad",
-   "source": "Radio Cooperativa",
-   "title": "Afectación grave al medio ambiente: Mundaca presentó denuncia por contaminación en el río Maipo",
-   "description": "El gobernador regional de Valparaíso , Rodrigo Mundaca , presentó este sábado una denuncia ante el Ministerio Público por el presunto delito de afectación grave al medio ambiente , luego de conocerse los resultados de estudios que detectaron altas concentraciones de metales en la",
-   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/afectacion-grave-al-medio-ambiente-mundaca-presento-denuncia-por/2026-12-26/123829.html",
-   "date": "2026-12-26T15:38:29+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "96dc23704e3b",
-   "source": "Radio Cooperativa",
-   "title": "Se llevó un regalo de la U: Jorge Sampaoli pasó Navidad en Chile",
-   "description": "El exentrenador de Universidad de Chile Jorge Sampaoli pasó las fiestas de Navidad en territorio nacional y, antes de irse, recibió un simbólico presente. En el Aeropuerto Internacional \"Arturo Merino Benítez\", el director técnico argentino campeón con La Roja en 2015 posó con un",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/jorge-sampaoli/se-llevo-un-regalo-de-la-u-jorge-sampaoli-paso-navidad-en-chile/2026-12-26/123000.html",
-   "date": "2026-12-26T15:30:00+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -312,16 +592,6 @@
    "type": "Prensa"
   },
   {
-   "id": "5debb403a235",
-   "source": "Radio Cooperativa",
-   "title": "Sismo de mediana intensidad se percibió en la Región de Atacama",
-   "description": "Un sismo de magnitud 5,0 Richter se percibió esta mañana en la Región de Atacama, según informó el Centro Sismológico Nacional de la Universidad de Chile. De acuerdo con el organismo, el movimiento fue detectado a 18,7 kilómetros al noroeste de la comuna de Chañaral, y se originó",
-   "url": "https://www.cooperativa.cl/noticias/pais/sismos/sismo-de-mediana-intensidad-se-percibio-en-la-region-de-atacama/2026-12-26/121801.html",
-   "date": "2026-12-26T15:18:01+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "ea21e05994b1",
    "source": "The Guardian",
    "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
@@ -339,16 +609,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
    "date": "2026-12-26T15:13:38+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "84bf1de96678",
-   "source": "Radio Cooperativa",
-   "title": "Ojos que Sí Ven: La fotografía social, ética del retrato y el proyecto Muchedumbre en Lo Barnechea",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/pais/politicas-sociales/ojos-que-si-ven-la-fotografia-social-etica-del-retrato-y-el-proyecto/2026-12-26/121116.html",
-   "date": "2026-12-26T15:11:16+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -382,26 +642,6 @@
    "type": "Prensa"
   },
   {
-   "id": "a036b1d9809b",
-   "source": "Radio Cooperativa",
-   "title": "SuperGeek en Cooperativa: Aspiradoras robot, inalámbricas y de alta potencia",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/tecnologia/industria/supergeek-en-cooperativa-aspiradoras-robot-inalambricas-y-de-alta/2026-12-26/115702.html",
-   "date": "2026-12-26T14:57:02+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "93dffee59799",
-   "source": "Radio Cooperativa",
-   "title": "Brote de ébola en RD del Congo supera los 7.000 muertos y mantiene alerta internacional",
-   "description": "Más de 7.000 personas han muerto ya por el brote de ébola declarado el pasado 15 de mayo en la República Democrática del Congo (RDC) , que se extendió a otros países, informaron este sábado las autoridades congoleñas. Según el último informe del Instituto Nacional de Salud Públic",
-   "url": "https://www.cooperativa.cl/noticias/mundo/africa/r-d-congo/brote-de-ebola-en-rd-del-congo-supera-los-7-000-muertos-y-mantiene/2026-12-26/114136.html",
-   "date": "2026-12-26T14:41:36+00:00",
-   "category": "Sociedad",
-   "type": "Prensa"
-  },
-  {
    "id": "c00bf1d0e281",
    "source": "The Guardian",
    "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
@@ -409,16 +649,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
    "date": "2026-12-26T14:39:23+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "8c5665677b7e",
-   "source": "Radio Cooperativa",
-   "title": "Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz",
-   "description": "Las Fuerzas Armadas iraníes afirmaron este sábado que seis petroleros chocaron la víspera contra minas marinas en el estrecho de Ormuz , donde sufrieron explosiones e incendios , en medio de la escalada de incidentes marítimos en la región y del pulso entre Irán y Estados Unidos ",
-   "url": "https://www.cooperativa.cl/noticias/mundo/iran/iran-afirmo-que-seis-petroleros-chocaron-contra-minas-en-el-estrecho-de/2026-12-26/113859.html",
-   "date": "2026-12-26T14:38:59+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -442,23 +672,13 @@
    "type": "Prensa"
   },
   {
-   "id": "595980ba95aa",
-   "source": "Radio Cooperativa",
-   "title": "Al menos cuatro muertos en Ucrania por ataques rusos tras acabar tregua navideña",
-   "description": "El Ministerio de Defensa de Rusia confirmó este sábado que reanudó las hostilidades en el frente ucraniano con un ataque contra Kiev , tras el fin de la primera de las tres treguas navideñas acordadas por rusos y ucranianos con mediación del presidente de EE.UU., Donald Trump . \"",
-   "url": "https://www.cooperativa.cl/noticias/mundo/europa/ucrania/al-menos-cuatro-muertos-en-ucrania-por-ataques-rusos-tras-acabar-tregua/2026-12-26/113021.html",
-   "date": "2026-12-26T14:30:21+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
    "id": "ee5d85de0507",
    "source": "France 24",
-   "title": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
-   "description": "El avistamiento del buque de guerra USS Hershel \"Woody\" Williams frente a la provincia cubana de Las Tunas reavivó las especulaciones sobre el despliegue militar de Estados Unidos en el Caribe. El Comando Sur estadounidense confirmó que realiza ejercicios marítimos y anfibios en ",
+   "title": "En directo: el embajador de EE. UU. en la ONU asegura que el Gobierno cubano \"se tambalea\"",
+   "description": "El embajador estadounidense ante la ONU, Mike Waltz, aseguró este sábado 26 de diciembre que el Gobierno cubano \"se tambalea\" y está \"más aislado diplomáticamente que nunca\", en medio de los rumores sobre una posible intervención militar de Washington contra la isla. \"El régimen ",
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
    "date": "2026-12-26T14:25:43+00:00",
-   "category": "Estados Unidos y Canadá",
+   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -502,16 +722,6 @@
    "type": "Prensa"
   },
   {
-   "id": "2d5ea4db4413",
-   "source": "Ex-Ante",
-   "title": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
-   "description": "La minera nacida en Sudáfrica Anglo American llegó a Chile en 1980, y desde entonces amplió su presencia con adquisiciones, participaciones en grandes yacimientos y… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
-   "date": "2026-12-26T13:23:45+00:00",
-   "category": "Economía nacional",
-   "type": "Prensa"
-  },
-  {
    "id": "417a07bad815",
    "source": "Ex-Ante",
    "title": "Gobierno levanta prohibición de venta de lechugas de zonas afectadas, tras reapertura de bocatomas",
@@ -524,7 +734,7 @@
   {
    "id": "9f0a6121e4b6",
    "source": "Al Jazeera",
-   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
    "description": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
    "date": "2026-12-26T13:13:59+00:00",
@@ -642,16 +852,6 @@
    "type": "Prensa"
   },
   {
-   "id": "8b18bff91e63",
-   "source": "Al Jazeera",
-   "title": "India’s women Gen Z protesters fighting for change",
-   "description": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-   "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-   "date": "2026-12-26T11:30:00+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "13e8e8da79ff",
    "source": "Deutsche Welle",
    "title": "Así era viajar por Alemania en 1828: Goethe atravesó 40 fronteras",
@@ -672,16 +872,6 @@
    "type": "Prensa"
   },
   {
-   "id": "e78fcd7eaa29",
-   "source": "Al Jazeera",
-   "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-   "description": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
-   "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-   "date": "2026-12-26T10:31:39+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "86bf36449ace",
    "source": "BBC Mundo",
    "title": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
@@ -689,26 +879,6 @@
    "url": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-26T10:25:37+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "c2c85757de4f",
-   "source": "Al Jazeera",
-   "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-   "description": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-   "date": "2026-12-26T10:25:09+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "536f7eab6c2d",
-   "source": "Al Jazeera",
-   "title": "China says US must ‘stop threatening Cuba’",
-   "description": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-   "date": "2026-12-26T10:24:52+00:00",
-   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -732,26 +902,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c68f8e7a53ba",
-   "source": "Al Jazeera",
-   "title": "What’s happening along the Sudan-Ethiopia border?",
-   "description": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-   "date": "2026-12-26T09:48:32+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "993e3ba979c7",
-   "source": "Al Jazeera",
-   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-   "description": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-   "date": "2026-12-26T09:35:41+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
    "id": "118346a72127",
    "source": "Deutsche Welle",
    "title": "Matrimonio igualitario: activistas japoneses esperan un cambio",
@@ -759,16 +909,6 @@
    "url": "https://www.dw.com/es/matrimonio-igualitario-activistas-japoneses-esperan-un-cambio/a-80296501?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-26T09:25:00+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "324af6f7e08f",
-   "source": "Al Jazeera",
-   "title": "Chad says 56 soldiers killed in Boko Haram attack",
-   "description": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-   "date": "2026-12-26T09:08:28+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -912,16 +1052,6 @@
    "type": "Prensa"
   },
   {
-   "id": "ae298010721a",
-   "source": "Deutsche Welle",
-   "title": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
-   "description": "El grupo Kataeb Hezbolás afirmó que el ataque se realizó en respuesta a la última agresión estadounidense contra Irak.",
-   "url": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-26T01:55:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "0d4d4499b3d3",
    "source": "France 24",
    "title": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
@@ -962,26 +1092,6 @@
    "type": "Prensa"
   },
   {
-   "id": "ce72175c5528",
-   "source": "France 24",
-   "title": "Perú: letal alud deja ya más de 70 muertos, otros derrumbes mantienen varados a cientos de personas",
-   "description": "Este viernes 25 de diciembre ascendió a 73 la cifra de fallecidos por el alud de lodo y rocas que cayó el lunes sobre una carretera en el sur de los Andes peruanos, según informaron las autoridades locales. Otros huaicos, como llaman a estos derrumbes en Perú, han dejado a ciento",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
-   "date": "2026-12-26T00:26:46+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "cfececb8d2e6",
-   "source": "France 24",
-   "title": "Ucrania celebra la Navidad bajo una tregua marcada por la desconfianza",
-   "description": "Estrellas de colores, trajes tradicionales y villancicos llenaron las calles de Kiev en una Navidad marcada por la tregua de 48 horas entre Rusia y Ucrania, impulsada por Donald Trump, que finalizó a la medianoche del 26 de diciembre, hora local. Pese a la relativa calma del cese",
-   "url": "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza",
-   "date": "2026-12-26T00:26:22+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
    "id": "e946ef314a5c",
    "source": "BBC Mundo",
    "title": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
@@ -999,36 +1109,6 @@
    "url": "https://www.ex-ante.cl/negocios/codelco-los-bronces-minera-mapocho/",
    "date": "2026-12-25T23:55:41+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "4e9dbb177e4b",
-   "source": "Ex-Ante",
-   "title": "Danstar: Corte de Apelaciones de Rancagua deberá resolver si impide su zarpe a las Malvinas",
-   "description": "Naviera Deltamar, que consiguió en julio el embargo del Danstar en el marco de una demanda por $148 millones, recurrió a la Corte de Apelaciones… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/nacional/danstar-corte-apelaciones-malvinas/",
-   "date": "2026-12-25T23:50:48+00:00",
-   "category": "Jurisprudencia",
-   "type": "Prensa"
-  },
-  {
-   "id": "dfc9730f049b",
-   "source": "Ex-Ante",
-   "title": "Gobierno anuncia reapertura de 19 bocatomas del río Mapocho, pero mantiene restricción para comercializar lechugas",
-   "description": "Tras una nueva evaluación de los antecedentes técnicos y los análisis de calidad del agua, las autoridades autorizaron retomar el riego en 19 puntos de… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/nacional/anuncian-reapertura-bocatomas-mapocho/",
-   "date": "2026-12-25T23:47:05+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "eaf6716c4d33",
-   "source": "France 24",
-   "title": "Marco Rubio y Cuba: una obsesión personal que puede definir sus aspiraciones a la Casa Blanca",
-   "description": "Para Marco Rubio, Cuba es mucho más que un asunto de política exterior. Es una cuestión familiar, una causa política que ha marcado su trayectoria y una oportunidad para consolidar su liderazgo dentro del Partido Republicano. Hijo de inmigrantes cubanos, criado en Miami y uno de ",
-   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-marco-rubio-y-cuba-una-obsesi%C3%B3n-personal-que-puede-catapultar-sus-aspiraciones-a-la-casa-blanca",
-   "date": "2026-12-25T23:01:53+00:00",
-   "category": "Partidos políticos",
    "type": "Prensa"
   },
   {
@@ -1059,96 +1139,6 @@
    "url": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-25T22:28:14+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "5e9b133b3409",
-   "source": "France 24",
-   "title": "Finlandia convoca al embajador ruso tras una violación “grave y anómala” de su espacio aéreo",
-   "description": "El Ministerio de Asuntos Exteriores de Finlandia convocó este viernes 25 de diciembre al embajador de Rusia para tratar la violación “grave y excepcional” del espacio aéreo del país ocurrida a principios de esta semana, en la que un caza finlandés derribó un objeto que se cree qu",
-   "url": "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
-   "date": "2026-12-25T20:56:06+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "8f888eb53225",
-   "source": "France 24",
-   "title": "Sheikh Hasina volverá a Bangladesh pese a su condena a muerte, anuncia su partido",
-   "description": "La ex primera ministra Sheikh Hasina planea regresar a Bangladesh el 28 de diciembre, pese a haber sido condenada a muerte por crímenes de lesa humanidad, según su partido, hoy apartado del poder. Tras más de dos años de exilio en India, su posible retorno ha agravado las tension",
-   "url": "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido",
-   "date": "2026-12-25T20:46:20+00:00",
-   "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "b8d62dbbb2f0",
-   "source": "France 24",
-   "title": "Finlandia: el objeto volador derribado era \"probablemente\" un misil ruso cargado de explosivos",
-   "description": "El objeto volador derribado el pasado 23 de diciembre en el centro de Finlandia era \"probablemente\" un misil de crucero ruso que transportaba explosivos, declaró este 25 el presidente finlandés, quien añadió que, por el momento, nada indicaba que se tratara de un acto deliberado ",
-   "url": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
-   "date": "2026-12-25T20:45:31+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "89211fd03f16",
-   "source": "France 24",
-   "title": "Wilmar Roldán: \"León XIV dio un mensaje centrado en exaltar la dignidad humana\"",
-   "description": "Desde la plaza de San Pedro, el sumo pontífice impartió su tradicional bendición 'urbi et orbi', en la que pidió por la paz y evocó el sufrimiento de las poblaciones inmersas en los conflictos de Gaza, Sudán y Ucrania. Además, hizo énfasis en el cese de la violencia entre los jóv",
-   "url": "https://www.france24.com/es/video/20261225-wilmar-rold%C3%A1n-le%C3%B3n-xiv-dio-un-mensaje-centrado-en-exaltar-la-dignidad-humana",
-   "date": "2026-12-25T20:44:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "2d27a7051451",
-   "source": "France 24",
-   "title": "Fieles en San Pedro reciben con optimismo el llamado a la paz de León XIV",
-   "description": "El papa León XIV pronunció su tradicional discurso del día de Navidad en la plaza de San Pedro. Con un llamado a la paz, lamentó el sufrimiento de los niños víctimas de los conflictos en todo el mundo, haciendo énfasis en Gaza, Ucrania y Sudán. En la Plaza, ciudadanos reaccionaro",
-   "url": "https://www.france24.com/es/video/20261225-fieles-en-san-pedro-reciben-con-optimismo-el-llamado-a-la-paz-de-le%C3%B3n-xiv",
-   "date": "2026-12-25T20:43:40+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "86ca0ee56a21",
-   "source": "France 24",
-   "title": "Caos aéreo y cortes de luz en EE. UU. por una tormenta invernal en plena Navidad",
-   "description": "Según el portal FlightAware, a las 14:00 horas del este (19:00 GMT) de este viernes 25 de diciembre, más de 2.000 vuelos en Estados Unidos habían sufrido retrasos y otros 400 habían sido cancelados, con los aeropuertos de Búfalo (Nueva York), Seattle (Washington) y Detroit (Míchi",
-   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-caos-a%C3%A9reo-y-cortes-de-luz-en-ee-uu-por-una-tormenta-invernal-en-plena-navidad",
-   "date": "2026-12-25T20:27:42+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "a4b14cc43d43",
-   "source": "France 24",
-   "title": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
-   "description": "La ex primera ministra bangladesí Sheikh Hasina tiene previsto regresar a su país el 28 de diciembre de 2026, después de más de dos años de exilio en India. Su decisión se produce en medio de las tensiones políticas, con enfrentamientos entre sus simpatizantes y las fuerzas de se",
-   "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
-   "date": "2026-12-25T18:56:01+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "d2a3fe79ff81",
-   "source": "France 24",
-   "title": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
-   "description": "Papá Noel, los árboles de Navidad, y los gorros rojos y blancos han ido apareciendo en lugares inesperados de todo en medio de la celebración. En Grecia, Santa cambió su trineo por una tabla de paddle surf; en San Petersburgo disparó el tradicional cañón del mediodía en una forta",
-   "url": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
-   "date": "2026-12-25T17:40:45+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "9a7a03d0c2f1",
-   "source": "France 24",
-   "title": "China advierte a Trump que ponga fin a sus “amenazas” contra el Gobierno de Cuba",
-   "description": "",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-china-advierte-a-trump-que-ponga-fin-a-sus-amenazas-contra-el-gobierno-de-cuba",
-   "date": "2026-12-25T17:05:13+00:00",
-   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -1438,16 +1428,6 @@
    "description": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas de excesos.",
    "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-24T09:59:46+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "097211934ed4",
-   "source": "BBC Mundo",
-   "title": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
-   "description": "¿Te imaginas invitar a un desconocido a pasar la Navidad en tu casa y que nunca más se vaya? Eso le pasó a una joven pareja británica. No te pierdas el primer episodio de nuestro video podcast Escucha BBC Mundo.",
-   "url": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T09:13:33+00:00",
    "category": "América Latina",
    "type": "Prensa"
   },

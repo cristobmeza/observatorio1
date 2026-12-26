@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:26:43.675009+00:00",
+ "updated": "2026-12-26T21:29:21.359347+00:00",
  "feeds": {
   "CIPER Chile": {
    "ok": true,
@@ -94,7 +94,7 @@
   },
   "Banco Central de Chile": {
    "ok": false,
-   "err": "HTTP Error 404: "
+   "err": "mismatched tag: line 7, column 9"
   },
   "Instituto Nacional de Estadísticas": {
    "ok": false,
@@ -164,7 +164,7 @@
   },
   "Revista de Ciencia Política (UC)": {
    "ok": false,
-   "err": "HTTP Error 404: Not Found"
+   "err": "HTTP Error 403: Forbidden"
   },
   "Chatham House": {
    "ok": false,
