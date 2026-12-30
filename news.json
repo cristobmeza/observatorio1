@@ -1,24 +1,714 @@
 {
- "updated": "2026-12-29T18:34:59.122035+00:00",
+ "updated": "2026-12-30T00:11:50.382115+00:00",
  "items": [
   {
-   "id": "a679a53a8440",
+   "id": "b6edafa270e6",
+   "source": "Al Jazeera",
+   "title": "Manchester City draw at Everton to stumble in Premier League title race",
+   "description": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+   "date": "2026-12-29T23:52:07+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "a0a29aaaec66",
+   "source": "Al Jazeera",
+   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "description": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+   "date": "2026-12-29T23:44:52+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "e0517149dbbd",
+   "source": "Al Jazeera",
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "description": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "date": "2026-12-29T23:42:03+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "4ec269f0ea5a",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "description": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "date": "2026-12-29T23:24:49+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "e31d8606fd9b",
+   "source": "Ex-Ante",
+   "title": "Marco Rubio llama al nieto de Raúl Castro y lo amenaza con otro ataque si Cuba no cede en negociaciones",
+   "description": "El secretario de Estado le transmitió este lunes a Raúl Rodríguez Castro —representante de Cuba en negociaciones con EE.UU.— que la Casa Blanca sigue dispuesta… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/internacional/cuba-marco-rubio-llamada-nieto-castro/",
+   "date": "2026-12-29T23:19:34+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "8b71f89e1a87",
+   "source": "Al Jazeera",
+   "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "description": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "date": "2026-12-29T23:12:08+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "53d89e23a293",
    "source": "Radio Cooperativa",
-   "title": "Los mejores de 2026: Rodrigo Rojas y Katherinne Wollermann se adjudicaron el Cóndor de Oro",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El karateca Rodrigo Rojas y la para canoísta Katherinne Wollermann conquistaron los máximos galardones en la tradicional entrega del Mejor de los Mejores , ceremonia organizada hace 75 años por el Círculo de Periodistas Dep",
-   "url": "https://www.cooperativa.cl/noticias/deportes/mejores-deportistas/los-mejores-de-2026-rodrigo-rojas-y-katherinne-wollermann-se/2026-12-29/151809.html",
-   "date": "2026-12-29T18:18:09+00:00",
+   "title": "Los Bronces: Elizalde acusó \"mala fe\" de legisladores republicanos por vinculación con Gobierno anterior",
+   "description": "El exministro del Interior Álvaro Elizalde acusó en Cooperativa una \"mala fe\" de parte de diputados republicanos que \"insisten\" en vincular al Gobierno de Boric (del que él fue parte también como otrora titular de la Segpres) con el desastre ecológico de Los Bronces, cuando -sost",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-elizalde-acuso-mala-fe-de-legisladores-republicanos-por/2026-12-29/200556.html",
+   "date": "2026-12-29T23:05:56+00:00",
+   "category": "Congreso Nacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "187c4684f0b8",
+   "source": "The Guardian",
+   "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+   "description": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police inv",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+   "date": "2026-12-29T23:05:41+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "5c686d6fd024",
+   "source": "Radio Cooperativa",
+   "title": "Everton renovó el vínculo del técnico Walter Ribonetto para la temporada 2027",
+   "description": "Everton de Viña del Mar anunció este martes que renovó el vínculo del técnico argentino Walter Ribonetto para la temporada 2027. Ribonetto, de 52 años, llegó a Everton en marzo de 2026, tras la salida de Javier Torrente, y tomó el equipo cuando estaba penúltimo en la tabla. Al fi",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/everton/everton-renovo-el-vinculo-del-tecnico-walter-ribonetto-para-la-temporada/2026-12-29/200120.html",
+   "date": "2026-12-29T23:01:20+00:00",
    "category": "",
    "type": "Prensa"
   },
   {
-   "id": "a812778f7bb0",
+   "id": "e12e6ce91844",
+   "source": "CIPER Chile",
+   "title": "Tribunal culpa a fiscalía por sobreseimiento temporal de investigación por drogas; derrames en Los Bronces contendrían ácido sulfúrico, y gobierno de Kast ejecutó 2.593 expulsiones de migrantes",
+   "description": "La entrada Tribunal culpa a fiscalía por sobreseimiento temporal de investigación por drogas; derrames en Los Bronces contendrían ácido sulfúrico, y gobierno de Kast ejecutó 2.593 expulsiones de migrantes se publicó primero en CIPER Chile .",
+   "url": "https://www.ciperchile.cl/2026/12/29/radar-29-12-26/?utm_source=rss&utm_medium=rss&utm_campaign=radar-29-12-26",
+   "date": "2026-12-29T23:00:36+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "81e520e6bba0",
    "source": "Radio Cooperativa",
-   "title": "Nicolás Núñez asumió como nuevo entrenador de Deportes La Serena",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes Deportes La Serena informó este martes la contratación de Nicolás Núñez como nuevo director técnico para la temporada 2027 , en reemplazo de Felipe Gutiérrez , quien dejó el club tras conseguir una inédita clasificación int",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/la-serena/nicolas-nunez-asumio-como-nuevo-entrenador-de-deportes-la-serena/2026-12-29/151530.html",
-   "date": "2026-12-29T18:15:30+00:00",
+   "title": "Delegado de la provincia Antártica proyectó término de la ruta Vicuña–Yendegaia para diciembre de 2029",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/pais/region-de-magallanes/delegado-de-la-provincia-antartica-proyecto-termino-de-la-ruta/2026-12-29/195942.html",
+   "date": "2026-12-29T22:59:42+00:00",
    "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "a742ba2bfbfb",
+   "source": "CIPER Chile",
+   "title": "Ley de 40 horas: lo que el capital no está dispuesto a ceder",
+   "description": "La entrada Ley de 40 horas: lo que el capital no está dispuesto a ceder se publicó primero en CIPER Chile .",
+   "url": "https://www.ciperchile.cl/2026/12/29/40-horas-lo-que-el-capital-no-esta-dispuesto-a-ceder/?utm_source=rss&utm_medium=rss&utm_campaign=40-horas-lo-que-el-capital-no-esta-dispuesto-a-ceder",
+   "date": "2026-12-29T22:56:26+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "d95f57db7dc7",
+   "source": "Radio Cooperativa",
+   "title": "Revelan sueldo de Luis Gnecco como agregado cultural en Londres",
+   "description": "Tras ser nombrado nuevo agregado cultural de Chile en Reino Unido por el Gobierno del Presidente José Antonio Kast , se reveló que el actor Luis Gnecco recibe más de 13 millones de pesos líquidos mensuales por su rol . Al cumplirse su primer mes en Londres, desde The Clinic infor",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/revelan-sueldo-de-luis-gnecco-como-agregado-cultural-en-londres/2026-12-29/195440.html",
+   "date": "2026-12-29T22:54:40+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "b69bf66025af",
+   "source": "France 24",
+   "title": "España: el rey Felipe VI encarga a Feijóo formar Gobierno tras las elecciones",
+   "description": "Alberto Núñez Feijóo buscará convertirse en el próximo presidente del Gobierno español tras recibir el encargo del rey Felipe VI. El líder del Partido Popular confía en obtener el apoyo de Vox, cuyos votos serían decisivos para su investidura.",
+   "url": "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
+   "date": "2026-12-29T22:53:17+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "844824dfdbfe",
+   "source": "CIPER Chile",
+   "title": "Periodistas de CIPER, Mauricio Weibel y Benjamín Miranda, reciben reconocimientos por su labor investigativa",
+   "description": "La entrada Periodistas de CIPER, Mauricio Weibel y Benjamín Miranda, reciben reconocimientos por su labor investigativa se publicó primero en CIPER Chile .",
+   "url": "https://www.ciperchile.cl/2026/12/29/periodistas-de-ciper-mauricio-weibel-y-benjamin-miranda-reciben-reconocimientos-por-su-labor-investigativa/?utm_source=rss&utm_medium=rss&utm_campaign=periodistas-de-ciper-mauricio-weibel-y-benjamin-miranda-reciben-reconocimientos-por-su-labor-investigativa",
+   "date": "2026-12-29T22:48:32+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "d1ae10f3f4c0",
+   "source": "France 24",
+   "title": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?",
+   "description": "El presidente ruso, Vladimir Putin, ha reconocido y lamentado por primera vez que un misil ruso hubiera violado el espacio aéreo de un país de la OTAN, en este caso Finlandia. El lunes 28 de diciembre le explicó al presidente finlandés que se trataba de un \"error técnico\" que no ",
+   "url": "https://www.france24.com/es/europa/20261229-por-qu%C3%A9-vladimir-putin-ha-reconocido-que-uno-de-sus-misiles-ha-cruzado-la-frontera-de-la-otan",
+   "date": "2026-12-29T22:39:14+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "ead37caa80b5",
+   "source": "Radio Cooperativa",
+   "title": "El Círculo de Periodistas Deportivos premió a los mejores del 2026",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/deportes/mejores-deportistas/el-circulo-de-periodistas-deportivos-premio-a-los-mejores-del-2026/2026-12-29/193730.html",
+   "date": "2026-12-29T22:37:30+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "a90af538f6cc",
+   "source": "Radio Cooperativa",
+   "title": "Gobierno contuvo incidente de ciberseguridad en entornos de prueba de PISEE y ClaveÚnica",
+   "description": "La Secretaría de Gobierno Digital informó este martes que contuvo un \" incidente de ciberseguridad \" que afectó a parte de su infraestructura tecnológica. Aunque el episodio derivó en la sustracción de archivos técnicos ligados a herramientas estatales como ClaveÚnica , DocDigita",
+   "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/gobierno-contuvo-incidente-de-ciberseguridad-en-entornos-de-prueba-de/2026-12-29/193336.html",
+   "date": "2026-12-29T22:33:36+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "e9eb75ecd060",
+   "source": "The Guardian",
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "description": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and ",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "date": "2026-12-29T22:09:49+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "13abcfca449a",
+   "source": "France 24",
+   "title": "El rey de España encarga al conservador Alberto Núñez Feijóo la formación de un nuevo Gobierno",
+   "description": "El líder del Partido Popular fecha para el 12 y 13 de enero el debate y votación de su investidura, a falta de un acuerdo de gobernabilidad con el partido de ultraderecha Vox, que ya aseguró su respaldo al menos para la toma de posesión.",
+   "url": "https://www.france24.com/es/europa/20261229-el-rey-de-espa%C3%B1a-encarga-al-conservador-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-la-formaci%C3%B3n-de-un-nuevo-gobierno",
+   "date": "2026-12-29T22:04:57+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "9b1ccf100c9a",
+   "source": "Radio Cooperativa",
+   "title": "Brereton salvó a Sheffield United con gol del empate ante Derby County en Inglaterra",
+   "description": "El chileno Ben Brereton salvó a Sheffield United este martes con el gol del empate 2-2 ante Derby County, por la fecha 24 de la Championship, segunda división del fútbol de Inglaterra. Brereton Díaz fue titular y apareció en el minuto 80 para marcar el segundo de Sheffield, salva",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/brereton-salvo-a-sheffield-united-con-gol-del-empate-ante-derby-county/2026-12-29/190147.html",
+   "date": "2026-12-29T22:01:47+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "0659ec22247a",
+   "source": "Ex-Ante",
+   "title": "Operación Ámsterdam sobreseída temporalmente: el duro golpe a la fiscalía en el imperio de la marihuana",
+   "description": "“Ha quedado establecido, con el mérito de lo expuesto por los intervinientes, que el Ministerio Público no ha dado cumplimiento íntegro y oportuno a lo… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/nacional/operacion-amsterdam-duro-golpe-a-fiscalia/",
+   "date": "2026-12-29T22:00:52+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "1b82b0809eb9",
+   "source": "Radio Cooperativa",
+   "title": "Adolescente de 17 años murió tras chocar en motocicleta con un camión en Maipú",
+   "description": "Un adolescente de 17 años falleció y su acompañante de 15 resultó gravemente herida luego de que la motocicleta en la que viajaban chocara con un camión recolector de reciclaje en la intersección de Camino a Melipilla con Santa Marta, en la comuna de Maipú. Según los primeros ant",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/accidentes-de-transito/adolescente-de-17-anos-murio-tras-chocar-en-motocicleta-con-un-camion-en/2026-12-29/185906.html",
+   "date": "2026-12-29T21:59:06+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "f2c0802f8230",
+   "source": "France 24",
+   "title": "Ataque de EE. UU. contra Cuba reabre debate sobre los poderes de guerra de Trump",
+   "description": "El ataque de Estados Unidos contra Cuba reabre el debate sobre los límites del poder presidencial para ordenar operaciones militares sin autorización del Congreso. La administración de Donald Trump justifica la ofensiva por una presunta amenaza del programa cubano de drones, mien",
+   "url": "https://www.france24.com/es/video/20261229-ataque-de-ee-uu-contra-cuba-reabre-debate-sobre-los-poderes-de-guerra-de-trump",
+   "date": "2026-12-29T21:54:29+00:00",
+   "category": "Conflictos armados y seguridad internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "1b054e8aa49d",
+   "source": "Radio Cooperativa",
+   "title": "Pancha Merino negó tener sus días contados en Canal 13: \"Nadie me ha retado\"",
+   "description": "Francisca \"Pancha\" Merino aseguró que nadie la ha retado en Canal 13 y descartó tener los días contados en Inés Matte Urrejola, tras las polémicas que ha protagonizado como panelista de \"Alfombra Roja\" . En las últimas jornadas, los distintos programas de farándula han dado cuent",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/pancha-merino-nego-tener-sus-dias-contados-en-canal-13-nadie-me-ha/2026-12-29/185021.html",
+   "date": "2026-12-29T21:50:21+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "bd751b8daae7",
+   "source": "BBC Mundo",
+   "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
+   "description": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban su seguridad nacional.",
+   "url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T21:48:51+00:00",
+   "category": "Derecho internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "4553245de78a",
+   "source": "Al Jazeera",
+   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "description": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+   "date": "2026-12-29T21:44:57+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "7e6397f1f1a9",
+   "source": "BBC Mundo",
+   "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+   "description": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
+   "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T21:44:30+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "a70aaf0ef995",
+   "source": "The Guardian",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "description": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "date": "2026-12-29T21:44:29+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "3fa40df78afd",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "description": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "date": "2026-12-29T21:39:58+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "d918b39d393c",
+   "source": "France 24",
+   "title": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?",
+   "description": "Cuba cuenta con importantes reservas de níquel y cobalto, minerales estratégicos para la industria tecnológica y militar. En medio de las crecientes tensiones con Estados Unidos, surge el debate sobre el papel que podrían desempeñar estos recursos en los intereses de Washington. ",
+   "url": "https://www.france24.com/es/video/20261229-cu%C3%A1les-son-los-verdaderos-intereses-de-estados-unidos-en-cuba",
+   "date": "2026-12-29T21:39:49+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "4b76420a9263",
+   "source": "CIPER Chile",
+   "title": "Superintendencia establece que episodio de contaminación del río Mapocho en 2025 también provino de Anglo American",
+   "description": "La entrada Superintendencia establece que episodio de contaminación del río Mapocho en 2025 también provino de Anglo American se publicó primero en CIPER Chile .",
+   "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-episodio-de-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-episodio-de-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
+   "date": "2026-12-29T21:39:41+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "ceda34420edd",
+   "source": "France 24",
+   "title": "Putin reconoce un \"fallo técnico\" tras el derribo de un misil ruso en Finlandia",
+   "description": "Un misil ruso derribado en Finlandia encendió las alarmas sobre el riesgo de una escalada entre Moscú y la OTAN. Vladimir Putin atribuyó el incidente a un fallo técnico y pidió disculpas al Gobierno finlandés. El episodio ocurre en un contexto de crecientes tensiones por las incu",
+   "url": "https://www.france24.com/es/video/20261229-putin-reconoce-un-fallo-t%C3%A9cnico-tras-el-derribo-de-un-misil-ruso-en-finlandia",
+   "date": "2026-12-29T21:38:36+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "3ccefcfe93ac",
+   "source": "France 24",
+   "title": "El ataque a Cuba: una nueva fractura entre EE. UU. y sus aliados de la OTAN en el Consejo de Seguridad",
+   "description": "El rechazo de Francia y Reino Unido a la operación llevada a cabo por la Administración Trump contra el arsenal de drones de la isla se ha sumado como una brecha más en la distancia que los separa del otro miembro de la alianza atlántica con poder de veto en el Consejo de Segurid",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-a-cuba-una-nueva-fractura-entre-ee-uu-y-sus-aliados-de-la-otan-en-el-consejo-de-seguridad",
+   "date": "2026-12-29T21:37:40+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "3b1dc24ce3d9",
+   "source": "Radio Cooperativa",
+   "title": "Alexis Sánchez: Si vengo a Chile tengo que dejar el dinero de lado",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/alexis-sanchez/alexis-sanchez-si-vengo-a-chile-tengo-que-dejar-el-dinero-de-lado/2026-12-29/183631.html",
+   "date": "2026-12-29T21:36:31+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "f5fe11db8b68",
+   "source": "France 24",
+   "title": "Informe desde Miami: Trump convoca al 'Escudo de las Américas' tras el ataque estadounidense a Cuba",
+   "description": "El presidente de Estados Unidos, Donald Trump, convocó a representantes de 14 países de América Latina y el Caribe a una reunión en Mar-a-Lago, Florida, en el marco del Escudo de las Américas, una iniciativa creada en marzo de 2026 para coordinar acciones contra el narcotráfico y",
+   "url": "https://www.france24.com/es/video/20261229-informe-desde-miami-trump-convoca-al-escudo-de-las-am%C3%A9ricas-tras-el-ataque-estadounidense-a-cuba",
+   "date": "2026-12-29T21:18:24+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "517b81cfe762",
+   "source": "Al Jazeera",
+   "title": "Driver rescued alive after four days buried under snow in Kashmir",
+   "description": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+   "date": "2026-12-29T21:17:55+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "73ef180adc89",
+   "source": "The Guardian",
+   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+   "description": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new pr",
+   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "date": "2026-12-29T21:16:47+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "b56912604962",
+   "source": "Radio Cooperativa",
+   "title": "Papelón de la Fiscalía dejó a Camilo Huerta sin cautelares",
+   "description": "Un verdadero papelón del Ministerio Público llevó al sobreseimiento temporal del caso Imperio Ámsterdam , dejando al exchico reality Camilo Huerta y a todos los imputados sin medidas cautelares . De acuerdo con lo informado por La Tercera , el Cuarto Juzgado de Garantía de Santia",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/papelon-de-la-fiscalia-dejo-a-camilo-huerta-sin-cautelares/2026-12-29/180759.html",
+   "date": "2026-12-29T21:07:59+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "29b2abdbe9a6",
+   "source": "Al Jazeera",
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "description": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+   "date": "2026-12-29T21:06:31+00:00",
+   "category": "Sociedad",
+   "type": "Prensa"
+  },
+  {
+   "id": "1a2c5fcdbfca",
+   "source": "The Guardian",
+   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "description": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionalit",
+   "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "date": "2026-12-29T21:03:34+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "5f21d9774e79",
+   "source": "Radio Cooperativa",
+   "title": "Metro tendrá extensión horaria para Año Nuevo",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/pais/transportes/metro/metro-tendra-extension-horaria-para-ano-nuevo/2026-12-29/175911.html",
+   "date": "2026-12-29T20:59:11+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "f6b92ffeca7f",
+   "source": "Radio Cooperativa",
+   "title": "Conmoción en Somalia por muerte de joven futbolista tras violentos disturbios en un estadio",
+   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El fútbol de Somalia quedó sumido en la conmoción tras conocerse la muerte de un joven futbolista identificado como Zakaria , luego de los violentos disturbios registrados el domingo 27 de diciembre durante un partido dispu",
+   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/internacional/conmocion-en-somalia-por-muerte-de-joven-futbolista-tras-violentos/2026-12-29/175234.html",
+   "date": "2026-12-29T20:52:34+00:00",
+   "category": "Partidos políticos",
+   "type": "Prensa"
+  },
+  {
+   "id": "1f8cfaa6eaef",
+   "source": "Al Jazeera",
+   "title": "Why a white man is fighting to keep a Caribbean island Black",
+   "description": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+   "date": "2026-12-29T20:45:22+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "e8b530070cfd",
+   "source": "Al Jazeera",
+   "title": "Why has Trump attacked Cuba now?",
+   "description": "Western allies say the US strike violates international law.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "date": "2026-12-29T20:42:46+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "a8e26f5fb205",
+   "source": "Radio Cooperativa",
+   "title": "Pronóstico de fin de año: anticipan hasta 36 °C en Santiago y alerta por calor extremo",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/pais/tiempo/pronostico-de-fin-de-ano-anticipan-hasta-36-c-en-santiago-y-alerta-por/2026-12-29/173559.html",
+   "date": "2026-12-29T20:35:59+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "e1a9e1125512",
+   "source": "Ex-Ante",
+   "title": "Andrés Roccatagliata: el elegido de Kast para liderar Enap tras polémica salida de abogado de Anglo American",
+   "description": "El ingeniero comercial y exgerente general de Enap vuelve a la estatal tras cuatro años, ahora como presidente de su directorio. Durante su gestión, encabezó… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/enap-presidente-kast-directorio/",
+   "date": "2026-12-29T20:35:16+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "7b02e6d150cb",
+   "source": "Radio Cooperativa",
+   "title": "\"Primetime\" con Robert Pattinson se salta los cines y llega directo al streaming",
+   "description": "La aplaudida película \"Primetime\" protagonizada por Robert Pattinson finalmente no llegará a los cines chilenos, aterrizando directamente en una plataforma de streaming . Prime Video confirmó que el largometraje dirigido por el documentalista Lance Oppenheim , codirector de \"Pued",
+   "url": "https://www.cooperativa.cl/noticias/magazine/streaming/primetime-con-robert-pattinson-se-salta-los-cines-y-llega-directo-al/2026-12-29/172741.html",
+   "date": "2026-12-29T20:27:41+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "6848291f8c2c",
+   "source": "The Guardian",
+   "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+   "description": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking contro",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+   "date": "2026-12-29T20:16:21+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "538f03b12c7b",
+   "source": "Al Jazeera",
+   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "description": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+   "date": "2026-12-29T20:10:37+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "587d9615e268",
+   "source": "The Guardian",
+   "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+   "description": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return to the UK for the final days ",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+   "date": "2026-12-29T20:07:37+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "918ddfab48ab",
+   "source": "Deutsche Welle",
+   "title": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
+   "description": "Solo Colombia y Argentina expresaron su apoyo a Washington en una bronca reunión del Consejo de Seguridad de Naciones Unidas que rechazó el ataque estadounidense y pidió levantar el embargo.",
+   "url": "https://www.dw.com/es/fuertes-críticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-29T20:07:00+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "d63c887c4ae2",
+   "source": "Al Jazeera",
+   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+   "description": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+   "date": "2026-12-29T20:01:36+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "ea4f7d109387",
+   "source": "Al Jazeera",
+   "title": "MSF suspends South Sudan clinics after staff attacks",
+   "description": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "date": "2026-12-29T20:01:23+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "dbbb4e420ff0",
+   "source": "France 24",
+   "title": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
+   "description": "",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
+   "date": "2026-12-29T19:53:11+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "d6cefdf62266",
+   "source": "France 24",
+   "title": "El \"lulismo\" vuelve a triunfar en Brasil: ¿cómo se explica la remontada?",
+   "description": "Luiz Inácio Lula da Silva escribió una nueva página en la historia de Brasil con una remontada electoral sin precedentes que desafió a las encuestas, al bolsonarismo y a la tendencia política regional. A sus 81 años, el líder del Partido de los Trabajadores afronta su cuarto mand",
+   "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-el-lulismo-vuelve-a-triunfar-en-brasil-c%C3%B3mo-se-explica-la-remontada",
+   "date": "2026-12-29T19:49:50+00:00",
+   "category": "Elecciones",
+   "type": "Prensa"
+  },
+  {
+   "id": "53de0afdd4f5",
+   "source": "France 24",
+   "title": "Juan Belikow: \"A EE. UU. parece no importarle la reacción internacional\"",
+   "description": "Pocas horas después del ataque de Estados Unidos contra Cuba, decenas de mandatarios, entre ellos los representantes de Rusia, China y Francia, alzaron la voz para repudiar la acción militar en la isla. Incluso la ONU convocó de emergencia a su Consejo de Seguridad. Aun así, en p",
+   "url": "https://www.france24.com/es/video/20261229-juan-belikow-a-ee-uu-parece-no-importarle-la-recci%C3%B3n-internacional",
+   "date": "2026-12-29T19:47:41+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "db33b6cc8be1",
+   "source": "France 24",
+   "title": "El interés histórico de Estados Unidos sobre Cuba",
+   "description": "Una isla con una ubicación privilegiada en el corazón del Caribe, rica en cobalto y níquel, minerales clave para las baterías y la industria militar. Esa es Cuba, y estas características forman parte de las razones de su interés histórico para Estados Unidos. Para profundizar en ",
+   "url": "https://www.france24.com/es/video/20261229-el-inter%C3%A9s-hist%C3%B3rico-de-estados-unidos-sobre-cuba",
+   "date": "2026-12-29T19:47:10+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "9a57faf1e3e9",
+   "source": "France 24",
+   "title": "Emmanuel Macron: una década en el poder y un legado difícil de definir",
+   "description": "En 2017, Emmanuel Macron llegó al Elíseo como el presidente más joven de la Quinta República, con la promesa de superar las divisiones tradicionales y modernizar Francia. Diez años y dos mandatos después, su balance está marcado por reformas económicas, protestas sociales, una de",
+   "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-emmanuel-macron-una-d%C3%A9cada-en-el-poder-y-un-legado-dif%C3%ADcil-de-definir",
+   "date": "2026-12-29T19:42:09+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "8f160ab6e5fc",
+   "source": "Ex-Ante",
+   "title": "El legado de Henry Purcell, el empresario estadounidense que convirtió a Portillo en un referente mundial del esquí",
+   "description": "El empresario estadounidense Henry Purcell, quien falleció este martes a los 92 años, estuvo más de cuatro décadas al frente de Portillo y fue uno… Lee la nota completa en Ex-Ante | Las noticias que importan",
+   "url": "https://www.ex-ante.cl/negocios/henry-purcell-empresario-detras-portillo/",
+   "date": "2026-12-29T19:33:33+00:00",
+   "category": "Empresas y mercados",
+   "type": "Prensa"
+  },
+  {
+   "id": "c199450c0d51",
+   "source": "Al Jazeera",
+   "title": "UN Security Council members spar over US strike on Cuba, international law",
+   "description": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+   "date": "2026-12-29T19:15:05+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "2fb0c54867b3",
+   "source": "Al Jazeera",
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "description": "The Israeli military remains on the UN blacklist for grave violations against children.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+   "date": "2026-12-29T19:13:28+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "5c8c079aec3a",
+   "source": "France 24",
+   "title": "Las reacciones al ataque de Estados Unidos contra Cuba se multiplican por todo el mundo",
+   "description": "En grandes ciudades de Estados Unidos y Europa decenas de personas se reúnen en las calles para denunciar el ataque de la Administración de Donald Trump contra Cuba. El mandatario estadounidense declaró el lunes en una rueda de prensa que su gobierno respondió a una \"amenaza dire",
+   "url": "https://www.france24.com/es/video/20261229-las-reacciones-al-ataque-de-estados-unidos-contra-cuba-se-multiplican-por-todo-el-mundo",
+   "date": "2026-12-29T19:02:03+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "e4b3ebc36618",
+   "source": "France 24",
+   "title": "Trump asegura que el Ejército estadounidense atacó Cuba para destruir drones",
+   "description": "Donald Trump justificó el ataque de este lunes 28 de diciembre contra La Habana señalando la historia de Cuba como base de actividades de espionaje de adversarios estadounidenses y alegando que la isla había estado desarrollando un programa de armamento \"sofisticado\", que incluía",
+   "url": "https://www.france24.com/es/video/20261229-trump-asegura-que-el-ej%C3%A9rcito-estadounidense-atac%C3%B3-cuba-para-destruir-drones",
+   "date": "2026-12-29T18:57:47+00:00",
+   "category": "Conflictos armados y seguridad internacional",
+   "type": "Prensa"
+  },
+  {
+   "id": "9bbd5e4df45c",
+   "source": "The Guardian",
+   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+   "description": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The ",
+   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "date": "2026-12-29T18:57:39+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "3230799f9e4b",
+   "source": "Al Jazeera",
+   "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+   "description": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+   "date": "2026-12-29T18:52:52+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "8787846f5d4d",
+   "source": "Al Jazeera",
+   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+   "description": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+   "date": "2026-12-29T18:51:11+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "f7cf02190a60",
+   "source": "Al Jazeera",
+   "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+   "description": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+   "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+   "date": "2026-12-29T18:48:27+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "159b5f9a64f1",
+   "source": "Al Jazeera",
+   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+   "description": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+   "date": "2026-12-29T18:43:30+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "d01b37cf83f9",
+   "source": "Río en Línea",
+   "title": "Advierten temperaturas de hasta 35 grados en la Región de Los Ríos",
+   "description": "Un evento de altas temperaturas extremas afectará este viernes 1 de enero a distintas zonas de las regiones de La Araucanía, Los Ríos y Los Lagos, según el aviso meteorológico emitido durante la tarde de este martes 29 de diciembre. El fenómeno, asociado a una condición sinóptica",
+   "url": "https://www.rioenlinea.cl/advierten-temperaturas-de-hasta-35-grados-en-la-region-de-los-rios/",
+   "date": "2026-12-29T18:42:41+00:00",
+   "category": "Regiones (Los Ríos)",
+   "type": "Prensa"
+  },
+  {
+   "id": "fbfff3ed9651",
+   "source": "The Guardian",
+   "title": "Man arrested on suspicion of murder of London tennis club chair",
+   "description": "Melanie Carew, who was found dead in Dulwich Village on Monday, understood to have known suspect A man has been arrested in connection with the murder of the chair of a south-east London tennis club, police have said. Melanie Carew was found dead in a property in Dulwich Village ",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
+   "date": "2026-12-29T18:35:34+00:00",
+   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -29,16 +719,6 @@
    "url": "https://www.france24.com/es/europa/20261229-rusia-y-ucrania-preparan-un-nuevo-intercambio-de-1-400-prisioneros-antes-de-fin-de-a%C3%B1o",
    "date": "2026-12-29T18:09:59+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "2543844f6007",
-   "source": "Radio Cooperativa",
-   "title": "Mosa y prohibición a casas de apuestas: Le afecta a Colo Colo y a la mayoría de los clubes",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El presidente de Blanco y Negro, Aníbal Mosa, manifestó su preocupación por las consecuencias económicas que tendrá para Colo Colo y el fútbol chileno la prohibición de las casas de apuestas y se sumó al llamado de los club",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/mosa-y-prohibicion-a-casas-de-apuestas-le-afecta-a-colo-colo-y-a-la/2026-12-29/150447.html",
-   "date": "2026-12-29T18:04:47+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -59,46 +739,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
    "date": "2026-12-29T18:01:22+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "524a85091b70",
-   "source": "Radio Cooperativa",
-   "title": "Valdivia: PDI incautó 144 kilos de droga, avaluados en 700 millones de pesos",
-   "description": "Un operativo coordinado entre la Fiscalía y la Policía de Investigaciones (PDI) permitió decomisar 144 kilos de droga, avaluados en cerca de 700 millones de pesos, y detener a una persona en una cabaña ubicada en el sector sur de Valdivia, Región de Los Ríos. Entre las sustancias",
-   "url": "https://www.cooperativa.cl/noticias/pais/region-de-los-rios/valdivia-pdi-incauto-144-kilos-de-droga-avaluados-en-700-millones-de/2026-12-29/145928.html",
-   "date": "2026-12-29T17:59:28+00:00",
-   "category": "Regiones (Los Ríos)",
-   "type": "Prensa"
-  },
-  {
-   "id": "ab2641d8a9e7",
-   "source": "Radio Cooperativa",
-   "title": "A los 101 años murió Eve Brenner, reconocida actriz de \"Star Trek\"",
-   "description": "La actriz Eve Brenner , que desarrolló una extensa carrera de más de ocho décadas en el teatro, el cine y la televisión, ha fallecido a los 101 años por causas naturales , confirmó su hijo al medio The Hollywood Reporter . Brenner, conocida también por prestar su voz a la \"Reina ",
-   "url": "https://www.cooperativa.cl/noticias/magazine/television/a-los-101-anos-murio-eve-brenner-reconocida-actriz-de-star-trek/2026-12-29/145840.html",
-   "date": "2026-12-29T17:58:40+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "13f17af0e029",
-   "source": "Radio Cooperativa",
-   "title": "El editorial de Toño Prieto: El mercado se mueve fuerte",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/deportes/cooperativa-deportes/opinion/el-editorial-de-tono-prieto-el-mercado-se-mueve-fuerte/2026-12-29/145616.html",
-   "date": "2026-12-29T17:56:16+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "2c2432fc0c27",
-   "source": "Radio Cooperativa",
-   "title": "Ministro Riveros vendió acciones de Palestino tras cuestionamientos por casas de apuestas",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El ministro del Deporte, Francisco Riveros, reveló este martes que vendió sus acciones de Palestino luego de los cuestionamientos por un eventual conflicto de interés en medio de la discusión por la prohibición de las casas",
-   "url": "https://www.cooperativa.cl/noticias/deportes/gobierno/ministerio-del-deporte/ministro-riveros-vendio-acciones-de-palestino-tras-cuestionamientos-por/2026-12-29/145517.html",
-   "date": "2026-12-29T17:55:17+00:00",
-   "category": "Gobierno y administración pública",
    "type": "Prensa"
   },
   {
@@ -152,26 +792,6 @@
    "type": "Prensa"
   },
   {
-   "id": "919162d351ea",
-   "source": "Radio Cooperativa",
-   "title": "“Navidades Luis Miguel”: el álbum navideño más vendido en la historia de la música en español",
-   "description": "\"Navidades Luis Miguel\" se consolida como el disco navideño en español más vendido del mundo. Certificado multiplatino en Estados Unidos, el álbum debutó en el puesto n.º 1 del ranking Billboard Top Latin Albums en 2006 y mantiene el récord histórico como el álbum navideño en esp",
-   "url": "https://www.cooperativa.cl/noticias/corporativo/noticias/marcas-negocios/navidades-luis-miguel-el-album-navideno-mas-vendido-en-la-historia-de/2026-12-29/144252.html",
-   "date": "2026-12-29T17:42:52+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "f88f9f96c29e",
-   "source": "Radio Cooperativa",
-   "title": "Dólar cerrará 2026 sobre los mil pesos y se prevé impacto en los viajes de vacaciones al extranjero",
-   "description": "A dos días de que termine 2026, el dólar se cotizó este martes en torno a los 1.026 pesos chilenos y podría mantener ese nivel a inicios de 2027, lo que -se prevé- puede afectar al rubro del turismo y de los viajes en plena temporada estival. La divisa no ha bajado del umbral de ",
-   "url": "https://www.cooperativa.cl/noticias/economia/divisas/dolar/dolar-cerrara-2026-sobre-los-mil-pesos-y-se-preve-impacto-en-los-viajes/2026-12-29/144046.html",
-   "date": "2026-12-29T17:40:46+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "24a8464f96a2",
    "source": "Deutsche Welle",
    "title": "DW verifica: circulan videos engañosos sobre el ataque a Cuba",
@@ -189,16 +809,6 @@
    "url": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-29T17:35:22+00:00",
    "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "4d1dd2e10bf2",
-   "source": "Radio Cooperativa",
-   "title": "Alamos por prohibición de casas de apuestas: Genera un caos en una industria frágil",
-   "description": "El presidente de Azul Azul, Eduardo Álamos, expresó una dura crítica contra la ley vinculada a las casas de apuestas en el fútbol chileno , advirtiendo que la normativa dejó en suspenso un acuerdo económico de 9 millones de dólares para Universidad de Chile y denunciando la exist",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/alamos-por-prohibicion-de-casas-de-apuestas-genera-un-caos-en-una/2026-12-29/143417.html",
-   "date": "2026-12-29T17:34:17+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -262,26 +872,6 @@
    "type": "Prensa"
   },
   {
-   "id": "1fa1412da958",
-   "source": "Radio Cooperativa",
-   "title": "SMA formulará cargos por contaminación del Río Mapocho ocurrido en 2025",
-   "description": "La Superintendencia del Medio Ambiente (SMA) anunció que formulará cargos por un episodio de contaminación ocurrido en el Río Mapocho en mayo de 2025, durante el Gobierno de Gabriel Boric, en el marco de sesión especial investigadora de la Cámara Baja instalada para indagar las r",
-   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-formulara-cargos-por-contaminacion-del-rio-mapocho-ocurrido-en-2025/2026-12-29/142451.html",
-   "date": "2026-12-29T17:24:51+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "83f78d40392f",
-   "source": "Radio Cooperativa",
-   "title": "El fenómeno del horror \"Obsesión\" finalmente llega al streaming",
-   "description": "A casi ocho meses de su estreno en cines, el fenómeno del horror \"Obsession\" (\"Obsesión\") finalmente estará disponible en una plataforma de streaming . HBO Max anunció que el taquillero largometraje dirigido por Curry Barker se estrenará el próximo viernes 15 de enero en su catál",
-   "url": "https://www.cooperativa.cl/noticias/magazine/streaming/el-fenomeno-del-horror-obsesion-finalmente-llega-al-streaming/2026-12-29/142445.html",
-   "date": "2026-12-29T17:24:45+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "b1ee93d33f66",
    "source": "The Guardian",
    "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
@@ -289,26 +879,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
    "date": "2026-12-29T17:22:00+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "5e6c77f8a42d",
-   "source": "Radio Cooperativa",
-   "title": "Google sufrió un ciberataque en Navidad",
-   "description": "Google , filial de la tecnológica Alphabet, reveló este martes que \"sufrió una intrusión informática\" los días 24 y 25 de diciembre en un entorno independiente de pruebas en la nube que alojaba modelos de su inteligencia artificial (IA) Gemini . Según un informe regulatorio prese",
-   "url": "https://www.cooperativa.cl/noticias/magazine/sucesos/google-sufrio-un-ciberataque-en-navidad/2026-12-29/141634.html",
-   "date": "2026-12-29T17:16:34+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "d456e2d48d89",
-   "source": "Radio Cooperativa",
-   "title": "Consejo de Seguridad se reúne de emergencia por ataque militar de EE.UU. contra Cuba",
-   "description": "El Consejo de Seguridad de Naciones Unidas se mantiene reunido para abordar el ataque militar de Estados Unidos contra Cuba , acción que fue calificada por el secretario general de la ONU, António Guterres , como \"una violación del derecho internacional\". \"(El pueblo de Cuba) no ",
-   "url": "https://www.cooperativa.cl/noticias/mundo/cuba/consejo-de-seguridad-se-reune-de-emergencia-por-ataque-militar-de-ee-uu/2026-12-29/140551.html",
-   "date": "2026-12-29T17:05:51+00:00",
-   "category": "Derecho internacional",
    "type": "Prensa"
   },
   {
@@ -329,26 +899,6 @@
    "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
    "date": "2026-12-29T17:00:03+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "73ef180adc89",
-   "source": "The Guardian",
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "description": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new pr",
-   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "date": "2026-12-29T16:58:14+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "0473d3a6e43e",
-   "source": "Radio Cooperativa",
-   "title": "Esto fue lo más visto de la televisión chilena en 2026",
-   "description": "Ibope, la compañía encargada de medir audiencias en la televisión abierta, entregó el listado de los contenidos más vistos en Chile durante 2026. El ránking estuvo encabezado por la ceremonia de clausura del Mundial de Fútbol 2026 , la cual se emitió el 19 de julio y terminó con ",
-   "url": "https://www.cooperativa.cl/noticias/magazine/television/esto-fue-lo-mas-visto-de-la-television-chilena-en-2026/2026-12-29/135341.html",
-   "date": "2026-12-29T16:53:41+00:00",
-   "category": "",
    "type": "Prensa"
   },
   {
@@ -392,16 +942,6 @@
    "type": "Prensa"
   },
   {
-   "id": "e3f1b6367d0f",
-   "source": "Al Jazeera",
-   "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-   "description": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-   "date": "2026-12-29T16:39:01+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "de73880ed3c3",
    "source": "Deutsche Welle",
    "title": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
@@ -409,16 +949,6 @@
    "url": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-29T16:34:00+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "96043e6d3675",
-   "source": "Al Jazeera",
-   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "description": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-   "date": "2026-12-29T16:15:34+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -452,126 +982,6 @@
    "type": "Prensa"
   },
   {
-   "id": "b3db35593f52",
-   "source": "Al Jazeera",
-   "title": "Finland boosts air defences after shooting down Russian missile",
-   "description": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-   "date": "2026-12-29T15:53:32+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "e3ead662907e",
-   "source": "Al Jazeera",
-   "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-   "description": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
-   "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-   "date": "2026-12-29T15:52:50+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "a31b348cc483",
-   "source": "Al Jazeera",
-   "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-   "description": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-   "date": "2026-12-29T15:50:54+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "38448eb2fe46",
-   "source": "Al Jazeera",
-   "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-   "description": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-   "date": "2026-12-29T15:32:13+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "b88fc564c399",
-   "source": "The Guardian",
-   "title": "London has had biggest exodus of residents among global capitals, says OECD",
-   "description": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Dev",
-   "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "date": "2026-12-29T15:24:45+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "4dd474dee6b0",
-   "source": "Al Jazeera",
-   "title": "Protests erupt across US against attack on Cuba",
-   "description": "Protests erupt across US against attack on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-   "date": "2026-12-29T15:07:20+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "9bbd5e4df45c",
-   "source": "The Guardian",
-   "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-   "description": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear br",
-   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "date": "2026-12-29T14:57:07+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "0d9968ed5d11",
-   "source": "The Guardian",
-   "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
-   "description": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future Poundstretcher says it intends to appoint administrators, putting a",
-   "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-   "date": "2026-12-29T14:57:05+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "00f3d2b1b324",
-   "source": "Río en Línea",
-   "title": "Desbaratan centro de elaboración de drogas en Valdivia: Incautan más de 144 kilos avaluados en $770 millones",
-   "description": "Un importante centro de elaboración, procesamiento y acopio de drogas que funcionaba en una cabaña del sector Vuelta La Culebra, en Valdivia, fue desbaratado tras una investigación conjunta entre la Fiscalía Regional de Los Ríos y la Policía de Investigaciones (PDI). El procedimi",
-   "url": "https://www.rioenlinea.cl/desbaratan-centro-de-elaboracion-de-drogas-en-valdivia-incautan-mas-de-144-kilos-avaluados-en-770-millones/",
-   "date": "2026-12-29T14:43:12+00:00",
-   "category": "Regiones (Los Ríos)",
-   "type": "Prensa"
-  },
-  {
-   "id": "6c1696aaa7ca",
-   "source": "Al Jazeera",
-   "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-   "description": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-   "date": "2026-12-29T14:41:51+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "0a7545383d5d",
-   "source": "Al Jazeera",
-   "title": "South Africa beat England by 191 runs in second Test to level the series",
-   "description": "South Africa's fast-bowling duo of Anrich Nortje and Kagiso Rabada led South Africa to victory in Centurion.",
-   "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-   "date": "2026-12-29T14:39:27+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "099d89138182",
-   "source": "Al Jazeera",
-   "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-   "description": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
-   "date": "2026-12-29T14:24:30+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "dcfcc0f2ab50",
    "source": "Deutsche Welle",
    "title": "Francia: el mito del presidente todopoderoso",
@@ -579,26 +989,6 @@
    "url": "https://www.dw.com/es/francia-el-mito-del-presidente-todopoderoso/a-80314131?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-29T14:15:00+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "b57561cb361d",
-   "source": "Al Jazeera",
-   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-   "description": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
-   "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-   "date": "2026-12-29T13:49:17+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "e282e9a5ee97",
-   "source": "Al Jazeera",
-   "title": "Aston Villa vs Liverpool: Premier League – Predictions, teams and form",
-   "description": "Villa host stuttering Liverpool in the Premier League's final gameweek of 2026. Only two points separate the teams.",
-   "url": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss",
-   "date": "2026-12-29T13:49:13+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -610,16 +1000,6 @@
    "date": "2026-12-29T13:38:59+00:00",
    "category": "Elecciones",
    "type": "Oficial"
-  },
-  {
-   "id": "62b92a44a5d4",
-   "source": "The Guardian",
-   "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-   "description": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump admi",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-   "date": "2026-12-29T13:28:39+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
   },
   {
    "id": "557f1fa9788c",
@@ -642,86 +1022,6 @@
    "type": "Prensa"
   },
   {
-   "id": "18f0651f1acf",
-   "source": "Al Jazeera",
-   "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-   "description": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-   "date": "2026-12-29T13:11:16+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "8e8eb185718e",
-   "source": "Al Jazeera",
-   "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-   "description": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
-   "date": "2026-12-29T13:03:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "44510e676afe",
-   "source": "Al Jazeera",
-   "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-   "description": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-   "date": "2026-12-29T13:01:13+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "a50562928dc3",
-   "source": "The Guardian",
-   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-   "description": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and m",
-   "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-   "date": "2026-12-29T13:00:54+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "2005a73da16a",
-   "source": "The Guardian",
-   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-   "description": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questionin",
-   "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-   "date": "2026-12-29T13:00:54+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "19680ef2fa8a",
-   "source": "Al Jazeera",
-   "title": "Lebanon’s second airport brings optimism over potential economic boost",
-   "description": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
-   "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-   "date": "2026-12-29T13:00:27+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "14f44362899d",
-   "source": "Ex-Ante",
-   "title": "Fondos generacionales: el desafío comienza el 1 de abril",
-   "description": "Chile tiene por delante una oportunidad importante para dar un salto en la forma de administrar el ahorro previsional y avanzar hacia un modelo más… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/afteroffice/fondos-generacionales-el-desafio/",
-   "date": "2026-12-29T13:00:01+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "4dac1f68b861",
-   "source": "Al Jazeera",
-   "title": "What ties does Cuba have to Russia and China, and could they act?",
-   "description": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-   "date": "2026-12-29T12:46:45+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "7c759f48923f",
    "source": "The Guardian",
    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
@@ -729,16 +1029,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
    "date": "2026-12-29T12:08:45+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "2bfaaeb8e057",
-   "source": "Al Jazeera",
-   "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-   "description": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-   "date": "2026-12-29T12:07:57+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -754,8 +1044,8 @@
   {
    "id": "11f45e8e53de",
    "source": "Naciones Unidas",
-   "title": "El Consejo de Seguridad se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
-   "description": "El máximo órgano de seguridad de la ONU aborda este martes la situación en Cuba, un día después de los ataques militares estadounidenses contra la isla. El Secretario General advierte del riesgo de una escalada en un país que ya atraviesa una profunda crisis económica y humanitar",
+   "title": "El Consejo de Seguridad de la ONU se reúne de emergencia tras los ataques de Estados Unidos contra Cuba",
+   "description": "Washington defiende su intervención militar, mientras La Habana pide a la ONU que impida una nueva agresión y asegura que sus fuerzas armadas están listas para combatir. En un Consejo de Seguridad profundamente dividido, António Guterres advierte del riesgo de una escalada que ag",
    "url": "https://news.un.org/feed/view/es/story/2026/12/1542340",
    "date": "2026-12-29T12:00:00+00:00",
    "category": "Estados Unidos y Canadá",
@@ -769,26 +1059,6 @@
    "url": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-29T11:57:50+00:00",
    "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "af0f0bdc4c14",
-   "source": "Al Jazeera",
-   "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-   "description": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-   "date": "2026-12-29T11:55:12+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "f920fa342a68",
-   "source": "Al Jazeera",
-   "title": "In Miami, US strikes on Cuba draw mixed emotions",
-   "description": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-   "date": "2026-12-29T11:36:38+00:00",
-   "category": "América Latina",
    "type": "Prensa"
   },
   {
@@ -819,16 +1089,6 @@
    "url": "https://www.dw.com/es/trump-bajo-presión-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-29T10:32:00+00:00",
    "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "2ccbcfccaec9",
-   "source": "Deutsche Welle",
-   "title": "La UE evita condenar el ataque de EE. UU. a Cuba y pide moderación",
-   "description": "La Unión Europea reclama moderación y respeto al derecho internacional tras el ataque estadounidense contra Cuba, pero evita condenarlo expresamente. Eslovaquia fue el único país que no respaldó el comunicado.",
-   "url": "https://www.dw.com/es/la-ue-evita-condenar-el-ataque-de-ee-uu-a-cuba-y-pide-moderación/a-80312058?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-29T10:09:00+00:00",
-   "category": "Regiones (Los Ríos)",
    "type": "Prensa"
   },
   {
@@ -882,26 +1142,6 @@
    "type": "Prensa"
   },
   {
-   "id": "5d421a1f2172",
-   "source": "The Guardian",
-   "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-   "description": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died Sam Mitchell was close to tears as he paid tribute to Jarman Impey, saying he was in shock after the death of the popular AFL All-Aust",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-   "date": "2026-12-29T05:53:47+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "0e016aeb6112",
-   "source": "The Guardian",
-   "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-   "description": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first ",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-   "date": "2026-12-29T04:57:00+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "4867a7347a38",
    "source": "France 24",
    "title": "Pedro Velázquez: \"EE. UU. hizo una jugada para demostrar que tiene poder sobre Cuba\"",
@@ -942,146 +1182,6 @@
    "type": "Prensa"
   },
   {
-   "id": "3c3c60da3d57",
-   "source": "France 24",
-   "title": "Cubanos en Miami celebran el ataque de Estados Unidos contra Cuba",
-   "description": "En Miami, grupos de cubanos salieron a celebrar el ataque estadounidense contra La Habana y expresaron su apoyo con consignas como \"Cuba libre\". Los manifestantes piden libertad y consideran que esta operación podría ser un primer paso hacia la liberación del país. Desde el terre",
-   "url": "https://www.france24.com/es/video/20261229-cubanos-en-miami-celebran-el-ataque-de-estados-unidos-contra-cuba",
-   "date": "2026-12-29T01:26:14+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "7c980f7bd6f0",
-   "source": "France 24",
-   "title": "Camilo González: \"Cuba esperaba al 3 de enero para rebajar las tensiones con Trump\"",
-   "description": "El 3 de enero de 2027 se posesionará el nuevo Congreso de Estados Unidos, de mayoría demócrata. Desde ya, algunos legisladores cuestionan la amenaza directa con la que Donald Trump justificó el ataque contra Cuba. Para analizar la respuesta del Congreso y las implicaciones de la ",
-   "url": "https://www.france24.com/es/video/20261229-camilo-gonz%C3%A1lez-cuba-esperaba-al-3-de-enero-para-rebajar-las-tensiones-con-trump",
-   "date": "2026-12-29T01:25:57+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "84765af52ea8",
-   "source": "France 24",
-   "title": "Informe desde Rock Hill: así reacciona el Congreso de Estados Unidos al ataque contra Cuba",
-   "description": "El próximo 3 de enero asumirá un nuevo Congreso en Estados Unidos, mientras continúan las reacciones al ataque anunciado por Donald Trump contra instalaciones militares cubanas. Mike Johnson aseguró que Marco Rubio coordinaba una teleconferencia con congresistas, pero Chuck Schum",
-   "url": "https://www.france24.com/es/video/20261229-informe-desde-rock-hill-as%C3%AD-reacciona-el-congreso-de-estados-unidos-al-ataque-contra-cuba",
-   "date": "2026-12-29T01:25:47+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "eca2bb60cff0",
-   "source": "France 24",
-   "title": "¿El ataque de Trump a Cuba violó el derecho internacional?",
-   "description": "El presidente Donald Trump asegura que el Ejército estadounidense atacó Cuba para destruir drones, misiles y torpedos que, según él, amenazaban a los estadounidenses y a la navegación estadounidense. Mandatarios de todas las tendencias y analistas apuntan a una violación del dere",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-a-cuba-viola-el-derecho-internacional",
-   "date": "2026-12-29T01:11:11+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "d2457ea89739",
-   "source": "Ex-Ante",
-   "title": "Kast no valida el ataque de Trump a Cuba: las claves de la declaración y la fisura que deja en la derecha y la izquierda",
-   "description": "La Cancillería respondió al bombardeo estadounidense con un texto que no respalda a Trump ni condena el ataque, y rechaza la dictadura cubana. En el… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/internacional/kast-cuba-fisura-derecha-izquierda/",
-   "date": "2026-12-29T00:36:52+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "a982ed758e78",
-   "source": "Ex-Ante",
-   "title": "Los detalles del ataque a Cuba y las dudas de la prensa de EE.UU. sobre los motivos de Trump",
-   "description": "Cuatro cazas F-35 lanzaron 32 bombas de precisión contra cuatro almacenes del astillero de Casablanca, en La Habana. El argumento de Trump para el ataque… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/internacional/detalles-del-ataque-a-cuba/",
-   "date": "2026-12-29T00:30:34+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "c08f681d9d91",
-   "source": "Ex-Ante",
-   "title": "Viajes al Amazona y a la Fórmula 1: los casos más polémicos de los jueces expulsados y el enredo de Urrutia",
-   "description": "El hoy exjuez de familia Diego Illanes viajó a España por estudios, período en que presentó licencias y arbitró combates de boxeo. El magistrado de… Lee la nota completa en Ex-Ante | Las noticias que importan",
-   "url": "https://www.ex-ante.cl/nacional/jueces-expulsados-suprema-viajes-polemicos/",
-   "date": "2026-12-29T00:25:41+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "8b9e314535ce",
-   "source": "France 24",
-   "title": "EE. UU. justifica ataque contra Cuba como una medida de \"seguridad nacional\"",
-   "description": "\"Una defensa de la seguridad nacional\", así calificó el Gobierno estadounidense el ataque perpetrado en la madrugada de este 28 de diciembre contra instalaciones militares en Cuba. Donald Trump aseguró que la isla contaba con un programa de armas que incluía drones aéreos, misile",
-   "url": "https://www.france24.com/es/video/20261229-ee-uu-justifica-ataque-contra-cuba-como-una-medida-de-seguridad-nacional",
-   "date": "2026-12-29T00:03:37+00:00",
-   "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "863df3736a38",
-   "source": "France 24",
-   "title": "¿Cómo han cambiado las relaciones diplomáticas entre Estados Unidos y Cuba?",
-   "description": "El presidente de Estados Unidos, Donald Trump, anunció este lunes 28 de diciembre que las Fuerzas Armadas estadounidenses llevaron a cabo un \"ataque de precisión\" contra Cuba con el objetivo de desmantelar su supuesto \"programa de drones y misiles ofensivos\". Según el mandatario,",
-   "url": "https://www.france24.com/es/video/20261229-c%C3%B3mo-han-cambiado-las-relaciones-diplom%C3%A1ticas-entre-estados-unidos-y-cuba",
-   "date": "2026-12-29T00:01:43+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "683417e3ce8a",
-   "source": "France 24",
-   "title": "Cuba y EE. UU.: 75 años de tensiones al borde del conflicto",
-   "description": "Las relaciones diplomáticas entre Cuba y Estados Unidos han estado marcadas por la tensión y la animadversión durante gran parte de los últimos 75 años. Aunque apenas 145 kilómetros separan a ambos países en su punto más cercano, nunca han estado oficialmente en guerra. Sin embar",
-   "url": "https://www.france24.com/es/video/20261229-cuba-y-ee-uu-75-a%C3%B1os-de-tensiones-al-borde-del-conflicto",
-   "date": "2026-12-29T00:01:34+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "e72fe0738214",
-   "source": "France 24",
-   "title": "Cuba rompe relaciones con EE. UU. tras ataque contra La Habana",
-   "description": "Fuertes explosiones despertaron a los residentes de La Habana en la madrugada de este 28 de diciembre. Estados Unidos lanzó un \"ataque de precisión\" contra Cuba, una ofensiva que fue condenada por el presidente cubano, Miguel Díaz-Canel, quien aseguró que su Ejército está \"prepar",
-   "url": "https://www.france24.com/es/video/20261229-cuba-rompe-relaciones-con-ee-uu-tras-ataque-contra-la-habana",
-   "date": "2026-12-29T00:00:08+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "65c5bf9ef7b9",
-   "source": "France 24",
-   "title": "Anna Ayuso: 'EE. UU. quiere forzar a Cuba a negociar un cambio de régimen'",
-   "description": "El presidente de Estados Unidos, Donald Trump, convocó una reunión del Escudo de las Américas tras el \"ataque de precisión\" lanzado este 28 de diciembre contra Cuba. ¿Qué se puede esperar del encuentro? ¿Buscará apoyos? Lo analizamos con Anna Ayuso, investigadora sénior para Amér",
-   "url": "https://www.france24.com/es/video/20261228-anna-ayuso-ee-uu-quiere-forzar-a-cuba-a-negociar-un-cambio-de-r%C3%A9gimen",
-   "date": "2026-12-28T23:57:50+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "d79b7358a577",
-   "source": "France 24",
-   "title": "Miguel Díaz-Canel, el hijo de la revolución que llegó a la cima de Cuba",
-   "description": "Nacido en 1960, un año después de la revolución de Fidel Castro, Miguel Díaz-Canel es un hijo de ese proceso que escaló hasta la cima del Estado cubano. Desde joven militó en las organizaciones afiliadas al Partido Comunista y, tras ocupar cargos locales, ascendió en la jerarquía",
-   "url": "https://www.france24.com/es/video/20261228-miguel-d%C3%ADaz-canel-el-hijo-de-la-revoluci%C3%B3n-que-lleg%C3%B3-a-la-cima-de-cuba",
-   "date": "2026-12-28T23:57:24+00:00",
-   "category": "Partidos políticos",
-   "type": "Prensa"
-  },
-  {
-   "id": "9b643fa12cea",
-   "source": "France 24",
-   "title": "Así reacciona América Latina al ataque de Estados Unidos contra Cuba",
-   "description": "El mundo reacciona al ataque de Estados Unidos contra Cuba en la madrugada de este 28 de diciembre. En Latinoamérica, la presidenta de México, Claudia Sheinbaum, pidió respeto \"irrestricto\" a la soberanía de la isla, y el Gobierno de Brasil rechazó la \"injerencia en asuntos inter",
-   "url": "https://www.france24.com/es/video/20261228-as%C3%AD-reacciona-am%C3%A9rica-latina-al-ataque-de-estados-unidos-contra-cuba",
-   "date": "2026-12-28T23:56:00+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "118e07a081d1",
    "source": "CIPER Chile",
    "title": "Anglo American asegura que continúan filtraciones en el Mapocho; Suprema removió a 18 jueces por viajar durante licencias médicas, y Ejecutivo no recurrirá al TC por prohibición de casas de apuestas ilegales",
@@ -1099,46 +1199,6 @@
    "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-28T22:58:02+00:00",
    "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "e7a5d0f36aed",
-   "source": "France 24",
-   "title": "Cuba y Venezuela: décadas de cooperación política y económica",
-   "description": "🇨🇺🇻🇪 Unidos por afinidades políticas, #Cuba y #Venezuela mantienen una estrecha relación desde hace décadas. Tras la caída del bloque soviético, Cuba atravesó una profunda crisis económica durante los años noventa. A partir de 1999, el apoyo del gobierno de Hugo Chávez contribuyó",
-   "url": "https://www.france24.com/es/video/20261228-cuba-y-venezuela-d%C3%A9cadas-de-cooperaci%C3%B3n-pol%C3%ADtica-y-econ%C3%B3mica-1",
-   "date": "2026-12-28T22:47:33+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "35af99e475a9",
-   "source": "France 24",
-   "title": "De la Espriella apoya ataque de Trump y pide indagar si drones de grupos armados colombianos vienen de Cuba",
-   "description": "Abelardo de la Espriella pidió investigar si los drones que utilizan los grupos armados ilegales en Colombia provienen de Cuba. Esto luego de que EE. UU. atacara este lunes 28 de diciembre instalaciones militares en la isla donde supuestamente los fabrican.",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-de-la-espriella-apoya-ataque-de-trump-y-pide-indagar-si-drones-de-grupos-armados-colombianos-vienen-de-cuba",
-   "date": "2026-12-28T22:32:05+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "e95d506e18fb",
-   "source": "France 24",
-   "title": "Cubanos relatan el ataque estadounidense contra la isla",
-   "description": "🇨🇺 Trump anunció un “ataque de precisión” contra Cuba para eliminar su “programa de drones y misiles ofensivos”. Según informó, destruyó instalaciones militares en el puerto de La Habana. Ciudadanos de La Habana cuentan cómo vivieron esta madrugada.",
-   "url": "https://www.france24.com/es/cubanos-relatan-el-ataque-estadounidense-contra-la-isla",
-   "date": "2026-12-28T22:27:17+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "8fbce9f30394",
-   "source": "France 24",
-   "title": "Así fue como Trump anunció el \"ataque de precisión\" contra Cuba",
-   "description": "🇨🇺🇺🇸 #DonaldTrump anunció en la madrugada de este 28 de diciembre que, bajo su orden, las Fuerzas Armadas de #EstadosUnidos y el Comando Sur lanzaron un ataque de precisión contra #Cuba \"para eliminar su programa ofensivo de drones y misiles, que es de gran envergadura\".",
-   "url": "https://www.france24.com/es/video/20261228-as%C3%AD-fue-como-trump-anunci%C3%B3-el-ataque-de-precisi%C3%B3n-contra-cuba",
-   "date": "2026-12-28T22:26:20+00:00",
-   "category": "Conflictos armados y seguridad internacional",
    "type": "Prensa"
   },
   {
@@ -1179,16 +1239,6 @@
    "url": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-28T20:20:43+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "9ac86ae68921",
-   "source": "France 24",
-   "title": "Finlandia asegura que Putin admitió la \"gravedad\" del caso del misil ruso derribado en territorio finlandés",
-   "description": "El presidente ruso, Vladímir Putin, admitió hoy la \"gravedad\" y asumió la responsabilidad del incidente ocurrido la pasada semana, cuando Finlandia derribó un misil ruso KH-101. Su declaración tuvo lugar este lunes 28 de diciembre, durante una conversación telefónica con el manda",
-   "url": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
-   "date": "2026-12-28T20:09:14+00:00",
-   "category": "Rusia y espacio postsoviético",
    "type": "Prensa"
   },
   {
@@ -1722,16 +1772,6 @@
    "type": "Prensa"
   },
   {
-   "id": "a129c1f303fc",
-   "source": "BBC Mundo",
-   "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-   "description": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
-   "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T17:52:38+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "91567e041308",
    "source": "CIPER Chile",
    "title": "Medio ambiente: la contradicción vital del gobierno",
@@ -1792,16 +1832,6 @@
    "type": "Oficial"
   },
   {
-   "id": "ae8369914474",
-   "source": "BBC Mundo",
-   "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
-   "description": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas de excesos.",
-   "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T09:59:46+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "231333f721b3",
    "source": "The Guardian",
    "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
@@ -1809,16 +1839,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
    "date": "2026-12-24T04:17:18+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "3ef19a51526e",
-   "source": "BBC Mundo",
-   "title": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
-   "description": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
-   "url": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T00:21:41+00:00",
-   "category": "América Latina",
    "type": "Prensa"
   },
   {
@@ -1862,36 +1882,6 @@
    "type": "Prensa"
   },
   {
-   "id": "ca37ff53353c",
-   "source": "CIPER Chile",
-   "title": "Consejo de Defensa del Estado decide no querellarse contra Andrés Chadwick en la arista donde se indaga a Manuel Guerra",
-   "description": "La entrada Consejo de Defensa del Estado decide no querellarse contra Andrés Chadwick en la arista donde se indaga a Manuel Guerra se publicó primero en CIPER Chile .",
-   "url": "https://www.ciperchile.cl/2026/12/23/consejo-de-defensa-del-estado-decide-no-querellarse-contra-andres-chadwick-en-la-arista-donde-se-indaga-a-manuel-guerra/?utm_source=rss&utm_medium=rss&utm_campaign=consejo-de-defensa-del-estado-decide-no-querellarse-contra-andres-chadwick-en-la-arista-donde-se-indaga-a-manuel-guerra",
-   "date": "2026-12-23T15:01:56+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "d302f5511588",
-   "source": "CIPER Chile",
-   "title": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
-   "description": "La entrada SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025 se publicó primero en CIPER Chile .",
-   "url": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/?utm_source=rss&utm_medium=rss&utm_campaign=sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025",
-   "date": "2026-12-23T14:17:18+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "dbf162cd1c31",
-   "source": "CIPER Chile",
-   "title": "Los Bronces: revisar los supuestos, no solo las multas",
-   "description": "La entrada Los Bronces: revisar los supuestos, no solo las multas se publicó primero en CIPER Chile .",
-   "url": "https://www.ciperchile.cl/2026/12/23/s-bronces-revisar-los-supuestos-no-solo-las-multas/?utm_source=rss&utm_medium=rss&utm_campaign=s-bronces-revisar-los-supuestos-no-solo-las-multas",
-   "date": "2026-12-23T13:19:33+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
    "id": "80f2741217ae",
    "source": "Naciones Unidas",
    "title": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
@@ -1922,16 +1912,6 @@
    "type": "Oficial"
   },
   {
-   "id": "c7751bd114f1",
-   "source": "BBC Mundo",
-   "title": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas",
-   "description": "Sin antojos de comida, muchas de las personas que toman medicamentos para bajar de peso dicen que centran su atención en la familia, pero otras admiten que una Navidad sin excesos puede resultar extraña.",
-   "url": "https://www.bbc.com/mundo/articles/cw3dd9ggemrzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T11:30:18+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "7818a8299e1f",
    "source": "BBC Mundo",
    "title": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
@@ -1950,16 +1930,6 @@
    "date": "2026-12-23T10:00:00+00:00",
    "category": "",
    "type": "Oficial"
-  },
-  {
-   "id": "3514c93eb89c",
-   "source": "CIPER Chile",
-   "title": "Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales",
-   "description": "La entrada Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales se publicó primero en CIPER Chile .",
-   "url": "https://www.ciperchile.cl/2026/12/22/radar-22-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=radar-22-12-2026",
-   "date": "2026-12-22T23:01:08+00:00",
-   "category": "Congreso Nacional",
-   "type": "Prensa"
   },
   {
    "id": "9117d243b49f",
@@ -2000,16 +1970,6 @@
    "date": "2026-12-22T12:00:00+00:00",
    "category": "Oriente Medio",
    "type": "Oficial"
-  },
-  {
-   "id": "15c59c165921",
-   "source": "BBC Mundo",
-   "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
-   "description": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
-   "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T00:00:00+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
   },
   {
    "id": "3fea45af8255",
