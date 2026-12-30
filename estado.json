@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-30T16:04:43.717769+00:00",
+ "updated": "2026-12-30T21:52:21.043971+00:00",
  "feeds": {
   "CIPER Chile": {
-   "ok": false,
-   "err": "The read operation timed out"
+   "ok": true,
+   "n": 16,
+   "url": "https://www.ciperchile.cl/feed/"
   },
   "Radio Bío-Bío": {
    "ok": true,
@@ -48,7 +49,7 @@
   },
   "Deutsche Welle": {
    "ok": true,
-   "n": 16,
+   "n": 17,
    "url": "https://rss.dw.com/xml/rss-sp-all"
   },
   "France 24": {
@@ -113,9 +114,8 @@
    "err": "HTTP Error 404: Not Found"
   },
   "Naciones Unidas": {
-   "ok": true,
-   "n": 30,
-   "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml"
+   "ok": false,
+   "err": "not well-formed (invalid token): line 1, column 0"
   },
   "Fondo Monetario Internacional": {
    "ok": false,
