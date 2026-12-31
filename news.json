@@ -1,14 +1,524 @@
 {
- "updated": "2026-12-31T02:14:36.330358+00:00",
+ "updated": "2026-12-31T10:18:33.857361+00:00",
  "items": [
+  {
+   "id": "de264a725985",
+   "source": "Deutsche Welle",
+   "title": "Autoridades indias temen unos 60 muertos tras avalancha en Cachemira",
+   "description": "El alud sepultó una aldea remota del valle de Gurez durante la peor tormenta invernal en más de medio siglo en la Cachemira administrada por India, donde la falta de comunicación retrasó la alerta.",
+   "url": "https://www.dw.com/es/autoridades-indias-temen-unos-60-muertos-tras-avalancha-en-cachemira/a-80324350?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-31T09:59:00+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "3ec046bec7ce",
+   "source": "Al Jazeera",
+   "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+   "description": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+   "date": "2026-12-31T09:56:24+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "e322863cbd19",
+   "source": "Al Jazeera",
+   "title": "What’s next for the global economy in 2027?",
+   "description": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "date": "2026-12-31T09:56:11+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "8d04710bb291",
+   "source": "Al Jazeera",
+   "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+   "description": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+   "date": "2026-12-31T09:51:41+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "457e8abdf00e",
+   "source": "Al Jazeera",
+   "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+   "description": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+   "date": "2026-12-31T09:50:37+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "6ca7e2e0f05e",
+   "source": "Al Jazeera",
+   "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+   "description": "Guatemala receives final US deportees as 73,000 return in 2026",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+   "date": "2026-12-31T09:14:17+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "13ef1c5368a6",
+   "source": "The Guardian",
+   "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+   "description": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned not to bank on significant",
+   "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+   "date": "2026-12-31T09:14:13+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "4c348b2a1743",
+   "source": "The Guardian",
+   "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
+   "description": "Official says many houses in Indian Kashmiri village Gund Gul Sheikh, cut off for a week, likely to have been buried About 60 people are believed to have ⁠been killed in an avalanche in Indian Kashmir, a senior official said, as the heaviest snowfall in decades ⁠battered the Hima",
+   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "date": "2026-12-31T09:08:50+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "d649d33f188a",
+   "source": "Al Jazeera",
+   "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
+   "description": "Around 60 people are buried under avalanche that hit Gund Gul Sheikh village in Gurez area of disputed Himalayan region.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+   "date": "2026-12-31T09:03:59+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "76d1cb820b27",
+   "source": "The Guardian",
+   "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+   "description": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound ",
+   "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+   "date": "2026-12-31T09:00:47+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "1f8b198ea492",
+   "source": "Al Jazeera",
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "description": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "date": "2026-12-31T08:39:21+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "24f3ca1c723b",
+   "source": "Al Jazeera",
+   "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "description": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "date": "2026-12-31T08:36:54+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "7d34c918cd22",
+   "source": "Al Jazeera",
+   "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+   "description": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+   "date": "2026-12-31T08:30:17+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "5fe7d29d571f",
+   "source": "The Guardian",
+   "title": "Cold-health alert across England as Storm Eric to bring snow and high winds to UK",
+   "description": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland A cold-health alert has come into force for all of England, as Storm Eric is forecast to bring snow and winds of more than 80mph to parts of the UK on New Year’s Day. The UK Healt",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+   "date": "2026-12-31T08:11:47+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "d42b05dc6c4d",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "description": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+   "date": "2026-12-31T08:06:57+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "f4cc2b489468",
+   "source": "The Guardian",
+   "title": "Scientists taking ingenious steps in search for aliens",
+   "description": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Staring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings. “Sometimes I think the surest sig",
+   "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+   "date": "2026-12-31T08:00:45+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "6bd3860e0182",
+   "source": "Al Jazeera",
+   "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+   "description": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+   "date": "2026-12-31T07:55:36+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "866ab6911b7b",
+   "source": "Al Jazeera",
+   "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+   "description": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+   "date": "2026-12-31T07:46:48+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "195d32b2b9b6",
+   "source": "Deutsche Welle",
+   "title": "Accidente de autobús en Turquía deja 23 muertos y 25 heridos",
+   "description": "El vehículo, que formaba parte de una caravana con destino a Georgia, perdió el control por el hielo en la vía y se precipitó por un terraplén en el este de Turquía, según autoridades.",
+   "url": "https://www.dw.com/es/accidente-de-autobús-en-turquía-deja-23-muertos-y-25-heridos/a-80324053?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-31T07:31:00+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "d38579b19045",
+   "source": "Al Jazeera",
+   "title": "Who can hold the US accountable for the Havana strike?",
+   "description": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+   "date": "2026-12-31T07:24:23+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "2f0a6cf795db",
+   "source": "Al Jazeera",
+   "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+   "description": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+   "date": "2026-12-31T07:17:31+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "0a41c69df7c5",
+   "source": "Al Jazeera",
+   "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "description": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "date": "2026-12-31T07:14:10+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "f001fb3d95da",
+   "source": "Al Jazeera",
+   "title": "Man United end year on a high as confidence returns with back-to-back wins",
+   "description": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
+   "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+   "date": "2026-12-31T07:10:20+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "c67c6dd78704",
+   "source": "Al Jazeera",
+   "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+   "description": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+   "date": "2026-12-31T07:07:48+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "2f5c7190929d",
+   "source": "The Guardian",
+   "title": "Wildcats breed in English countryside for first time in more than a century",
+   "description": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats, which",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "date": "2026-12-31T07:00:45+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "0498fce6250c",
+   "source": "The Guardian",
+   "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+   "description": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and inj",
+   "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+   "date": "2026-12-31T06:57:46+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "46bb56da338f",
+   "source": "Al Jazeera",
+   "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
+   "description": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
+   "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+   "date": "2026-12-31T06:56:22+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "1b858438dc45",
+   "source": "Al Jazeera",
+   "title": "Trump signs order banning money transfers to Somalia from or through US",
+   "description": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+   "date": "2026-12-31T06:53:03+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "97432c7af53c",
+   "source": "Al Jazeera",
+   "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+   "description": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+   "date": "2026-12-31T06:48:30+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "a0e309349923",
+   "source": "Al Jazeera",
+   "title": "Why is Palestine uniting football’s fiercest rivals?",
+   "description": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+   "date": "2026-12-31T06:44:51+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "56e3354db7d4",
+   "source": "Al Jazeera",
+   "title": "I study war for a living. Here’s why I’m hopeful about 2027",
+   "description": "The world is at war. But that’s not the whole story.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+   "date": "2026-12-31T06:35:08+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "15dac5958105",
+   "source": "Al Jazeera",
+   "title": "Cuba is no Venezuela",
+   "description": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+   "date": "2026-12-31T06:28:33+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "3892f21651fd",
+   "source": "Al Jazeera",
+   "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "description": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+   "date": "2026-12-31T06:24:18+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "3d822500ef0d",
+   "source": "The Guardian",
+   "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+   "description": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app or daily news podcast The Australian chapter of the rightwing activist group Tur",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+   "date": "2026-12-31T06:18:30+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "8ed7a43474f4",
+   "source": "Al Jazeera",
+   "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+   "description": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
+   "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+   "date": "2026-12-31T06:01:34+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "ed5bd59f96dd",
+   "source": "The Guardian",
+   "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+   "description": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares ",
+   "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+   "date": "2026-12-31T06:00:44+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "054032427acb",
+   "source": "The Guardian",
+   "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+   "description": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the admini",
+   "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+   "date": "2026-12-31T06:00:43+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "a110f5ec3d64",
+   "source": "The Guardian",
+   "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+   "description": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. T",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+   "date": "2026-12-31T05:37:00+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "add33bce115c",
+   "source": "Deutsche Welle",
+   "title": "Un sismo cerca de la isla de Java daña varios edificios en Indonesia",
+   "description": "El sismo de magnitud 6,0 tuvo una profundidad de 67 kilómetros y su epicentro se situó unos 146 kilómetros al sur de Boyolangu.",
+   "url": "https://www.dw.com/es/un-sismo-cerca-de-la-isla-de-java-daña-varios-edificios-en-indonesia/a-80323759?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-31T05:29:00+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "8fffa0cfe62f",
+   "source": "The Guardian",
+   "title": "Chinese engines are powering new wave of Russian drones, experts say",
+   "description": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack d",
+   "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+   "date": "2026-12-31T05:00:43+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "64b9c256b8d5",
+   "source": "The Guardian",
+   "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+   "description": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, an",
+   "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+   "date": "2026-12-31T05:00:42+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "815f9d99a2dd",
+   "source": "The Guardian",
+   "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+   "description": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature an",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+   "date": "2026-12-31T05:00:40+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "a2865550c152",
+   "source": "BBC Mundo",
+   "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+   "description": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras.",
+   "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T04:58:00+00:00",
+   "category": "China y Asia",
+   "type": "Prensa"
+  },
+  {
+   "id": "11bc835e233d",
+   "source": "The Guardian",
+   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+   "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes ",
+   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+   "date": "2026-12-31T04:49:39+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "fc079dc2984d",
+   "source": "Deutsche Welle",
+   "title": "Ley que restringe vehículos chinos en EE.UU. es firmada por Trump",
+   "description": "La medida tendrá una vigencia de 15 años desde la promulgación de la ley; la legislación además alcanza a Rusia, Irán y Corea del Norte.",
+   "url": "https://www.dw.com/es/ley-que-restringe-vehículos-chinos-en-ee-uu-es-firmada-por-trump/a-80323570?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-31T04:29:00+00:00",
+   "category": "Legislación chilena",
+   "type": "Prensa"
+  },
   {
    "id": "1b09701fdd95",
    "source": "The Guardian",
    "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-   "description": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter",
+   "description": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist ",
    "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-   "date": "2026-12-31T01:31:06+00:00",
+   "date": "2026-12-31T03:56:28+00:00",
    "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "6d3e52134806",
+   "source": "Deutsche Welle",
+   "title": "Trump sopesa lanzar nuevos ataques contra Irán, según medios de EE.UU.",
+   "description": "Medios estadounidenses sobre una reunión convocada por el presidente estadounidense, para abordar el tema de Irán.",
+   "url": "https://www.dw.com/es/trump-sopesa-lanzar-nuevos-ataques-contra-irán-según-medios-de-ee-uu/a-80323561?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-31T03:48:00+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "2fbf997fb52f",
+   "source": "Deutsche Welle",
+   "title": "Xi dice a Putin que se mantendrán los \"intercambios cercanos\" en 2027",
+   "description": "Según el mandatario chino, las relaciones entre su país y Rusia han tenido \"progresos nuevos e importantes\", y su comercio bilateral alcanzó una \"nueva alta histórica\".",
+   "url": "https://www.dw.com/es/xi-dice-a-putin-que-se-mantendrán-los-intercambios-cercanos-en-2027/a-80323554?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-31T03:22:00+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "b435aa8685fa",
+   "source": "Radio Cooperativa",
+   "title": "¿Están a la venta? Tonka Tomicic rompió el silencio por supuesto negocio de Parived con sus vestidos",
+   "description": "Tonka Tomicic salió al paso de un rumor que involucró a Marco Antonio López, conocido como Parived , luego de que se asegurara que el anticuario estaría vendiendo algunas de las prendas que pertenecieron a la animadora. La información fue abordada en el matinal \"Contigo en la Mañ",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/estan-a-la-venta-tonka-tomicic-rompio-el-silencio-por-supuesto-negocio/2026-12-31/000933.html",
+   "date": "2026-12-31T03:09:33+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "c4097eeaa781",
+   "source": "Radio Cooperativa",
+   "title": "\"Lo más sano fue renunciar\": Rodrigo Gallina hizo mea culpa tras conflicto con Pamela Díaz",
+   "description": "Rodrigo \"Gallina\" Avilés volvió a referirse a la polémica discusión que protagonizó con Pamela Díaz en Once Stream, episodio que terminó con su salida del canal digital. En conversación con Julio César Rodríguez y Felipe Cárdenas en el programa \"Seré weón\", el ex Yingo recordó qu",
+   "url": "https://www.cooperativa.cl/noticias/magazine/personajes/lo-mas-sano-fue-renunciar-rodrigo-gallina-hizo-mea-culpa-tras/2026-12-30/235122.html",
+   "date": "2026-12-31T02:51:22+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "528ee3b4eefd",
+   "source": "The Guardian",
+   "title": "Trump reportedly mulling new attacks on Iran",
+   "description": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on C",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+   "date": "2026-12-31T02:29:02+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "6fac6e2e4af5",
+   "source": "France 24",
+   "title": "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump",
+   "description": "uba permanece en una tensa calma tras el ataque estadounidense contra instalaciones militares en La Habana. El presidente Miguel Díaz-Canel aseguró que los cubanos no se rendirán ante Washington y denunció las secuelas psicológicas entre la población. Mientras Estados Unidos just",
+   "url": "https://www.france24.com/es/video/20261231-tensi%C3%B3n-entre-cuba-y-ee-uu-d%C3%ADaz-canel-advierte-que-no-se-rendir%C3%A1n-ante-trump",
+   "date": "2026-12-31T01:28:45+00:00",
+   "category": "Estados Unidos y Canadá",
    "type": "Prensa"
   },
   {
@@ -22,13 +532,23 @@
    "type": "Prensa"
   },
   {
-   "id": "c771bd26e272",
-   "source": "Al Jazeera",
-   "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-   "description": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-   "date": "2026-12-31T01:25:51+00:00",
-   "category": "América Latina",
+   "id": "e3efc3a3d0bb",
+   "source": "France 24",
+   "title": "Informe desde Járkiv: entra en vigor la tregua entre Rusia y Ucrania",
+   "description": "Ucrania comienza una tregua de 48 horas por Año Nuevo tras una nueva oleada de ataques rusos con drones y misiles contra infraestructuras energéticas, que han provocado apagones en el país. Kiev había propuesto extender el alto el fuego hasta el 7 de enero, pero Moscú rechazó la ",
+   "url": "https://www.france24.com/es/video/20261231-informe-desde-j%C3%A1rkiv-entra-en-vigor-la-tregua-entre-rusia-y-ucrania",
+   "date": "2026-12-31T01:26:39+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "d31392f2ba7f",
+   "source": "France 24",
+   "title": "Informe desde Río de Janeiro: Supremo rechaza reducir condena de Jair Bolsonaro",
+   "description": "La Corte Suprema de Brasil rechazó reducir la condena de Jair Bolsonaro de 27 años y tres meses de prisión por golpismo. Su defensa buscaba rebajarla a 22 años mediante la Ley de la Dosimetría, pero el juez Alexandre de Moraes consideró que el expresidente no cumple los requisito",
+   "url": "https://www.france24.com/es/video/20261231-informe-desde-r%C3%ADo-de-janeiro-supremo-rechaza-reducir-condena-de-jair-bolsonaro",
+   "date": "2026-12-31T01:25:56+00:00",
+   "category": "Jurisprudencia",
    "type": "Prensa"
   },
   {
@@ -92,16 +612,6 @@
    "type": "Prensa"
   },
   {
-   "id": "4e7ac7675573",
-   "source": "Al Jazeera",
-   "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-   "description": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "date": "2026-12-31T00:45:45+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "9ef40315718a",
    "source": "Radio Cooperativa",
    "title": "Lirquén: Instalan primera piedra de la reconstrucción del conjunto habitacional Ríos de Chile",
@@ -119,16 +629,6 @@
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-fin-de-a%C3%B1o-en-r%C3%ADo-de-janeiro-la-noche-en-que-brasil-le-pide-deseos-al-mar",
    "date": "2026-12-31T00:43:22+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "9567d1df058c",
-   "source": "Al Jazeera",
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-   "description": "This is a breaking news story.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-   "date": "2026-12-31T00:40:46+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -162,26 +662,6 @@
    "type": "Prensa"
   },
   {
-   "id": "0be86daf3431",
-   "source": "Al Jazeera",
-   "title": "Why does Gadarif matter in Sudan’s war?",
-   "description": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-   "date": "2026-12-31T00:06:23+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "9858242a2611",
-   "source": "The Guardian",
-   "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-   "description": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a g",
-   "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-   "date": "2026-12-31T00:01:34+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "fd9e6246eff7",
    "source": "Radio Cooperativa",
    "title": "Mario Carrera, exfiscal regional de Arica, asumió en Valparaíso",
@@ -189,26 +669,6 @@
    "url": "https://www.cooperativa.cl/noticias/pais/judicial/ministerio-publico/mario-carrera-exfiscal-regional-de-arica-asumio-en-valparaiso/2026-12-30/210126.html",
    "date": "2026-12-31T00:01:26+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "544e5ed98a39",
-   "source": "Al Jazeera",
-   "title": "Hong Kong lights up skies with its largest-ever drone show",
-   "description": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-   "date": "2026-12-31T00:00:45+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "eac5a7fcaf83",
-   "source": "Al Jazeera",
-   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-   "description": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "date": "2026-12-31T00:00:00+00:00",
-   "category": "Estados Unidos y Canadá",
    "type": "Prensa"
   },
   {
@@ -232,16 +692,6 @@
    "type": "Prensa"
   },
   {
-   "id": "97d155487778",
-   "source": "The Guardian",
-   "title": "UK study finds Black and Asian women much less likely to have successful IVF",
-   "description": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the U",
-   "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
-   "date": "2026-12-30T23:44:12+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "c72780ab6f1b",
    "source": "Ex-Ante",
    "title": "[Confidencial] El despliegue de Juan Luis Castro para sobrevivir en el Senado y enfrentar a Letelier",
@@ -249,16 +699,6 @@
    "url": "https://www.ex-ante.cl/politica/lucha-castro-supervivencia-caso-firmas/",
    "date": "2026-12-30T23:30:49+00:00",
    "category": "Congreso Nacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "6e4242c4e2d4",
-   "source": "Al Jazeera",
-   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-   "description": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-   "date": "2026-12-30T23:29:19+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -279,16 +719,6 @@
    "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/contraloria-abrio-sumario-por-banquete-de-inicio-de-mandato-de-kast/2026-12-30/202514.html",
    "date": "2026-12-30T23:25:14+00:00",
    "category": "Gobierno y administración pública",
-   "type": "Prensa"
-  },
-  {
-   "id": "404c46233180",
-   "source": "Radio Cooperativa",
-   "title": "Viuda de Diógenes Vinicius acusó irregularidades y falta de auxilio en fatal accidente",
-   "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes María Clara Coutinho , viuda del arquero brasileño Diógenes Vinicius, entregó su desgarrador testimonio sobre el fatal accidente náutico ocurrido en Búzios y acusó una serie de irregularidades en la embarcación, además de u",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-brasilena/viuda-de-diogenes-vinicius-acuso-irregularidades-y-falta-de-auxilio-en/2026-12-30/202437.html",
-   "date": "2026-12-30T23:24:37+00:00",
-   "category": "América Latina",
    "type": "Prensa"
   },
   {
@@ -332,26 +762,6 @@
    "type": "Prensa"
   },
   {
-   "id": "2b1df456049d",
-   "source": "Radio Cooperativa",
-   "title": "Liverpool protagonizó espectacular remontada con cinco goles a Aston Villa",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/liverpool-protagonizo-espectacular-remontada-con-cinco-goles-a-aston/2026-12-30/195725.html",
-   "date": "2026-12-30T22:57:25+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "064eac6c6fca",
-   "source": "Al Jazeera",
-   "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-   "description": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-   "date": "2026-12-30T22:46:57+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "ff54857eefd4",
    "source": "Deutsche Welle",
    "title": "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
@@ -359,36 +769,6 @@
    "url": "https://www.dw.com/es/comienza-tregua-entre-rusia-y-ucrania-marcada-por-ataques-previos/a-80323505?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-30T22:46:00+00:00",
    "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "91bb92bab224",
-   "source": "Al Jazeera",
-   "title": "How are Cubans reacting to the US attack on Havana?",
-   "description": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-   "date": "2026-12-30T22:42:02+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "74041fc2f1dc",
-   "source": "Radio Cooperativa",
-   "title": "Supremo de Brasil rechazó rebajar condena de Bolsonaro por golpismo y la mantuvo en 27 años",
-   "description": "Un juez de la Corte Suprema de Brasil rechazó este miércoles rebajar la condena del expresidente Jair Bolsonaro por golpismo y la mantuvo en 27 años y 3 meses al considerar que no cumple los requisitos para aplicarle la ley que reduce las penas a los involucrados en la trama . La",
-   "url": "https://www.cooperativa.cl/noticias/mundo/brasil/jair-bolsonaro/supremo-de-brasil-rechazo-rebajar-condena-de-bolsonaro-por-golpismo-y-la/2026-12-30/193550.html",
-   "date": "2026-12-30T22:35:50+00:00",
-   "category": "Jurisprudencia",
-   "type": "Prensa"
-  },
-  {
-   "id": "462c62a4cb4c",
-   "source": "The Guardian",
-   "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-   "description": "Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician Goldie The Paralympian Sarah Storey, the Formula One driver Lando Norris and the Oscar-winning animator Nick Park have been recognised in the new year honours, which champion cha",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
-   "date": "2026-12-30T22:30:32+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -432,16 +812,6 @@
    "type": "Prensa"
   },
   {
-   "id": "95e116c8a36b",
-   "source": "Al Jazeera",
-   "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-   "description": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-   "date": "2026-12-30T21:48:32+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "396720b91949",
    "source": "France 24",
    "title": "Irak, 20 años después de la ejecución de Saddam Hussein: ¿qué ha cambiado?",
@@ -452,22 +822,22 @@
    "type": "Prensa"
   },
   {
+   "id": "005c305a0ce8",
+   "source": "Radio Cooperativa",
+   "title": "Trabajador falleció tras intoxicarse en sala de bombas de un edificio",
+   "description": "Dos trabajadores fueron hospitalizados tras inhalar monóxido de carbono y entrar en paro cardiorrespiratorio , la tarde de este miércoles, en la comuna de Ñuñoa. La emergencia ocurrió en la sala de bombas de un edificio residencial , ubicado en la intersección de las avenidas Sim",
+   "url": "https://www.cooperativa.cl/noticias/pais/policial/trabajador-fallecio-tras-intoxicarse-en-sala-de-bombas-de-un-edificio/2026-12-30/180421.html",
+   "date": "2026-12-30T21:04:21+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
    "id": "6b869948df98",
    "source": "France 24",
    "title": "Israel debate nuevos asentamientos en Cisjordania pese al cambio de Gobierno",
    "description": "El nuevo Gobierno de Israel evalúa planes para construir 427 viviendas en asentamientos de Cisjordania, una iniciativa presentada durante la administración de Benjamin Netanyahu. Mientras comunidades palestinas denuncian la pérdida de sus tierras, crecen las dudas sobre la políti",
    "url": "https://www.france24.com/es/video/20261230-israel-debate-nuevos-asentamientos-en-cisjordania-pese-al-cambio-de-gobierno",
    "date": "2026-12-30T21:04:07+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "effca5eb3af4",
-   "source": "Al Jazeera",
-   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-   "description": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-   "date": "2026-12-30T21:02:50+00:00",
    "category": "Oriente Medio",
    "type": "Prensa"
   },
@@ -482,16 +852,6 @@
    "type": "Prensa"
   },
   {
-   "id": "f312ddbe9d36",
-   "source": "Al Jazeera",
-   "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-   "description": "Trump seems to have thrown his weight behind Beijing on the issue.",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-   "date": "2026-12-30T21:00:10+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "40cfc3ba42ce",
    "source": "France 24",
    "title": "Cuba frente a Trump: el poder de los Castro y los intereses estratégicos en la isla",
@@ -499,16 +859,6 @@
    "url": "https://www.france24.com/es/video/20261230-cuba-frente-a-trump-el-poder-de-los-castro-y-los-intereses-estrat%C3%A9gicos-en-la-isla",
    "date": "2026-12-30T20:59:22+00:00",
    "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "6f68db6bfe22",
-   "source": "Al Jazeera",
-   "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-   "description": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-   "date": "2026-12-30T20:55:39+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -532,36 +882,6 @@
    "type": "Prensa"
   },
   {
-   "id": "d6f2e8f01459",
-   "source": "Al Jazeera",
-   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-   "description": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-   "date": "2026-12-30T20:41:40+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "c6b4e97114ad",
-   "source": "Al Jazeera",
-   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-   "description": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-   "date": "2026-12-30T20:40:36+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "e6049bb0e1e7",
-   "source": "Al Jazeera",
-   "title": "Greece to enforce social media ban for under-15s from January 1",
-   "description": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-   "date": "2026-12-30T20:35:04+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "b8601b8fdb29",
    "source": "Estudios Públicos (CEP)",
    "title": "Lecturas del 2026",
@@ -570,16 +890,6 @@
    "date": "2026-12-30T20:32:34+00:00",
    "category": "Políticas públicas",
    "type": "Académica"
-  },
-  {
-   "id": "dfc9aba04d16",
-   "source": "Al Jazeera",
-   "title": "New Ukraine peace talks possible in January, Kremlin says",
-   "description": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-   "date": "2026-12-30T20:26:15+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
   },
   {
    "id": "4568fca5c526",
@@ -599,16 +909,6 @@
    "url": "https://www.bbc.com/mundo/articles/cw244q57l40vo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-30T20:11:28+00:00",
    "category": "Empresas y mercados",
-   "type": "Prensa"
-  },
-  {
-   "id": "01893d923eea",
-   "source": "Al Jazeera",
-   "title": "In Lebanon’s capital, one crisis bleeds into the next",
-   "description": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-   "date": "2026-12-30T19:59:29+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -652,82 +952,12 @@
    "type": "Prensa"
   },
   {
-   "id": "7e33b0585b62",
-   "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-   "description": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-   "date": "2026-12-30T19:32:35+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "7cd639d0eb04",
    "source": "France 24",
    "title": "El Supremo de Brasil decide mantener la pena de 27 años por golpismo para Bolsonaro",
    "description": "",
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-el-supremo-de-brasil-decide-mantener-la-pena-de-27-a%C3%B1os-por-golpismo-para-bolsonaro",
    "date": "2026-12-30T19:30:18+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "11bc835e233d",
-   "source": "The Guardian",
-   "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-   "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes ",
-   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-   "date": "2026-12-30T19:22:49+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "545f5a4f5b33",
-   "source": "Al Jazeera",
-   "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-   "description": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-   "date": "2026-12-30T19:21:54+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "c704dc2d8fbf",
-   "source": "Al Jazeera",
-   "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-   "description": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-   "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-   "date": "2026-12-30T19:21:53+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "2ab09a37f735",
-   "source": "Al Jazeera",
-   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-   "description": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-   "date": "2026-12-30T19:08:05+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "83306ddcc89b",
-   "source": "The Guardian",
-   "title": "Hogmanay set for snow as Met Office issues yellow weather warning across Scotland",
-   "description": "Snowfall in England and Wales is predicted to be ‘patchy’, but flurries have already begun to land in Edinburgh It may not have been a white Christmas, with high temperatures making it one of the balmiest on record , but the arrival of nippier weather means Hogmanay revellers in ",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
-   "date": "2026-12-30T19:05:55+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "65e518f02273",
-   "source": "Al Jazeera",
-   "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-   "description": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-   "date": "2026-12-30T18:56:01+00:00",
    "category": "América Latina",
    "type": "Prensa"
   },
@@ -749,16 +979,6 @@
    "url": "https://www.dw.com/es/cinco-riesgos-para-la-economía-mundial-en-2027/a-80322883?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-30T18:33:00+00:00",
    "category": "Economía nacional",
-   "type": "Prensa"
-  },
-  {
-   "id": "ed56e6c67cc4",
-   "source": "The Guardian",
-   "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-   "description": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty Full report: Cuban president vows never to surrender Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with",
-   "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-   "date": "2026-12-30T18:30:32+00:00",
-   "category": "Estados Unidos y Canadá",
    "type": "Prensa"
   },
   {
@@ -842,16 +1062,6 @@
    "type": "Prensa"
   },
   {
-   "id": "b2a033ffc949",
-   "source": "Al Jazeera",
-   "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-   "description": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-   "date": "2026-12-30T17:42:11+00:00",
-   "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
    "id": "4254ffe7adc0",
    "source": "BBC Mundo",
    "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
@@ -912,16 +1122,6 @@
    "type": "Prensa"
   },
   {
-   "id": "ca12edb593c7",
-   "source": "Al Jazeera",
-   "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
-   "description": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-   "date": "2026-12-30T17:15:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "5de1269bf66b",
    "source": "The Guardian",
    "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
@@ -939,16 +1139,6 @@
    "url": "https://www.ciperchile.cl/2026/12/30/asi-gastan-las-municipalidades-los-fondos-del-royalty-minero/?utm_source=rss&utm_medium=rss&utm_campaign=asi-gastan-las-municipalidades-los-fondos-del-royalty-minero",
    "date": "2026-12-30T16:33:05+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "bb9151b67cc5",
-   "source": "Deutsche Welle",
-   "title": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
-   "description": "Medios iraníes atribuyen a Israel una explosión cerca de Teherán que mató a dos personas e hirio a varias y lo califican como \"asesinato selectivo\". Además informan de la detención de un grupo de saboteadores armados.",
-   "url": "https://www.dw.com/es/irán-afirma-que-israel-estuvo-detrás-del-asesinato-de-dos-científicos/a-80322882?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-30T16:33:00+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -972,26 +1162,6 @@
    "type": "Prensa"
   },
   {
-   "id": "5b605022aee3",
-   "source": "Deutsche Welle",
-   "title": "¿Cómo han cambiado Bulgaria y Rumania tras 20 años en la UE?",
-   "description": "El 1 de enero se cumplen 20 años del ingreso de Bulgaria y Rumania en la Unión Europea, apenas 17 años después de abandonar el comunismo. ¿Cómo han evolucionado ambos países y qué les ha aportado su adhesión a la UE?",
-   "url": "https://www.dw.com/es/¿cómo-han-cambiado-bulgaria-y-rumania-tras-20-años-en-la-ue/a-80322132?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-30T15:43:00+00:00",
-   "category": "Regiones (Los Ríos)",
-   "type": "Prensa"
-  },
-  {
-   "id": "ba5f18106159",
-   "source": "Deutsche Welle",
-   "title": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
-   "description": "El presidente estadounidense habló con su par ruso tras la primera fase del actual canje de prisioneros entre Rusia y Ucrania. Mientras tanto, Kiev anuncia un intercambio adicional de otros 500 prisioneros por bando.",
-   "url": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-30T15:39:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
    "id": "1774dbd2d5e1",
    "source": "CIPER Chile",
    "title": "El descuento que no espera al atrasado",
@@ -1012,46 +1182,6 @@
    "type": "Prensa"
   },
   {
-   "id": "e8f483352969",
-   "source": "France 24",
-   "title": "La diáspora cubana en Miami reacciona a las acciones de Trump en Cuba",
-   "description": "Muchos de ellos llevan décadas fuera de Cuba y han recibido con cierta esperanza la noticia de la intervención estadounidense en la isla. Sin embargo, parte de la diáspora cubana en Miami lleva ese júbilo con una mezcla de preocupación por la suerte de los familiares y amigos que",
-   "url": "https://www.france24.com/es/video/20261230-la-di%C3%A1spora-cubana-en-miami-reacciona-a-las-acciones-de-trump-en-cuba",
-   "date": "2026-12-30T14:58:25+00:00",
-   "category": "Empresas y mercados",
-   "type": "Prensa"
-  },
-  {
-   "id": "3b680c90b87a",
-   "source": "France 24",
-   "title": "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba",
-   "description": "El presidente de Estados Unidos, Donald Trump, y su secretario de Estado, Marco Rubio, conversaron con mandatarios de países afiliados al Escudo de las Américas. El encuentro, celebrado apenas un día después del ataque a Cuba, puso de manifiesto el respaldo de algunos de estos lí",
-   "url": "https://www.france24.com/es/video/20261230-trump-habla-con-los-mandatarios-del-escudo-de-las-am%C3%A9ricas-sobre-la-situaci%C3%B3n-en-cuba",
-   "date": "2026-12-30T14:54:11+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "94b6ae4f4e3b",
-   "source": "France 24",
-   "title": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba",
-   "description": "El Consejo de Seguridad de la ONU se reunió de emergencia tras los ataques de Estados Unidos contra instalaciones en La Habana. Washington acusó a Cuba de almacenar drones con apoyo de Irán, mientras el Gobierno cubano rechazó las acusaciones. Rusia y China condenaron la ofensiva",
-   "url": "https://www.france24.com/es/video/20261230-las-conclusiones-de-la-reuni%C3%B3n-de-emergencia-de-la-onu-tras-ataque-estadounidense-contra-cuba",
-   "date": "2026-12-30T14:49:03+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "9a37f81a5ffc",
-   "source": "Deutsche Welle",
-   "title": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
-   "description": "El pontífice expresó su profunda preocupación por la situación en Cuba tras el bombardeo estadounidense y pidió respetar la soberanía de la isla. Los obispos cubanos también reclamaron priorizar a la población.",
-   "url": "https://www.dw.com/es/león-xiv-pide-diálogo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-30T14:43:00+00:00",
-   "category": "Conflictos armados y seguridad internacional",
-   "type": "Prensa"
-  },
-  {
    "id": "322217d64166",
    "source": "The Guardian",
    "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
@@ -1059,16 +1189,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
    "date": "2026-12-30T14:36:14+00:00",
    "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "6d63601c8bda",
-   "source": "The Guardian",
-   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-   "description": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93. Lee was for",
-   "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-   "date": "2026-12-30T14:12:45+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -1088,26 +1208,6 @@
    "description": "Disabled Indigenous woman Alice was Tasered at school in 2020 after being interviewed alone by police about alleged sexual abuse Get our breaking news email , free app or daily news podcast Queensland police and the state’s education department have agreed to pay a settlement to ",
    "url": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
    "date": "2026-12-30T14:00:22+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "7fccf582d76c",
-   "source": "Deutsche Welle",
-   "title": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
-   "description": "Moscú lanzó más de 50 misiles y unos 350 drones contra Ucrania. Los bombardeos dejaron al menos un muerto y provocaron cortes de luz generalizados, mientras ambos países preparan una nueva tregua.",
-   "url": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-30T13:35:00+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "a2caca4f131e",
-   "source": "The Guardian",
-   "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
-   "description": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December in Great Britain despite making a record number of transactions, as heavy price cuts to draw in budget-conscious shoppe",
-   "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-   "date": "2026-12-30T12:53:11+00:00",
    "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
@@ -1162,16 +1262,6 @@
    "type": "Prensa"
   },
   {
-   "id": "428f4c046fd8",
-   "source": "Deutsche Welle",
-   "title": "Google confirma el robo de dos modelos de inteligencia artificial",
-   "description": "El gigante tecnológico confirma que un pirata informático accedió a dos de sus modelos de inteligencia artificial. Los expertos advierten de posibles riesgos para la seguridad.",
-   "url": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-30T11:16:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "3f548a0b8a43",
    "source": "BBC Mundo",
    "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
@@ -1189,16 +1279,6 @@
    "url": "https://www.dw.com/es/derrumbe-de-edificio-en-leverkusen-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-30T08:49:00+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "feeff0ec2c3d",
-   "source": "The Guardian",
-   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-   "description": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-   "date": "2026-12-30T07:41:27+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -1249,16 +1329,6 @@
    "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-30T03:14:55+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "187c4684f0b8",
-   "source": "The Guardian",
-   "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
-   "description": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police inv",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
-   "date": "2026-12-29T23:05:41+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -1319,16 +1389,6 @@
    "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
    "date": "2026-12-29T21:39:41+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "73ef180adc89",
-   "source": "The Guardian",
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "description": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new pr",
-   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-   "date": "2026-12-29T21:16:47+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -1532,16 +1592,6 @@
    "type": "Prensa"
   },
   {
-   "id": "92b666a173d9",
-   "source": "The Guardian",
-   "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-   "description": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Irania",
-   "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-   "date": "2026-12-28T17:16:46+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
    "id": "ed28b9a6a200",
    "source": "Estudios Públicos (CEP)",
    "title": "No olvidar la otra cara de la flexibilidad",
@@ -1620,6 +1670,16 @@
    "date": "2026-12-28T12:00:00+00:00",
    "category": "Estados Unidos y Canadá",
    "type": "Oficial"
+  },
+  {
+   "id": "29afe770390c",
+   "source": "The Guardian",
+   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "description": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. T",
+   "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+   "date": "2026-12-28T09:56:40+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
   },
   {
    "id": "c8a7349a44b1",
@@ -1722,16 +1782,6 @@
    "type": "Oficial"
   },
   {
-   "id": "47104b1127e9",
-   "source": "The Guardian",
-   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-   "description": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free",
-   "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-   "date": "2026-12-27T11:27:19+00:00",
-   "category": "África",
-   "type": "Prensa"
-  },
-  {
    "id": "64478550f466",
    "source": "CIPER Chile",
    "title": "La fragilidad del progreso",
@@ -1739,26 +1789,6 @@
    "url": "https://www.ciperchile.cl/2026/12/27/la-fragilidad-del-progreso/?utm_source=rss&utm_medium=rss&utm_campaign=la-fragilidad-del-progreso",
    "date": "2026-12-27T11:04:30+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "2afcfc10dcd8",
-   "source": "The Guardian",
-   "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-   "description": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecu",
-   "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-   "date": "2026-12-27T07:15:17+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "9dd1a558dc61",
-   "source": "The Guardian",
-   "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-   "description": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon",
-   "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-   "date": "2026-12-27T04:00:40+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -1799,16 +1829,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
    "date": "2026-12-26T10:00:18+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "8cb010803abc",
-   "source": "The Guardian",
-   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "description": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The hea",
-   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-   "date": "2026-12-26T07:15:27+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -1859,16 +1879,6 @@
    "url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-25T10:10:32+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "415e090c4fa1",
-   "source": "The Guardian",
-   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-   "description": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the",
-   "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-   "date": "2026-12-25T05:00:46+00:00",
-   "category": "China y Asia",
    "type": "Prensa"
   },
   {
