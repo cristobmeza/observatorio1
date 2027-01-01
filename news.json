@@ -1,6 +1,456 @@
 {
- "updated": "2027-01-01T00:02:51.909269+00:00",
+ "updated": "2027-01-01T07:55:18.470497+00:00",
  "items": [
+  {
+   "id": "9da1b8f0d68b",
+   "source": "BBC Mundo",
+   "title": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
+   "description": "Documentales y explicativos, noticias de última hora y curiosidades, en formato horizontal y vertical: estos son los videos más vistos de BBC Mundo en 2026.",
+   "url": "https://www.bbc.com/mundo/articles/cmdee277j9npo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T07:31:32+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "2b873ee39fcc",
+   "source": "Al Jazeera",
+   "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+   "description": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+   "date": "2027-01-01T07:19:03+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "bf375c7d59e0",
+   "source": "Al Jazeera",
+   "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+   "description": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+   "date": "2027-01-01T07:10:41+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "19be2580ae98",
+   "source": "Al Jazeera",
+   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "description": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "date": "2027-01-01T07:10:27+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "d48b56389c70",
+   "source": "Al Jazeera",
+   "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+   "description": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+   "date": "2027-01-01T07:08:24+00:00",
+   "category": "África",
+   "type": "Prensa"
+  },
+  {
+   "id": "4d7230904748",
+   "source": "Al Jazeera",
+   "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+   "description": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+   "date": "2027-01-01T07:06:38+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "d1d078dd98f9",
+   "source": "Al Jazeera",
+   "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+   "description": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+   "date": "2027-01-01T07:04:16+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "f9ba0b419b8e",
+   "source": "The Guardian",
+   "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+   "description": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it w",
+   "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+   "date": "2027-01-01T07:00:14+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "30dcc1cb16d7",
+   "source": "The Guardian",
+   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+   "description": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia a",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+   "date": "2027-01-01T06:58:16+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "54c113ee20d7",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+   "description": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+   "date": "2027-01-01T06:48:22+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "0251c9264ea7",
+   "source": "Al Jazeera",
+   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+   "description": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+   "date": "2027-01-01T06:02:08+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "7e3b1ed82317",
+   "source": "Al Jazeera",
+   "title": "Putin hails war effort as Russians wish for peace",
+   "description": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "date": "2027-01-01T06:01:15+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Prensa"
+  },
+  {
+   "id": "0f56d0783f79",
+   "source": "The Guardian",
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "description": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third y",
+   "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+   "date": "2027-01-01T06:00:13+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "a39fc2ef3baf",
+   "source": "The Guardian",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "description": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary commit",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "date": "2027-01-01T06:00:11+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "3c8ca7149d24",
+   "source": "Al Jazeera",
+   "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+   "description": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
+   "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+   "date": "2027-01-01T05:59:38+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "d037896e0430",
+   "source": "Al Jazeera",
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "description": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "date": "2027-01-01T05:54:42+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "865686d81a19",
+   "source": "The Guardian",
+   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+   "description": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+   "date": "2027-01-01T05:27:42+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "ad865a5be3f1",
+   "source": "Al Jazeera",
+   "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+   "description": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+   "date": "2027-01-01T05:17:12+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "2604795529f1",
+   "source": "Al Jazeera",
+   "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+   "description": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+   "date": "2027-01-01T05:00:35+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "ee169e08ca78",
+   "source": "The Guardian",
+   "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+   "description": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world",
+   "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+   "date": "2027-01-01T05:00:10+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "018abdce000a",
+   "source": "The Guardian",
+   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+   "description": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy rema",
+   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "date": "2027-01-01T05:00:10+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "e99a7dce765c",
+   "source": "BBC Mundo",
+   "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+   "description": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?",
+   "url": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T04:58:15+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "6ea022d96c52",
+   "source": "The Guardian",
+   "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+   "description": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than ",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+   "date": "2027-01-01T04:55:18+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "f539c964d89d",
+   "source": "The Guardian",
+   "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+   "description": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near ",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+   "date": "2027-01-01T04:49:47+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "0f848eb9f0a8",
+   "source": "Al Jazeera",
+   "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+   "description": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+   "date": "2027-01-01T04:47:57+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "60d4a23ef3c4",
+   "source": "Deutsche Welle",
+   "title": "Fuerte explosión de hoguera de Año Nuevo en Francia deja 20 heridos",
+   "description": "La explosión fue “realmente masiva\", dijeron testigos y dejó personas \"envueltas en llamas”; al menos seis personas están en estado crítico.",
+   "url": "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2027-01-01T04:32:00+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "b13bbd6eaa09",
+   "source": "Deutsche Welle",
+   "title": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+   "description": "Se deja atrás un 2026 marcado por los conflictos armados, los desastres naturales y el repunte de la Inteligencia Artificial.",
+   "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2027-01-01T02:49:00+00:00",
+   "category": "Europa",
+   "type": "Prensa"
+  },
+  {
+   "id": "f16c1206fbe2",
+   "source": "Al Jazeera",
+   "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "description": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+   "date": "2027-01-01T02:47:11+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "9479c0ec532b",
+   "source": "Al Jazeera",
+   "title": "Gaza families live in dire conditions as world ushers in New Year",
+   "description": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+   "date": "2027-01-01T02:45:44+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "5b8647edc55e",
+   "source": "The Guardian",
+   "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+   "description": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a ",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+   "date": "2027-01-01T02:26:31+00:00",
+   "category": "Relaciones internacionales y geopolítica",
+   "type": "Prensa"
+  },
+  {
+   "id": "d988e66630fa",
+   "source": "Al Jazeera",
+   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "description": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "date": "2027-01-01T02:18:25+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "547c70c350c3",
+   "source": "Al Jazeera",
+   "title": "Trump announces 15 percent tariff on copper imports to US",
+   "description": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+   "date": "2027-01-01T01:41:26+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "73b09e019b1a",
+   "source": "Al Jazeera",
+   "title": "Nigeria recalls UN ambassador over Cuba remarks",
+   "description": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "date": "2027-01-01T01:34:18+00:00",
+   "category": "África",
+   "type": "Prensa"
+  },
+  {
+   "id": "32f57c324650",
+   "source": "France 24",
+   "title": "Informe desde Río de Janeiro: todo preparado para recibir el Año Nuevo en Copacabana",
+   "description": "Río de Janeiro se prepara para recibir el 2027 con la fiesta de Año Nuevo más grande del mundo. La playa de Copacabana espera reunir a millones de personas, muchas vestidas de blanco como símbolo de paz y renovación. La celebración contará espectáculos de drones y 12 minutos de f",
+   "url": "https://www.france24.com/es/video/20270101-informe-desde-r%C3%ADo-de-janeiro-todo-preparado-para-recibir-el-a%C3%B1o-nuevo-en-copacabana",
+   "date": "2027-01-01T01:33:37+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "32a31e2dc69f",
+   "source": "France 24",
+   "title": "Israel: Netanyahu sigue sin desalojar un departamento financiado por el estado",
+   "description": "Una nueva controversia rodea la transición de poder en Israel. El ex primer ministro Benjamín Netanyahu continúa ocupando un apartamento en Jerusalén que servía como residencia provisional del jefe de Gobierno. Netanyahu niega la acusación y asegura que el apartamento es de propi",
+   "url": "https://www.france24.com/es/video/20270101-israel-netanyahu-sigue-sin-desalojar-un-departamento-financiado-por-el-estado",
+   "date": "2027-01-01T01:32:08+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "5e1e8d2fd8dc",
+   "source": "France 24",
+   "title": "¿Es posible un diálogo entre Cuba y EE. UU.? Díaz-Canel abre la puerta a negociar",
+   "description": "El presidente de Cuba, Miguel Díaz-Canel, reiteró este 31 de diciembre su disposición a mantener un diálogo \"respetuoso, serio y responsable\" con Estados Unidos, pese a las tensiones tras el ataque estadounidense contra La Habana. Sin embargo, el Gobierno cubano insiste en que cu",
+   "url": "https://www.france24.com/es/video/20270101-es-posible-un-di%C3%A1logo-entre-cuba-y-ee-uu-d%C3%ADaz-canel-abre-la-puerta-a-negociar",
+   "date": "2027-01-01T01:28:15+00:00",
+   "category": "Gobierno y administración pública",
+   "type": "Prensa"
+  },
+  {
+   "id": "f6cf1b161293",
+   "source": "Deutsche Welle",
+   "title": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
+   "description": "La Ley de Control Comunista fue aprobada en 1954 y sería aplicada a los partidarios del gobierno de Cuba en Estados Unidos.",
+   "url": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2027-01-01T01:22:00+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "6aa569670c7f",
+   "source": "Al Jazeera",
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "description": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "date": "2027-01-01T01:05:39+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "54ea2cb8e737",
+   "source": "The Guardian",
+   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+   "description": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "date": "2027-01-01T01:02:27+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "b652fa4d1e9c",
+   "source": "Al Jazeera",
+   "title": "Betting on the Cuba strike: What we know",
+   "description": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+   "date": "2027-01-01T00:58:06+00:00",
+   "category": "América Latina",
+   "type": "Prensa"
+  },
+  {
+   "id": "4301d99f3e1c",
+   "source": "Al Jazeera",
+   "title": "Kenya aid cuts deepen refugee hunger",
+   "description": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+   "date": "2027-01-01T00:32:37+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "53d2ce03878c",
+   "source": "Al Jazeera",
+   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "description": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "date": "2027-01-01T00:17:15+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "3cdb02a6b627",
+   "source": "Al Jazeera",
+   "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "description": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "date": "2027-01-01T00:16:17+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "1aa6f46771c5",
+   "source": "Radio Cooperativa",
+   "title": "Kast: \"2026 fue el año de la seguridad, 2027 lo será del crecimiento y el empleo\"",
+   "description": "",
+   "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-2026-fue-el-ano-de-la-seguridad-2027-lo-sera-del-crecimiento-y/2026-12-31/210956.html",
+   "date": "2027-01-01T00:09:56+00:00",
+   "category": "",
+   "type": "Prensa"
+  },
+  {
+   "id": "10dde50b1d16",
+   "source": "Al Jazeera",
+   "title": "Danes brave icy North Sea for New Year’s Eve swim",
+   "description": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+   "date": "2027-01-01T00:06:57+00:00",
+   "category": "Oriente Medio",
+   "type": "Prensa"
+  },
   {
    "id": "5a053eca3477",
    "source": "France 24",
@@ -9,6 +459,26 @@
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta",
    "date": "2026-12-31T23:58:39+00:00",
    "category": "Oriente Medio",
+   "type": "Prensa"
+  },
+  {
+   "id": "ba818c590084",
+   "source": "Radio Cooperativa",
+   "title": "Qué esperar de EE.UU. en 2027: Carrera presidencial, más poder demócrata y ofensiva en Cuba",
+   "description": "La llegada de 2027 representa para Estados Unidos el inicio de la carrera por la Casa Blanca para los candidatos demócratas y republicanos llamados a sustituir a Donald Trump en 2028, la inauguración del Congreso más demócrata en 16 años , y las presiones de Washington -ahora tam",
+   "url": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/que-esperar-de-ee-uu-en-2027-carrera-presidencial-mas-poder-democrata/2026-12-31/205029.html",
+   "date": "2026-12-31T23:50:29+00:00",
+   "category": "Estados Unidos y Canadá",
+   "type": "Prensa"
+  },
+  {
+   "id": "a4efca556c43",
+   "source": "Deutsche Welle",
+   "title": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+   "description": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
+   "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-all-1122-xml-mrss",
+   "date": "2026-12-31T23:45:00+00:00",
+   "category": "Comercio internacional",
    "type": "Prensa"
   },
   {
@@ -44,21 +514,11 @@
   {
    "id": "2157ad37baeb",
    "source": "BBC Mundo",
-   "title": "BBC Mundo en Cuba: “Uno de los momentos más tensos en Cuba”",
+   "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
    "description": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
    "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-31T23:32:27+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "0257f1eb62ae",
-   "source": "The Guardian",
-   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-   "description": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his",
-   "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-   "date": "2026-12-31T23:30:03+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -152,16 +612,6 @@
    "type": "Prensa"
   },
   {
-   "id": "0dbd275f7892",
-   "source": "Al Jazeera",
-   "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-   "description": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-   "date": "2026-12-31T22:27:48+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
    "id": "beb880183840",
    "source": "France 24",
    "title": "Informe desde Ciudad del Vaticano: León XIV hace un llamado a la paz de cara al 2027",
@@ -169,16 +619,6 @@
    "url": "https://www.france24.com/es/video/20261231-informe-desde-ciudad-del-vaticano-le%C3%B3n-xiv-hace-un-llamado-a-la-paz-de-cara-al-2027",
    "date": "2026-12-31T22:18:34+00:00",
    "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "f2d6b7b377bf",
-   "source": "The Guardian",
-   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-   "description": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest female killer, was 11 when she was found g",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-   "date": "2026-12-31T22:14:26+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -242,16 +682,6 @@
    "type": "Prensa"
   },
   {
-   "id": "1363bcc19d4d",
-   "source": "Al Jazeera",
-   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "description": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "date": "2026-12-31T21:17:56+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "dd4c7d5416f6",
    "source": "France 24",
    "title": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
@@ -292,16 +722,6 @@
    "type": "Prensa"
   },
   {
-   "id": "97096c896761",
-   "source": "Al Jazeera",
-   "title": "Lula excludes former environment minister from new cabinet",
-   "description": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-   "date": "2026-12-31T20:56:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "33f3fee29c39",
    "source": "Río en Línea",
    "title": "Los Ríos enfrentará tres jornadas de altas temperaturas durante el inicio de enero",
@@ -309,16 +729,6 @@
    "url": "https://www.rioenlinea.cl/los-rios-enfrentara-tres-jornadas-de-altas-temperaturas-durante-el-inicio-de-enero/",
    "date": "2026-12-31T20:47:36+00:00",
    "category": "Regiones (Los Ríos)",
-   "type": "Prensa"
-  },
-  {
-   "id": "ee420f29ed2d",
-   "source": "Al Jazeera",
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "description": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-   "date": "2026-12-31T20:46:16+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -332,26 +742,6 @@
    "type": "Prensa"
   },
   {
-   "id": "65821bebde8e",
-   "source": "Al Jazeera",
-   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-   "description": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-   "date": "2026-12-31T20:34:16+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "1fad17307f68",
-   "source": "Al Jazeera",
-   "title": "Gurez avalanche in Kashmir region reported days after it struck",
-   "description": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-   "date": "2026-12-31T20:28:53+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
    "id": "dff180b3d971",
    "source": "The Guardian",
    "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -359,86 +749,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
    "date": "2026-12-31T20:27:00+00:00",
    "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "d4fa9719aea3",
-   "source": "Al Jazeera",
-   "title": "Cities across the world are welcoming 2027",
-   "description": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-   "date": "2026-12-31T20:14:31+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "bb92970fe3ff",
-   "source": "Al Jazeera",
-   "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-   "description": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-   "date": "2026-12-31T19:53:38+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "e05efd9040b5",
-   "source": "Al Jazeera",
-   "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-   "description": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-   "date": "2026-12-31T19:42:42+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "73e9af4fc142",
-   "source": "Al Jazeera",
-   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-   "description": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-   "date": "2026-12-31T19:25:01+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "3d57a1bda03b",
-   "source": "Al Jazeera",
-   "title": "Could the war in Sudan spread beyond its borders?",
-   "description": "Tensions between Khartoum and Addis Ababa are surging.",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-   "date": "2026-12-31T19:24:50+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "d23758d601d7",
-   "source": "Al Jazeera",
-   "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-   "description": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-   "date": "2026-12-31T19:18:22+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "500eac5ff299",
-   "source": "Al Jazeera",
-   "title": "FCC approves second US data centre project in space",
-   "description": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-   "date": "2026-12-31T19:05:20+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "d1327eb3fdd0",
-   "source": "The Guardian",
-   "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-   "description": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to ce",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-   "date": "2026-12-31T19:04:51+00:00",
-   "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
   {
@@ -532,56 +842,6 @@
    "type": "Prensa"
   },
   {
-   "id": "3f3e62a0603b",
-   "source": "Al Jazeera",
-   "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-   "description": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-   "date": "2026-12-31T18:20:35+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "b44f4a135004",
-   "source": "Al Jazeera",
-   "title": "Cuba deploys military vehicle in Havana after US strike",
-   "description": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-   "date": "2026-12-31T18:16:35+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "92343f0d9ce5",
-   "source": "Al Jazeera",
-   "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-   "description": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-   "date": "2026-12-31T18:13:52+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "f004d5c734ac",
-   "source": "The Guardian",
-   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-   "description": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no ",
-   "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-   "date": "2026-12-31T18:09:38+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "e244795d0071",
-   "source": "Al Jazeera",
-   "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-   "description": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-   "date": "2026-12-31T18:01:29+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "f309fffdc44f",
    "source": "BBC Mundo",
    "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
@@ -622,16 +882,6 @@
    "type": "Prensa"
   },
   {
-   "id": "384fbc861c6e",
-   "source": "Al Jazeera",
-   "title": "2026 in review: Wars, elections and the year’s biggest stories",
-   "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-   "date": "2026-12-31T17:06:28+00:00",
-   "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
    "id": "64b0fff5dcf4",
    "source": "The Guardian",
    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
@@ -639,46 +889,6 @@
    "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
    "date": "2026-12-31T17:05:15+00:00",
    "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "5fe7d29d571f",
-   "source": "The Guardian",
-   "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-   "description": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring wi",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-   "date": "2026-12-31T17:03:58+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "9d1720a5d8f8",
-   "source": "The Guardian",
-   "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-   "description": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities Shabana Mahmood is putting police officers’ lives at risk and undermining efforts to protect black and Asian communities by lending credibility to",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-   "date": "2026-12-31T17:00:01+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "e322863cbd19",
-   "source": "Al Jazeera",
-   "title": "What’s next for the global economy in 2027?",
-   "description": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "date": "2026-12-31T17:00:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "181ea424bd3a",
-   "source": "Al Jazeera",
-   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-   "description": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-   "date": "2026-12-31T16:58:52+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -699,16 +909,6 @@
    "url": "https://www.france24.com/es/video/20261231-brasil-la-generaci%C3%B3n-z-que-impuls%C3%B3-la-remontada-electoral-de-lula-da-silva",
    "date": "2026-12-31T16:40:46+00:00",
    "category": "Elecciones",
-   "type": "Prensa"
-  },
-  {
-   "id": "38122aea0ece",
-   "source": "Al Jazeera",
-   "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-   "description": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-   "date": "2026-12-31T16:33:09+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -739,46 +939,6 @@
    "url": "https://www.dw.com/es/oceanía-y-el-sudeste-asiático-celebran-ya-la-llegada-del-año-2027/a-80327306?maca=spa-rss-sp-all-1122-xml-mrss",
    "date": "2026-12-31T16:16:00+00:00",
    "category": "Europa",
-   "type": "Prensa"
-  },
-  {
-   "id": "d47b2fed2947",
-   "source": "Al Jazeera",
-   "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-   "description": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-   "date": "2026-12-31T16:12:15+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "2c0c168fdee3",
-   "source": "Al Jazeera",
-   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-   "description": "Ukraine's military says three people killed while Russia reports a reduction in fighting along the front line.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "date": "2026-12-31T16:05:31+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "008066f32f4a",
-   "source": "Al Jazeera",
-   "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-   "description": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-   "date": "2026-12-31T16:03:24+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
-   "id": "66af1405aa9f",
-   "source": "Al Jazeera",
-   "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-   "description": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-   "date": "2026-12-31T15:49:08+00:00",
-   "category": "Oriente Medio",
    "type": "Prensa"
   },
   {
@@ -962,52 +1122,12 @@
    "type": "Prensa"
   },
   {
-   "id": "9469c35c0f91",
-   "source": "The Guardian",
-   "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-   "description": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Australia pushed to lead 2006 T",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
-   "date": "2026-12-31T13:05:52+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
    "id": "6b4efb06d790",
    "source": "The Guardian",
    "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
    "description": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentag",
    "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
    "date": "2026-12-31T13:05:51+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "83710af5685b",
-   "source": "The Guardian",
-   "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-   "description": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ Cabinet papers: Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-   "date": "2026-12-31T13:05:51+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "6826bcc39128",
-   "source": "The Guardian",
-   "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-   "description": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Howard government considered forcin",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-   "date": "2026-12-31T13:05:50+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Prensa"
-  },
-  {
-   "id": "c0b54c06a168",
-   "source": "The Guardian",
-   "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-   "description": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says Australia pushed to lead 2006 Timor-Leste militar",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-   "date": "2026-12-31T13:05:50+00:00",
    "category": "Relaciones internacionales y geopolítica",
    "type": "Prensa"
   },
@@ -1052,6 +1172,46 @@
    "type": "Prensa"
   },
   {
+   "id": "a0130f5909b6",
+   "source": "Naciones Unidas",
+   "title": "12 razones para ser optimistas sobre la salud mundial en 2027",
+   "description": "Pese a los conflictos, los desastres y las dificultades de financiación que siguen afectando al sector de la salud en todo el mundo, en 2026 se lograron importantes avances en la prevención y el tratamiento de enfermedades, que permitieron salvar vidas y fortalecer los sistemas s",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542345",
+   "date": "2026-12-31T12:00:00+00:00",
+   "category": "Sociedad",
+   "type": "Oficial"
+  },
+  {
+   "id": "cfec8b44e889",
+   "source": "Naciones Unidas",
+   "title": "Ucrania: el Alto Comisionado pide respetar la tregua de Año Nuevo",
+   "description": "El llamamiento llega después de que los recientes ataques rusos a gran escala contra las infraestructuras energéticas de Ucrania hayan agravado considerablemente las condiciones de vida de la población en pleno invierno. Uno de ellos dañó instalaciones eléctricas y dejó sin sumin",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542348",
+   "date": "2026-12-31T12:00:00+00:00",
+   "category": "Rusia y espacio postsoviético",
+   "type": "Oficial"
+  },
+  {
+   "id": "20770ebc2dab",
+   "source": "Naciones Unidas",
+   "title": "Gaza y Cisjordania: continúan los ataques mortales y la violencia contra los palestinos",
+   "description": "En su último balance, la Oficina de Derechos Humanos denuncia la persistencia de los asesinatos, las expulsiones forzosas y las violaciones de los derechos fundamentales en los Territorios Palestinos Ocupados. Hasta finales de diciembre, se han producido ataques aparentemente dir",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542347",
+   "date": "2026-12-31T12:00:00+00:00",
+   "category": "Oriente Medio",
+   "type": "Oficial"
+  },
+  {
+   "id": "669258f18fac",
+   "source": "Naciones Unidas",
+   "title": "La ONU recorta su presupuesto a 3390 millones de dólares para 2027",
+   "description": "Además del presupuesto, la Asamblea General aprueba varias reformas importantes, entre ellas las que afectan a las condiciones de empleo del personal. Estos cambios se enmarcan en los esfuerzos de modernización de la iniciativa ONU80.",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542346",
+   "date": "2026-12-31T12:00:00+00:00",
+   "category": "Finanzas públicas",
+   "type": "Oficial"
+  },
+  {
    "id": "528ee3b4eefd",
    "source": "The Guardian",
    "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
@@ -1059,16 +1219,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
    "date": "2026-12-31T11:43:09+00:00",
    "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "c1e045d1d0fc",
-   "source": "Deutsche Welle",
-   "title": "Trump anuncia arancel del 15 % a las importaciones de cobre",
-   "description": "La medida entra en vigor el primer día del 2027 y se duplicará al 30 % en 2028 por razones de \"seguridad nacional\". El anuncio disparó más de un 12 % los precios del metal en Europa.",
-   "url": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-31T11:41:00+00:00",
-   "category": "Comercio internacional",
    "type": "Prensa"
   },
   {
@@ -1102,16 +1252,6 @@
    "type": "Prensa"
   },
   {
-   "id": "c7c0799b338c",
-   "source": "Deutsche Welle",
-   "title": "Irán informa que 13 barcos impactaron minas en el estrecho de Ormuz",
-   "description": "El ejército iraní asegura que los navíos se incendiaron al ingresar en una zona prohibida cerca del estrecho de Ormuz, aunque existen dudas sobre el origen de las explosiones.",
-   "url": "https://www.dw.com/es/irán-informa-que-13-barcos-impactaron-minas-en-el-estrecho-de-ormuz/a-80324161?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-31T10:51:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Prensa"
-  },
-  {
    "id": "d7a10e30d4f1",
    "source": "Organismo Internacional de Energía Atómica",
    "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
@@ -1139,26 +1279,6 @@
    "url": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-31T10:26:28+00:00",
    "category": "América Latina",
-   "type": "Prensa"
-  },
-  {
-   "id": "de264a725985",
-   "source": "Deutsche Welle",
-   "title": "Autoridades indias temen unos 60 muertos tras avalancha en Cachemira",
-   "description": "El alud sepultó una aldea remota del valle de Gurez durante la peor tormenta invernal en más de medio siglo en la Cachemira administrada por India, donde la falta de comunicación retrasó la alerta.",
-   "url": "https://www.dw.com/es/autoridades-indias-temen-unos-60-muertos-tras-avalancha-en-cachemira/a-80324350?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-31T09:59:00+00:00",
-   "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "195d32b2b9b6",
-   "source": "Deutsche Welle",
-   "title": "Accidente de autobús en Turquía deja 23 muertos y 25 heridos",
-   "description": "El vehículo, que formaba parte de una caravana con destino a Georgia, perdió el control por el hielo en la vía y se precipitó por un terraplén en el este de Turquía, según autoridades.",
-   "url": "https://www.dw.com/es/accidente-de-autobús-en-turquía-deja-23-muertos-y-25-heridos/a-80324053?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-31T07:31:00+00:00",
-   "category": "Europa",
    "type": "Prensa"
   },
   {
@@ -1229,46 +1349,6 @@
    "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-31T04:58:00+00:00",
    "category": "China y Asia",
-   "type": "Prensa"
-  },
-  {
-   "id": "11bc835e233d",
-   "source": "The Guardian",
-   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-   "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes ",
-   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-   "date": "2026-12-31T04:49:39+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "6fac6e2e4af5",
-   "source": "France 24",
-   "title": "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump",
-   "description": "uba permanece en una tensa calma tras el ataque estadounidense contra instalaciones militares en La Habana. El presidente Miguel Díaz-Canel aseguró que los cubanos no se rendirán ante Washington y denunció las secuelas psicológicas entre la población. Mientras Estados Unidos just",
-   "url": "https://www.france24.com/es/video/20261231-tensi%C3%B3n-entre-cuba-y-ee-uu-d%C3%ADaz-canel-advierte-que-no-se-rendir%C3%A1n-ante-trump",
-   "date": "2026-12-31T01:28:45+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "e3efc3a3d0bb",
-   "source": "France 24",
-   "title": "Informe desde Járkiv: entra en vigor la tregua entre Rusia y Ucrania",
-   "description": "Ucrania comienza una tregua de 48 horas por Año Nuevo tras una nueva oleada de ataques rusos con drones y misiles contra infraestructuras energéticas, que han provocado apagones en el país. Kiev había propuesto extender el alto el fuego hasta el 7 de enero, pero Moscú rechazó la ",
-   "url": "https://www.france24.com/es/video/20261231-informe-desde-j%C3%A1rkiv-entra-en-vigor-la-tregua-entre-rusia-y-ucrania",
-   "date": "2026-12-31T01:26:39+00:00",
-   "category": "Rusia y espacio postsoviético",
-   "type": "Prensa"
-  },
-  {
-   "id": "d31392f2ba7f",
-   "source": "France 24",
-   "title": "Informe desde Río de Janeiro: Supremo rechaza reducir condena de Jair Bolsonaro",
-   "description": "La Corte Suprema de Brasil rechazó reducir la condena de Jair Bolsonaro de 27 años y tres meses de prisión por golpismo. Su defensa buscaba rebajarla a 22 años mediante la Ley de la Dosimetría, pero el juez Alexandre de Moraes consideró que el expresidente no cumple los requisito",
-   "url": "https://www.france24.com/es/video/20261231-informe-desde-r%C3%ADo-de-janeiro-supremo-rechaza-reducir-condena-de-jair-bolsonaro",
-   "date": "2026-12-31T01:25:56+00:00",
-   "category": "Jurisprudencia",
    "type": "Prensa"
   },
   {
@@ -1662,32 +1742,12 @@
    "type": "Prensa"
   },
   {
-   "id": "1656e4414be4",
-   "source": "Deutsche Welle",
-   "title": "Derrumbe en Leverkusen: contrarreloj para hallar supervivientes",
-   "description": "Los equipos de rescate mantienen la esperanza de encontrar supervivientes tras el colapso de un edificio residencial. Dos personas han muerto y las autoridades investigan una posible explosión.",
-   "url": "https://www.dw.com/es/derrumbe-en-leverkusen-contrarreloj-para-hallar-supervivientes/a-80311517?maca=spa-rss-sp-all-1122-xml-mrss",
-   "date": "2026-12-29T07:42:00+00:00",
-   "category": "Europa",
-   "type": "Prensa"
-  },
-  {
    "id": "cfcbc9ba9a63",
    "source": "Radio Cooperativa",
    "title": "Resumen 2026: Colo Colo lideró el fútbol chileno con su estrella 35",
    "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes El 2026 se nos fue y con él una nueva temporada del fútbol profesional chileno masculino, que tuvo como grandes protagonistas a Colo Colo como campeón Primera División después de un año centenario para el olvido, Coquimbo U",
    "url": "https://www.cooperativa.cl/noticias/deportes/futbol/chile/resumen-2026-colo-colo-lidero-el-futbol-chileno-con-su-estrella-35/2026-12-29/002151.html",
    "date": "2026-12-29T03:21:51+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "badaf762cfe1",
-   "source": "Radio Cooperativa",
-   "title": "Con Zampedri en el top: Los máximos goleadores del fútbol mundial en 2026",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/internacional/con-zampedri-en-el-top-los-maximos-goleadores-del-futbol-mundial-en-2026/2026-12-28/230428.html",
-   "date": "2026-12-29T02:04:28+00:00",
    "category": "",
    "type": "Prensa"
   },
@@ -1708,26 +1768,6 @@
    "description": "La entrada Anglo American asegura que continúan filtraciones en el Mapocho; Suprema removió a 18 jueces por viajar durante licencias médicas, y Ejecutivo no recurrirá al TC por prohibición de casas de apuestas ilegales se publicó primero en CIPER Chile .",
    "url": "https://www.ciperchile.cl/2026/12/28/radar-28-12-26/?utm_source=rss&utm_medium=rss&utm_campaign=radar-28-12-26",
    "date": "2026-12-28T23:01:30+00:00",
-   "category": "",
-   "type": "Prensa"
-  },
-  {
-   "id": "8b6890b34a0e",
-   "source": "BBC Mundo",
-   "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-   "description": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla.",
-   "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-28T22:58:02+00:00",
-   "category": "Estados Unidos y Canadá",
-   "type": "Prensa"
-  },
-  {
-   "id": "86ed74f98e7b",
-   "source": "Radio Cooperativa",
-   "title": "Los 16 equipos que jugarán la Liga de Primera 2027",
-   "description": "",
-   "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/los-16-equipos-que-jugaran-la-liga-de-primera-2027/2026-12-28/161507.html",
-   "date": "2026-12-28T19:15:07+00:00",
    "category": "",
    "type": "Prensa"
   },
@@ -2239,46 +2279,6 @@
    "url": "https://news.un.org/feed/view/es/story/2026/12/1542318",
    "date": "2026-12-18T12:00:00+00:00",
    "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
-   "id": "7f7700416a15",
-   "source": "Naciones Unidas",
-   "title": "Antes de dejar su cargo, Guterres reclama continuidad para la reforma de la ONU",
-   "description": "El responsable de la organización presentó un balance de su iniciativa “ONU80”. Advirtió de que, para continuar las reformas, será necesario mantener la voluntad política de los Estados miembros, realizar inversiones y reforzar la cooperación entre las distintas entidades interna",
-   "url": "https://news.un.org/feed/view/es/story/2026/12/1542317",
-   "date": "2026-12-18T12:00:00+00:00",
-   "category": "Relaciones internacionales y geopolítica",
-   "type": "Oficial"
-  },
-  {
-   "id": "3d740ad7632c",
-   "source": "Naciones Unidas",
-   "title": "Muere un recién nacido por el frío extremo mientras las tormentas azotan los campamentos de desplazados en Gaza",
-   "description": "Es el segundo niño que muere por esta causa en lo que va de invierno. La oficina de asuntos humanitarios subraya que los esfuerzos para proteger a las familias de las inclemencias del tiempo se ven obstaculizados por las restricciones impuestas por las autoridades israelíes a la ",
-   "url": "https://news.un.org/feed/view/es/story/2026/12/1542315",
-   "date": "2026-12-18T12:00:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Oficial"
-  },
-  {
-   "id": "b420b61fea6e",
-   "source": "Naciones Unidas",
-   "title": "Líbano: la ONU organiza la retirada de los cascos azules sin definir qué habrá después",
-   "description": "Tras 48 años de presencia en el sur del Líbano, la misión de paz de la ONU pondrá fin a su mandato el 31 de diciembre. Una resolución aprobada este viernes por el Consejo de Seguridad permitirá que siga prestando apoyo al Ejército libanés durante su retirada a lo largo de 2027. S",
-   "url": "https://news.un.org/feed/view/es/story/2026/12/1542313",
-   "date": "2026-12-18T12:00:00+00:00",
-   "category": "Oriente Medio",
-   "type": "Oficial"
-  },
-  {
-   "id": "d7e4ce19c236",
-   "source": "Naciones Unidas",
-   "title": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
-   "description": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir este invierno. Expertos ",
-   "url": "https://news.un.org/feed/view/es/story/2026/12/1542312",
-   "date": "2026-12-18T12:00:00+00:00",
-   "category": "América Latina",
    "type": "Oficial"
   },
   {
